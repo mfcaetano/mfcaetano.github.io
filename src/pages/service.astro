@@ -1,0 +1,232 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import { counts, displayJournal, profile, service } from "../lib/site";
+
+const committeesByYear = new Map<number, typeof service.programCommittees>();
+for (const committee of service.programCommittees) {
+  const list = committeesByYear.get(committee.year) ?? [];
+  list.push(committee);
+  committeesByYear.set(committee.year, list);
+}
+const committeeYears = [...committeesByYear.keys()].sort((a, b) => b - a);
+
+const boardLevels = ["Undergraduate", "Specialization", "MSc", "PhD", "Qualification"];
+const boardCounts = boardLevels
+  .map((level) => ({ level, count: service.examinationCounts[level] ?? 0 }))
+  .filter((item) => item.count > 0);
+
+const boardYears = [...new Set(service.examinationBoards.map((board) => board.year))].sort((a, b) => b - a);
+---
+
+<BaseLayout
+  title="Service"
+  description={`Academic service by ${profile.name}: program committees, journal reviewing, university committees, and examination boards.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Service</p>
+      <h1>Academic service</h1>
+      <p class="lead">
+        Program committees, journal reviewing, university governance, and
+        examination boards — the less visible work that keeps the research
+        community running.
+      </p>
+    </header>
+
+    <div class="service-summary" aria-label="Service at a glance">
+      <div>
+        <strong>{counts.programCommittees}</strong>
+        <span>Program committees</span>
+      </div>
+      <div>
+        <strong>{counts.examinationBoards}</strong>
+        <span>Examination boards</span>
+      </div>
+      <div>
+        <strong>{service.reviewers.length}</strong>
+        <span>Journals reviewed</span>
+      </div>
+      <div>
+        <strong>{service.organizingCommittees.length}</strong>
+        <span>Events organized</span>
+      </div>
+    </div>
+
+    <section class="section section--flush" aria-labelledby="committees">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Program committees</p>
+          <h2 id="committees">Scientific community</h2>
+          <p>
+            {counts.programCommittees} committee memberships across IEEE, SBC, IFIP,
+            and other venues. Recent years are expanded.
+          </p>
+        </div>
+      </div>
+
+      {committeeYears.map((year) => (
+        <details open={year >= 2025}>
+          <summary>{year} · {committeesByYear.get(year)!.length} committee{committeesByYear.get(year)!.length === 1 ? "" : "s"}</summary>
+          <ul class="prose" style="margin-bottom: 0;">
+            {committeesByYear.get(year)!.map((committee) => (
+              <li>{committee.name}</li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
+
+    <section class="section" aria-labelledby="reviewing">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Reviewing</p>
+          <h2 id="reviewing">Journals and proposals</h2>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Journal reviewer</h3>
+          <ul class="inline-list" style="margin-top: 0.7rem;">
+            {service.reviewers.map((journal) => <li class="chip chip-outline">{displayJournal(journal)}</li>)}
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Research proposals</h3>
+          <p class="muted" style="margin-bottom: 0;">
+            Reviewer of research funding proposals, including the FAPDF startup
+            program (2019).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="organizing">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Organization</p>
+          <h2 id="organizing">Events and committees</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Event</th>
+              <th>Role</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            {service.organizingCommittees.map((event) => (
+              <tr>
+                <td class="num">{event.year}</td>
+                <td>{event.title}</td>
+                <td class="small muted">{event.kind}</td>
+                <td class="small muted">{event.city || event.institution}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="university">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">University</p>
+          <h2 id="university">Governance and committees at UnB</h2>
+        </div>
+      </div>
+      <ul class="timeline">
+        {service.universityService.map((item) => (
+          <li>
+            <span class="period">{item.period}</span>
+            <h3>{item.description}</h3>
+            {item.descriptionOriginal !== item.description && (
+              <p class="small muted">Original: {item.descriptionOriginal}</p>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="boards">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Examination boards</p>
+          <h2 id="boards">Assessment and quality</h2>
+          <p>
+            {counts.examinationBoards} boards across undergraduate, MSc, PhD,
+            qualification, and specialization levels.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-4" style="margin-bottom: 1.2rem;">
+        {boardCounts.map((item) => (
+          <div class="card" style="padding: 1rem 1.2rem;">
+            <strong style="font-family: var(--font-serif); font-size: 1.7rem;">{item.count}</strong>
+            <div class="small muted">{item.level}</div>
+          </div>
+        ))}
+      </div>
+
+      <details>
+        <summary>View all {counts.examinationBoards} boards</summary>
+        <div class="table-wrap table-scroll">
+          <table class="table table-compact">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Level</th>
+                <th>Candidate</th>
+                <th>Work</th>
+                <th>Institution</th>
+              </tr>
+            </thead>
+            <tbody>
+              {service.examinationBoards.map((board) => (
+                <tr>
+                  <td class="num">{board.year ?? "—"}</td>
+                  <td class="nowrap">{board.level}</td>
+                  <td>{board.candidate}</td>
+                  <td>{board.title}</td>
+                  <td class="small muted">{board.institution}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <p class="small muted" style="margin-top: 0.7rem;">
+        Board years: {boardYears[boardYears.length - 1]}–{boardYears[0]}.
+      </p>
+    </section>
+
+    {service.consultancies.length > 0 && (
+      <section class="section" aria-labelledby="consultancies">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Consultancy</p>
+            <h2 id="consultancies">Technical and strategic consultancies</h2>
+          </div>
+        </div>
+        <ul class="prose">
+          {service.consultancies.map((item) => (
+            <li>
+              <strong>{item.title}</strong>{item.year ? ` (${item.year})` : ""}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <p style="margin-top: 1.4rem;">
+      <a class="btn btn-secondary" href={profile.lattesUrl} rel="noopener">
+        Full service record in Lattes <Icon name="external" size={15} />
+      </a>
+    </p>
+  </div>
+</BaseLayout>

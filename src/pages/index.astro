@@ -1,0 +1,281 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import PublicationItem from "../components/PublicationItem.astro";
+import {
+  agenda,
+  counts,
+  currentCourses,
+  featuredProjects,
+  formatYearRange,
+  profile,
+  selectedPublications,
+  teaching,
+  themeName,
+  themesWithCounts,
+} from "../lib/site";
+
+const news = (await getCollection("news"))
+  .sort((a, b) => a.data.order - b.data.order || b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 3);
+
+const role = profile.roles[0];
+const totalSupervisions = counts.supervisions + counts.ongoingSupervisions;
+const nextCourses = currentCourses.length > 0 ? currentCourses : teaching.undergraduate.slice(0, 2);
+---
+
+<BaseLayout preloadPhoto={true}>
+  <div class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">{profile.title} · {profile.institution}</p>
+        <h1>{profile.shortName}</h1>
+        <p class="lead">
+          I study wireless networks, 5G/6G, and applied machine learning — from
+          medium access control and spectrum sensing to AI systems for fire
+          detection, health screening, and public services.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/publications/">
+            Explore publications <Icon name="arrow-right" size={16} />
+          </a>
+          <a class="btn btn-secondary" href="/cv/">Read CV</a>
+        </div>
+        <ul class="profile-links" aria-label="Profiles and contact">
+          <li>
+            <a href={profile.lattesUrl} rel="noopener">
+              <Icon name="lattes" size={14} /> Lattes
+            </a>
+          </li>
+          <li>
+            <a href={profile.orcidUrl} rel="noopener">
+              <Icon name="orcid" size={14} /> ORCID
+            </a>
+          </li>
+          <li>
+            <a href={profile.scholarUrl} rel="noopener">
+              <Icon name="scholar" size={14} /> Scholar
+            </a>
+          </li>
+          <li>
+            <a href={profile.githubUrl} rel="noopener">
+              <Icon name="github" size={14} /> GitHub
+            </a>
+          </li>
+          <li>
+            <a href={`mailto:${profile.email}`}>
+              <Icon name="mail" size={14} /> E-mail
+            </a>
+          </li>
+        </ul>
+        <p class="hero-note">
+          {role.role} · {role.period} · Faculty member, Graduate Program in Applied Computing (PPCA)
+        </p>
+      </div>
+
+      <figure class="hero-photo">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="/images/caetano-400.webp 400w, /images/caetano-800.webp 800w, /images/caetano-1200.webp 1200w"
+            sizes="(max-width: 900px) 320px, 380px"
+          />
+          <img
+            src="/images/caetano-800.jpg"
+            srcset="/images/caetano-400.jpg 400w, /images/caetano-800.jpg 800w, /images/caetano-1200.jpg 1200w"
+            sizes="(max-width: 900px) 320px, 380px"
+            width="800"
+            height="800"
+            alt={`Portrait of ${profile.name}`}
+            fetchpriority="high"
+          />
+        </picture>
+        <figcaption>{profile.title} · {profile.department}</figcaption>
+      </figure>
+    </section>
+
+    <section class="stats" aria-label="Academic profile at a glance">
+      <div class="stat">
+        <strong>{counts.publications}</strong>
+        <span>Publications</span>
+      </div>
+      <div class="stat">
+        <strong>{counts.projects}</strong>
+        <span>Research projects</span>
+      </div>
+      <div class="stat">
+        <strong>{totalSupervisions}</strong>
+        <span>Supervisions</span>
+      </div>
+      <div class="stat">
+        <strong>{counts.programCommittees}</strong>
+        <span>Program committees</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="research-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Research</p>
+          <h2 id="research-heading">Four threads, one question</h2>
+          <p>
+            How can networks be fair, efficient, and deployable where they are
+            needed most — and how can data turn connectivity into decisions?
+          </p>
+        </div>
+        <a class="section-link" href="/research/">Research overview</a>
+      </div>
+
+      <div class="grid grid-2">
+        {themesWithCounts.map((theme, index) => (
+          <a class="card card-link theme-card" href={`/research/#${theme.id}`}>
+            <span class="theme-number">0{index + 1}</span>
+            <h3>{theme.title}</h3>
+            <p>{theme.summary}</p>
+            <ul class="tag-list">
+              {theme.tags.map((tag) => <li>{tag}</li>)}
+            </ul>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="selected-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="selected-heading">Recent publications</h2>
+        </div>
+        <a class="section-link" href="/publications/">All {counts.publications} publications</a>
+      </div>
+
+      <ul class="pub-list">
+        {selectedPublications.map((pub) => <PublicationItem pub={pub} showBib={false} />)}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-heading">Current directions</h2>
+        </div>
+        <a class="section-link" href="/research/#projects">All projects</a>
+      </div>
+
+      <div class="grid grid-3">
+        {featuredProjects.slice(0, 3).map((project) => (
+          <a class="card card-link project-card" href={`/research/#${project.id}`}>
+            <div class="project-meta">
+              <span class="chip"><span class="status-dot" />{project.status}</span>
+              <span>{formatYearRange(project)}</span>
+            </div>
+            <h3>{project.titleEn}</h3>
+            <p>{project.summaryEn}</p>
+            <div class="project-foot">
+              <span>{themeName(project.theme)}</span>
+              <span>{project.role}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="updates-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Updates</p>
+          <h2 id="updates-heading">News and agenda</h2>
+        </div>
+        <a class="section-link" href="/news/">All news</a>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <div class="stack-sm">
+            {news.map((entry) => (
+              <a class="card card-link news-card" href={`/news/${entry.id.replace(/\.md$/, "")}/`}>
+                <span class="news-date">{entry.data.dateLabel}</span>
+                <h3>{entry.data.title}</h3>
+                <p>{entry.data.summary}</p>
+              </a>
+            ))}
+          </div>
+          <p class="small muted" style="margin-top: 0.8rem;">
+            <a href="/news/">More news</a> · <a href="/agenda/">Full agenda</a>
+          </p>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Agenda</p>
+          <ul class="agenda-list">
+            {agenda.slice(0, 3).map((item) => (
+              <li class="agenda-item">
+                <span class="agenda-date">{item.date}</span>
+                <div class="agenda-body">
+                  <h3>{item.title}</h3>
+                  <p>{item.type} · {item.detail}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p class="small muted" style="margin-top: 0.8rem;">
+            <a href="/agenda/">See full agenda</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="teaching-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Teaching</p>
+          <h2 id="teaching-heading">In the classroom</h2>
+          <p>{teaching.nextTerm} · Department of Computer Science</p>
+        </div>
+        <a class="section-link" href="/teaching/">Teaching &amp; supervision</a>
+      </div>
+
+      <div class="grid grid-2">
+        {nextCourses.map((course) => (
+          <div class="card course-card">
+            <span class="course-code">{course.code}</span>
+            <h3>{course.name}</h3>
+            <p>{course.hours ? `${course.hours} hours` : "Graduate course"} · {course.nameOriginal}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="contact-panel">
+        <div class="card">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-heading" style="font-size: clamp(1.6rem, 3vw, 2.2rem);">
+            Let’s talk about networks, data, and students.
+          </h2>
+          <p class="muted">
+            I welcome inquiries about research collaboration, MSc supervision in
+            PPCA, and talks on wireless networks and applied machine learning.
+          </p>
+          <a class="btn btn-primary" href={`mailto:${profile.email}`}>
+            <Icon name="mail" size={16} /> {profile.email}
+          </a>
+        </div>
+        <div class="card">
+          <p class="eyebrow">Where</p>
+          <p>
+            {profile.department}<br />
+            {profile.institution}<br />
+            {profile.location}
+          </p>
+          <p class="small muted">
+            Office hours by appointment. See the <a href="/contact/">contact page</a>
+            for details.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

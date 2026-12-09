@@ -1,0 +1,431 @@
+{
+  "source": "https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=2518570",
+  "updated": "2026-12-09",
+  "nextTerm": "2027.1",
+  "undergraduate": [
+    {
+      "code": "CIC0004",
+      "nameOriginal": "ALGORITMOS E PROGRAMAÇÃO DE COMPUTADORES",
+      "name": "Algorithms and Computer Programming",
+      "hours": 90,
+      "terms": [
+        "2019.1",
+        "2015.2"
+      ],
+      "category": "core",
+      "lastTerm": "2019.1"
+    },
+    {
+      "code": "CIC0007",
+      "nameOriginal": "INTRODUÇÃO À CIÊNCIA DA COMPUTAÇÃO",
+      "name": "Introduction to Computer Science",
+      "hours": 60,
+      "terms": [
+        "2018.2",
+        "2006.1"
+      ],
+      "category": "core",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "CIC0088",
+      "nameOriginal": "COMPUTACAO BASICA",
+      "name": "Basic Computing",
+      "hours": 90,
+      "terms": [
+        "2015.1",
+        "2014.2",
+        "2012.1"
+      ],
+      "category": "core",
+      "lastTerm": "2015.1"
+    },
+    {
+      "code": "CIC0090",
+      "nameOriginal": "ESTRUTURAS DE DADOS",
+      "name": "Data Structures",
+      "hours": 60,
+      "terms": [
+        "2027.1",
+        "2026.2",
+        "2026.1",
+        "2025.2",
+        "2025.1",
+        "2024.2",
+        "2024.1",
+        "2023.2",
+        "2023.1",
+        "2022.2",
+        "2022.1",
+        "2021.2",
+        "2021.1",
+        "2020.2",
+        "2020.1",
+        "2019.2",
+        "2018.2",
+        "2018.1",
+        "2017.2",
+        "2017.1",
+        "2016.2"
+      ],
+      "category": "core",
+      "lastTerm": "2027.1"
+    },
+    {
+      "code": "CIC0093",
+      "nameOriginal": "LINGUAGENS DE PROGRAMACAO",
+      "name": "Programming Languages",
+      "hours": 60,
+      "terms": [
+        "2016.1"
+      ],
+      "category": "core",
+      "lastTerm": "2016.1"
+    },
+    {
+      "code": "CIC0103",
+      "nameOriginal": "TRANSMISSÃO DE DADOS",
+      "name": "Data Transmission",
+      "hours": 60,
+      "terms": [
+        "2021.2",
+        "2021.1",
+        "2020.2",
+        "2019.2",
+        "2019.1",
+        "2018.2",
+        "2018.1",
+        "2017.2",
+        "2017.1"
+      ],
+      "category": "core",
+      "lastTerm": "2021.2"
+    },
+    {
+      "code": "CIC0124",
+      "nameOriginal": "REDES DE COMPUTADORES",
+      "name": "Computer Networks",
+      "hours": 60,
+      "terms": [
+        "2027.1",
+        "2026.2",
+        "2026.1",
+        "2025.2",
+        "2025.1",
+        "2024.2",
+        "2024.1",
+        "2023.2",
+        "2023.1",
+        "2022.2",
+        "2022.1",
+        "2020.1",
+        "2016.2",
+        "2016.1",
+        "2014.2",
+        "2014.1",
+        "2013.2",
+        "2013.1",
+        "2012.2"
+      ],
+      "category": "core",
+      "lastTerm": "2027.1"
+    },
+    {
+      "code": "CIC0151",
+      "nameOriginal": "PROGRAMACAO ORIENTADA A OBJETOS",
+      "name": "Object-Oriented Programming",
+      "hours": 60,
+      "terms": [
+        "2012.1"
+      ],
+      "category": "core",
+      "lastTerm": "2012.1"
+    },
+    {
+      "code": "CIC0152",
+      "nameOriginal": "INTRODUCAO A MICROINFORMATICA",
+      "name": "Introduction to Microcomputing",
+      "hours": 60,
+      "terms": [
+        "2014.1",
+        "2013.2"
+      ],
+      "category": "core",
+      "lastTerm": "2014.1"
+    },
+    {
+      "code": "CIC0175",
+      "nameOriginal": "PROGRAMACAO AVANCADA",
+      "name": "Advanced Programming",
+      "hours": 60,
+      "terms": [
+        "2005.2"
+      ],
+      "category": "core",
+      "lastTerm": "2005.2"
+    },
+    {
+      "code": "CIC0235",
+      "nameOriginal": "TELEINFORMÁTICA E REDES 1",
+      "name": "Teleinformatics and Networks 1",
+      "hours": 60,
+      "terms": [
+        "2015.2",
+        "2015.1"
+      ],
+      "category": "core",
+      "lastTerm": "2015.2"
+    },
+    {
+      "code": "CIC0089",
+      "nameOriginal": "ESTRUTURAS DE DADOS",
+      "name": "Data Structures",
+      "hours": 60,
+      "terms": [
+        "2006.1"
+      ],
+      "category": "other",
+      "lastTerm": "2006.1"
+    },
+    {
+      "code": "CIC0162",
+      "nameOriginal": "PROJETO DE LICENCIATURA 1",
+      "name": "Licentiate Project 1",
+      "hours": 30,
+      "terms": [
+        "2018.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "CIC0163",
+      "nameOriginal": "PROJETO DE LICENCIATURA 1",
+      "name": "Licentiate Project 1",
+      "hours": 30,
+      "terms": [
+        "2020.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2020.2"
+    },
+    {
+      "code": "CIC0164",
+      "nameOriginal": "PROJETO DE LICENCIATURA 2",
+      "name": "Licentiate Project 2",
+      "hours": 120,
+      "terms": [
+        "2021.1",
+        "2016.1",
+        "2015.2",
+        "2014.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2021.1"
+    },
+    {
+      "code": "CIC0165",
+      "nameOriginal": "TRABALHO DE GRADUAÇÃO 1",
+      "name": "Undergraduate Thesis 1",
+      "hours": 30,
+      "terms": [
+        "2018.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "CIC0166",
+      "nameOriginal": "TRABALHO DE GRADUAÇÃO 1",
+      "name": "Undergraduate Thesis 1",
+      "hours": 30,
+      "terms": [
+        "2020.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2020.2"
+    },
+    {
+      "code": "CIC0244",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 1",
+      "name": "Final Project in Computer Engineering 1",
+      "hours": 30,
+      "terms": [
+        "2018.1",
+        "2016.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2018.1"
+    },
+    {
+      "code": "CIC0245",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 2",
+      "name": "Final Project in Computer Engineering 2",
+      "hours": 90,
+      "terms": [
+        "2017.2",
+        "2017.1",
+        "2015.1",
+        "2014.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2017.2"
+    },
+    {
+      "code": "CIC0353",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 1",
+      "name": "Final Project in Computer Engineering 1",
+      "hours": 30,
+      "terms": [
+        "2020.1"
+      ],
+      "category": "projects",
+      "lastTerm": "2020.1"
+    },
+    {
+      "code": "CIC0356",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 2",
+      "name": "Final Project in Computer Engineering 2",
+      "hours": 90,
+      "terms": [
+        "2021.2",
+        "2020.1"
+      ],
+      "category": "projects",
+      "lastTerm": "2021.2"
+    },
+    {
+      "code": "ENE0350",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 1",
+      "name": "Final Project in Computer Engineering 1",
+      "hours": 30,
+      "terms": [
+        "2018.2"
+      ],
+      "category": "projects",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "ENE0351",
+      "nameOriginal": "PROJETO FINAL EM ENGENHARIA DE COMPUTAÇÃO 2",
+      "name": "Final Project in Computer Engineering 2",
+      "hours": 90,
+      "terms": [
+        "2019.2",
+        "2019.1"
+      ],
+      "category": "projects",
+      "lastTerm": "2019.2"
+    },
+    {
+      "code": "CIC0087",
+      "nameOriginal": "TOPICOS AVANCADOS EM COMPUTADORES",
+      "name": "Advanced Topics in Computing",
+      "hours": 60,
+      "terms": [
+        "2013.2",
+        "2013.1",
+        "2012.2"
+      ],
+      "category": "topics",
+      "lastTerm": "2013.2"
+    },
+    {
+      "code": "CIC0116",
+      "nameOriginal": "ESTUDOS EM COMPUTACAO MULTIMIDIA",
+      "name": "Studies in Multimedia Computing",
+      "hours": 60,
+      "terms": [
+        "2018.2",
+        "2018.1",
+        "2017.2",
+        "2015.1"
+      ],
+      "category": "topics",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "CIC0132",
+      "nameOriginal": "ESTUDOS EM SISTEMAS DE COMPUTACAO",
+      "name": "Studies in Computer Systems",
+      "hours": 60,
+      "terms": [
+        "2021.1",
+        "2018.2",
+        "2018.1",
+        "2014.2"
+      ],
+      "category": "topics",
+      "lastTerm": "2021.1"
+    },
+    {
+      "code": "CIC0136",
+      "nameOriginal": "ESTUDOS EM INTELIGENCIA ARTIFICIAL",
+      "name": "Studies in Artificial Intelligence",
+      "hours": 60,
+      "terms": [
+        "2018.2",
+        "2015.2"
+      ],
+      "category": "topics",
+      "lastTerm": "2018.2"
+    },
+    {
+      "code": "CIC0143",
+      "nameOriginal": "ESTUDOS EM SISTEMAS DE INFORMACAO",
+      "name": "Studies in Information Systems",
+      "hours": 60,
+      "terms": [
+        "2019.2",
+        "2019.1",
+        "2018.2",
+        "2018.1",
+        "2014.2",
+        "2014.1",
+        "2013.1"
+      ],
+      "category": "topics",
+      "lastTerm": "2019.2"
+    }
+  ],
+  "graduate": [
+    {
+      "code": "PPCA",
+      "nameOriginal": "Tópicos Avançados em Infraestrutura de TI",
+      "name": "Advanced Topics in IT Infrastructure",
+      "hours": null,
+      "terms": [],
+      "category": "graduate"
+    }
+  ],
+  "extension": [
+    {
+      "code": "EV1492-2026",
+      "title": "Applied research for metropolitan education and research networks: challenges and opportunities",
+      "titleOriginal": "Pesquisa Aplicada às Redes Metropolitanas de Educação e Pesquisa: Desafios e Oportunidades",
+      "year": 2026,
+      "role": "Coordinator"
+    },
+    {
+      "code": "EV1790-2025",
+      "title": "Applied research for metropolitan education and research networks: challenges and opportunities",
+      "titleOriginal": "Pesquisa Aplicada às Redes Metropolitanas de Educação e Pesquisa: Desafios e Oportunidades",
+      "year": 2025,
+      "role": "Coordinator"
+    },
+    {
+      "code": "PJ918-2024",
+      "title": "Presenting Computing at UnB to public-school students in the Federal District",
+      "titleOriginal": "Apresentação da Computação na UnB para Alunos da Rede Pública do DF",
+      "year": 2024,
+      "role": "Coordinator"
+    },
+    {
+      "code": "EV147-2024",
+      "title": "Support for the Brazilian Computer Society Congress",
+      "titleOriginal": "Apoio ao Congresso da Sociedade Brasileira de Computação",
+      "year": 2024,
+      "role": "Participant"
+    }
+  ]
+}

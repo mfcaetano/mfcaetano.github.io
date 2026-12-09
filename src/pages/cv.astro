@@ -1,0 +1,175 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import {
+  counts,
+  displayAuthor,
+  displayJournal,
+  profile,
+  selectedPublications,
+  service,
+  site,
+  supervisions,
+} from "../lib/site";
+
+const boardLevels = ["Undergraduate", "Specialization", "MSc", "PhD", "Qualification"];
+const boardSummary = boardLevels
+  .map((level) => ({ level, count: service.examinationCounts[level] ?? 0 }))
+  .filter((item) => item.count > 0);
+---
+
+<BaseLayout
+  title="CV"
+  description={`Curriculum vitae of ${profile.name}, ${profile.title} at the ${profile.institution}.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Curriculum vitae</p>
+      <h1>{profile.name}</h1>
+      <p class="lead">
+        {profile.title} · {profile.department} · {profile.institution}<br />
+        {profile.location} · <a href={`mailto:${profile.email}`}>{profile.email}</a>
+      </p>
+      <p class="small muted no-print">
+        Full publication list: <a href="/publications/">/publications/</a> ·
+        Lattes: <a href={profile.lattesUrl} rel="noopener">{profile.lattesId}</a> ·
+        ORCID: <a href={profile.orcidUrl} rel="noopener">{profile.orcid}</a>
+      </p>
+      <button class="btn btn-primary no-print" id="print-cv" type="button" style="margin-top: 1rem;">
+        <Icon name="printer" size={16} /> Print / Save as PDF
+      </button>
+    </header>
+
+    <section class="cv-block">
+      <h2>Research interests</h2>
+      <p>{site.researchStatement}</p>
+      <p class="small muted">{profile.areas.join(" · ")}</p>
+    </section>
+
+    <section class="cv-block">
+      <h2>Education</h2>
+      <ul class="timeline">
+        {profile.formation.map((item) => (
+          <li>
+            <span class="period">{item.year}</span>
+            <h3>{item.degree} in {item.courseEn}</h3>
+            <p>{item.institution}</p>
+            {item.thesis && <p><em>{item.thesis}</em></p>}
+            {item.advisor && <p>Advisor: {item.advisor}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Appointments</h2>
+      <ul class="timeline">
+        {profile.positions.map((position) => (
+          <li>
+            <span class="period">{position.period}</span>
+            <h3>{position.role}</h3>
+            <p>{position.institution}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Current academic roles</h2>
+      <ul class="timeline">
+        {profile.roles.map((role) => (
+          <li>
+            <span class="period">{role.period}</span>
+            <h3>{role.role}</h3>
+            <p>{role.unit} · {profile.institution}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Awards and honors</h2>
+      <ul>
+        {profile.awards.map((award) => (
+          <li>
+            <strong>{award.title}</strong>{award.entity ? ` — ${award.entity}` : ""}{award.year ? ` (${award.year})` : ""}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Languages</h2>
+      <ul>
+        {profile.languages.map((language) => (
+          <li>
+            <strong>{language.name}</strong>
+            {language.native
+              ? " — native"
+              : ` — reading: ${language.reading || "—"}, writing: ${language.writing || "—"}, speaking: ${language.speaking || "—"}`}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Publications</h2>
+      <p>
+        {counts.publications} publications: {counts.journals} journal articles,
+        {counts.conferences} conference papers, {counts.chapters} book chapters, and
+        {counts.books} organized books. The complete list is available at
+        <a href="/publications/">/publications/</a>, with BibTeX and DOI links.
+      </p>
+      <h3>Selected publications</h3>
+      <ol class="prose">
+        {selectedPublications.map((pub) => (
+          <li>
+            {pub.authors.map(displayAuthor).join(", ")}. “{pub.title}.” <em>{pub.venue}</em>, {pub.year}.
+            {pub.doi && <> <a href={`https://doi.org/${pub.doi}`} rel="noopener">doi:{pub.doi}</a></>}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="cv-block">
+      <h2>Supervision</h2>
+      <p>
+        {counts.supervisions} completed undergraduate projects and
+        {counts.ongoingSupervisions} ongoing MSc dissertations in PPCA.
+      </p>
+      <ul class="prose">
+        {supervisions.ongoing.map((item) => (
+          <li>
+            {item.student} (MSc, in progress). <em>{item.title}</em>.
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2>Academic service</h2>
+      <ul>
+        <li>{counts.programCommittees} program committee memberships in international and Brazilian venues.</li>
+        <li>{counts.examinationBoards} examination boards ({boardSummary.map((item) => `${item.count} ${item.level}`).join(", ")}).</li>
+        <li>Reviewer for {service.reviewers.map(displayJournal).join(", ")}.</li>
+        <li>{service.organizingCommittees.length} events organized or co-organized.</li>
+      </ul>
+    </section>
+
+    <p class="small muted">
+      Last Lattes update: {profile.lattesUpdated}. This CV is generated from the
+      Lattes CV and curated content; the authoritative record is the
+      <a href={profile.lattesUrl} rel="noopener">Lattes CV</a>.
+    </p>
+  </div>
+
+  <button class="btn btn-primary cv-print-button no-print" id="print-cv-bottom" type="button">
+    <Icon name="printer" size={16} /> Print / Save as PDF
+  </button>
+
+  <script>
+    const printCv = () => window.print();
+    document.getElementById("print-cv")?.addEventListener("click", printCv);
+    document.getElementById("print-cv-bottom")?.addEventListener("click", printCv);
+  </script>
+</BaseLayout>

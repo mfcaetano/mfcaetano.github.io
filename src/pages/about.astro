@@ -1,0 +1,107 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import { counts, profile, site } from "../lib/site";
+---
+
+<BaseLayout
+  title="About"
+  description={`Biography, education, and research statement of ${profile.name}, ${profile.title} at the ${profile.institution}.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">About</p>
+      <h1>{profile.name}</h1>
+      <p class="lead">
+        {profile.title}, {profile.department}, {profile.institution}. Deputy Head of
+        Department (2026–2028) and faculty member of the Graduate Program in Applied
+        Computing (PPCA).
+      </p>
+    </header>
+
+    <div class="about-grid">
+      <div class="prose">
+        {site.bio.map((paragraph) => <p>{paragraph}</p>)}
+
+        <h2>Research statement</h2>
+        <p>{site.researchStatement}</p>
+
+        <h2>Education</h2>
+        <ul class="timeline">
+          {profile.formation.map((item) => (
+            <li>
+              <span class="period">{item.year}</span>
+              <h3>{item.degree} in {item.courseEn}</h3>
+              <p>{item.institution}</p>
+              {item.thesis && <p><em>{item.thesis}</em></p>}
+              {item.advisor && <p>Advisor: {item.advisor}</p>}
+            </li>
+          ))}
+        </ul>
+
+        <h2>Research interests</h2>
+        <ul>
+          <li>Wireless networks, medium access control, and cognitive radio.</li>
+          <li>5G/6G architectures and connectivity for remote areas.</li>
+          <li>Applied machine learning and computer vision for health, environment, and public services.</li>
+          <li>Distributed systems, cloud, NFV, and network operations.</li>
+        </ul>
+
+        <h2>Recognition</h2>
+        <ul>
+          {profile.awards.map((award) => (
+            <li>
+              <strong>{award.title}</strong>{award.entity ? ` — ${award.entity}` : ""}{award.year ? ` (${award.year})` : ""}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <aside class="stack-sm">
+        <figure class="hero-photo" style="width: 100%; justify-self: stretch;">
+          <picture>
+            <source type="image/webp" srcset="/images/caetano-400.webp 400w, /images/caetano-800.webp 800w" sizes="320px" />
+            <img
+              src="/images/caetano-400.jpg"
+              srcset="/images/caetano-400.jpg 400w, /images/caetano-800.jpg 800w"
+              sizes="320px"
+              width="400"
+              height="400"
+              alt={`Portrait of ${profile.name}`}
+            />
+          </picture>
+        </figure>
+
+        <div class="card">
+          <p class="eyebrow">At a glance</p>
+          <p class="small">
+            <strong>{counts.publications}</strong> publications<br />
+            <strong>{counts.projects}</strong> research projects<br />
+            <strong>{counts.supervisions + counts.ongoingSupervisions}</strong> supervisions<br />
+            <strong>{counts.examinationBoards}</strong> examination boards
+          </p>
+          <hr />
+          <p class="small">
+            <strong>Areas</strong><br />
+            {profile.areas.join(" · ")}
+          </p>
+          <p class="small">
+            <strong>Languages</strong><br />
+            {profile.languages.map((language) => `${language.name}${language.native ? " (native)" : ""}`).join(" · ")}
+          </p>
+          <hr />
+          <ul class="footer-links">
+            <li><a href={profile.lattesUrl} rel="noopener">Lattes CV</a></li>
+            <li><a href={profile.orcidUrl} rel="noopener">ORCID</a></li>
+            <li><a href={profile.scholarUrl} rel="noopener">Google Scholar</a></li>
+            <li><a href={profile.githubUrl} rel="noopener">GitHub</a></li>
+            <li><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+          </ul>
+          <p style="margin-top: 1rem;">
+            <a class="btn btn-secondary" href="/cv/">Full CV <Icon name="arrow-right" size={15} /></a>
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

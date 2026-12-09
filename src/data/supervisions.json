@@ -1,0 +1,255 @@
+{
+  "concluded": [
+    {
+      "year": 2026,
+      "title": "Implementação de LLMs no Contexto de Redes Programáveis para Geração Automatizada de Código",
+      "student": "DAVI ARAUJO BADY CASSEB",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Software",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2026,
+      "title": "Uma Solução Baseada em ESP-NOW para Otimização da Telemetria em Veículos Baja SAE",
+      "student": "GUSTAVO FALCOMER PONTES VIEGAS",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia Mecatrônica",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2026,
+      "title": "Detecção e Resolução Estática de Conflitos em Redes Baseadas em Intenções",
+      "student": "Roberto Rodrigues Macedo Junior",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2022,
+      "title": "Abordagem Baseada em Aprendizagem de Máquina para a Identificação de Sinais de Comportamento Depressivo na Rede Social Twitter",
+      "student": "Luan Mendes Gonçalves Freitas",
+      "institution": "Universidade de Brasília",
+      "course": "Computação",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2022,
+      "title": "Estudo de Viabilidade na Utilização da Tecnologia LoRa no Contexto de NFV's",
+      "student": "Rafael Amaral Soares",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2021,
+      "title": "Cliente DASH: Estratégias de Melhoria na Compreensão e Análise de Desempenho de Algoritmos Adaptativos de Streaming",
+      "student": "Gustavo Costa de Souza",
+      "institution": "Universidade de Brasília",
+      "course": "Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2020,
+      "title": "Um Estudo de Modelos de Previsão Lineares em Séries Temporais",
+      "student": "Guilherme Neves Souza",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2019,
+      "title": "Um Protocolo de Controle de Acesso Baseado em Rede Neural Recorrente Para Comunicação Oportunística em Redes Wifi",
+      "student": "Laís Mendes Gonçalves",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2018,
+      "title": "Integração da Lógica de Replicação de Máquinas de Estados ao Kubernetes",
+      "student": "Felipe Borges Albuquerque",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2016,
+      "title": "Protocolos de acesso ao meio: estudo e otimização dos rádios cognitivos",
+      "student": "Alon Mota Lourenço",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2016,
+      "title": "Um Estudo Comparativo Entre Protocolos de Controle de Acesso ao Meio Baseados em Pontos de Encontros Para Múltiplos Canais Ortogonais",
+      "student": "José Melo de Assis Fonseca",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2016,
+      "title": "Estudo de Protocolos de Roteamento em Ambientes de Rede Ad Hoc Multi-hop Com Múltiplos Canais Ortogonais",
+      "student": "Lucas Avelino de Lima Jacinto",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2015,
+      "title": "Proposta e Avaliação de Um Mecanismo Para Acelerar a Busca em Cadeias de Caracteres Utilizando CPGPU",
+      "student": "Lucas Saad Nogueira Nunes",
+      "institution": "Universidade de Brasília",
+      "course": "Engenharia de Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2015,
+      "title": "Um Sistemas Colaborativo de Cache para Stream de Videos na Internet",
+      "student": "Ronie Rodrigo de Athaydes e Tobias Astoni Sena",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2014,
+      "title": "Análise de Conformidade da Segurança da Rede Computacional da ACMD com as Normas do GSI/PR",
+      "student": "Daniel de Souza Santos",
+      "institution": "Universidade de Brasília",
+      "course": "Curso de Especialização em Gestão de Segurança",
+      "level": "Specialization monograph",
+      "natureRaw": "MONOGRAFIA_DE_CONCLUSAO_DE_CURSO_APERFEICOAMENTO_E_ESPECIALIZACAO"
+    },
+    {
+      "year": 2014,
+      "title": "Avaliação do Mecanismo de Acesso CSMA/CA em Ambiente de Múltiplus Canais",
+      "student": "Lucas Saad Nogueira Nunes",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2014,
+      "title": "Proteção da Informação Classificada no Posto de Controle",
+      "student": "Luciano Aguiar Brandão",
+      "institution": "Universidade de Brasília",
+      "course": "Curso de Especialização em Gestão de Segurança",
+      "level": "Specialization monograph",
+      "natureRaw": "MONOGRAFIA_DE_CONCLUSAO_DE_CURSO_APERFEICOAMENTO_E_ESPECIALIZACAO"
+    },
+    {
+      "year": 2014,
+      "title": "UM PANORAMA GERAL SOBRE A IMPLEMENTAÇÃO DAS EQUIPES DE TRATAMENTO E RESPOSTA A INCIDENTES DE REDE NO EXÉRCITO BRASILEIRO",
+      "student": "Rômulo Bolson",
+      "institution": "Universidade de Brasília",
+      "course": "Curso de Especialização em Gestão de Segurança",
+      "level": "Specialization monograph",
+      "natureRaw": "MONOGRAFIA_DE_CONCLUSAO_DE_CURSO_APERFEICOAMENTO_E_ESPECIALIZACAO"
+    },
+    {
+      "year": 2013,
+      "title": "Avaliação em Cenários Móveis Heterogêneos do Mecanismo de Acesso CSMA/CA",
+      "student": "Lucas Saad Nogueira Nunes",
+      "institution": "Universidade de Brasília",
+      "course": "Ciência da Computação",
+      "level": "Scientific initiation",
+      "natureRaw": "INICIACAO_CIENTIFICA"
+    },
+    {
+      "year": 2011,
+      "title": "Um Protocolo de Acesso ao Meio Baseado na Análise de Disponibilidade do Espectro",
+      "student": "Felipe de Moraes Modesto",
+      "institution": "Universidade de Brasília",
+      "course": "Bacharelado em Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2011,
+      "title": "Tratamento do Problema de Surdez de Antenas em Ambientes que Utilizam Transmissões Direcionais",
+      "student": "Pedro Rogério Vieira Dias",
+      "institution": "Universidade de Brasília",
+      "course": "Bacharelado em Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2011,
+      "title": "Um Protocolo de Roteamento em Múltiplos Canais Eficiente em Energia e Tempo de Comunicação",
+      "student": "Thiago Fernandes Neves",
+      "institution": "Universidade de Brasília",
+      "course": "Bacharelado em Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2010,
+      "title": "Posicionamento de Conversores de Comprimento de Onda em Redes Ópticas",
+      "student": "Alex Rodrigo Oliviera e Lucas de Melo Guimarães",
+      "institution": "Universidade de Brasília",
+      "course": "Bacharelado em Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2010,
+      "title": "Agregação de Pacotes em Transmissões VOIP Sobre Redes Sem Fio Saturadas",
+      "student": "Paulo Henrique Azêvedo Filho",
+      "institution": "Universidade de Brasília",
+      "course": "Bacharelado em Ciência da Computação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    },
+    {
+      "year": 2009,
+      "title": "Sistemas de Detecção de Intrusão",
+      "student": "Cayo César Mateus Rodrigues",
+      "institution": "Faculdade Fortium",
+      "course": "Bacharelado em Sistemas de Informação",
+      "level": "Undergraduate thesis",
+      "natureRaw": "TRABALHO_DE_CONCLUSAO_DE_CURSO_GRADUACAO"
+    }
+  ],
+  "ongoing": [
+    {
+      "year": 2023,
+      "title": "Alocação de recursos em Redes IBN",
+      "student": "Heitor Gomes Pereira",
+      "institution": "Universidade de Brasília",
+      "course": "Programa de Pós-Graduação em Computação Aplicada",
+      "level": "MSc dissertation"
+    },
+    {
+      "year": 2023,
+      "title": "Previsão de Irregularidades em Pregões a Partir de Indícios Fracos",
+      "student": "João Batista Rodrigues Fonseca",
+      "institution": "Universidade de Brasília",
+      "course": "Computação Aplicada",
+      "level": "MSc dissertation"
+    },
+    {
+      "year": 2019,
+      "title": "Avaliação de Performance de Plataforma Para Detecção de Tráfego Anômalo em Rede",
+      "student": "ERASMO RIBEIRO DE LIMA",
+      "institution": "Universidade de Brasília",
+      "course": "Computação Aplicada",
+      "level": "MSc dissertation"
+    }
+  ]
+}

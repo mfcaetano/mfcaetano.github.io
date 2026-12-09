@@ -1,0 +1,596 @@
+[
+  {
+    "id": "p2024-inspire-6g-intent-based-network-prospecting-and-evaluation-t",
+    "title": "INSPIRE 6G: Intent-based Network Prospecting and Evaluation Tool for 6G",
+    "start": 2024,
+    "end": null,
+    "status": "ongoing",
+    "nature": "Research",
+    "description": "Este projeto de pesquisa tem como objetivo desenvolver uma ferramenta para avaliação e otimização de Redes Baseadas em Intenção (IBN) no contexto de redes 6G. Com o rápido avanço tecnológico na área de componentes eletrônicos e telecomunicações, a softwarização da rede tem se tornado fundamental para a próxima geração de redes de telecomunicações, como 5G e 6G. As redes IBN, que utilizam técnicas de Aprendizado de Máquina e Inteligência Artificial, têm o potencial de trazer flexibilidade, agilidade e simplificação para a infraestrutura de rede. No entanto, enfrentamos desafios significativos na criação e gestão de redes IBN. Um dos desafios identificados é a falta de um conjunto de ferramentas para a avaliação dessas redes. Neste projeto, propomos o desenvolvimento de um framework IBN que permitirá a construção e avaliação de cenários de redes IBN. O framework será integrado ao emulador de redes Mininet1, amplamente utilizado pela comunidade acadêmica de redes, proporcionando um ambiente flexível e realista para testes e simulações. Outro desafio abordado neste projeto é a resolução de conflitos e a alocação eficiente de recursos em redes IBN. Pretende-se explorar heurísticas baseadas em Inteligência Artificial para resolver esses problemas complexos. Ao considerar a resolução de conflitos e a alocação de recursos de forma conjunta, espera-se alcançar melhores taxas de alocação e utilização dos recursos de rede. O projeto seguirá uma metodologia que inclui a revisão bibliográfica, a definição dos requisitos do framework, o projeto e implementação do framework, além de testes e avaliação de desempenho. Serão realizados experimentos utilizando diferentes cenários de redes IBN para validar a eficácia e a eficiência da ferramenta proposta, bem como a comparação com outras potenciais soluções similares, quando existentes na literatura. Espera-se que o resultado deste projeto contribua para o avanço das redes IBN no contexto do 6G, fornecendo uma ferramenta com código aberto, prática e flexível para avaliação, otimização e simulação dessas redes. Além disso, a abordagem conjunta da resolução de conflitos e alocação de recursos pode trazer contribuições valiosas para melhorar o desempenho e a utilização dos recursos de rede. Por fim, o desenvolvimento deste projeto gerará vários impactos positivos tanto para a comunidade acadêmica do Distrito Federal, quanto para a comunidade internacional, tendo em vista a colaboração prevista com a University of Braunschweig, Alemanha.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      },
+      {
+        "name": "Marcelo Antonio Marotta",
+        "coordinator": false
+      },
+      {
+        "name": "Andre Costa Drummond",
+        "coordinator": false
+      },
+      {
+        "name": "Lucas Rodrigues Costa",
+        "coordinator": false
+      },
+      {
+        "name": "Heitor Gomes Pereira",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 5,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2022-gigasistemica-identificacao-automatica-de-doencas-sistemicas",
+    "title": "GigaSistemica: Identificação automática de doenças sistêmicas em exames de imagem odontológicos",
+    "start": 2022,
+    "end": null,
+    "status": "ongoing",
+    "nature": "Research",
+    "description": "Este projeto possui como objetivo geral o desenvolvimento de algoritmos de aprendizado de máquinas, incluindo redes neurais convolucionais (RNC), com a finalidade de estabelecer o diagnóstico precoce de doenças sistêmicas crônicas que apresentam grande prevalência e alta morbidade, ou predizer o aparecimento destas doenças, a partir de imagens odontológicas. Para tal finalidade, imagens de radiografias panorâmicas odontológicas (RP) e de tomografias computadorizadas de feixe cônico (TCFC) serão utilizadas como dados de entrada destes algoritmos para diagnosticar precocemente ou ainda predizer doenças sistêmicas, como doenças cardiovasculares, diabetes tipo 2 e osteoporose. Da mesma forma, o uso destas ferramentas poderá, em um futuro próximo, predizer doenças sistêmicas crônicas, pela identificação automatizada de padrões não perceptíveis ao olho humano. Para investigar essa possibilidade foi constituído um projeto em uma parceria da Universidade de Brasília, área de Odontologia, área de Computação e área de Processamento de Imagens com a Redecomep GigaCandanga, que se constitui em uma rede metropolitana de educação e pesquisa. A equipe do projeto consta com especialistas nas diversas áreas de conhecimento envolvidas, assim como com a infraestrutura básica necessária para a implementação do projeto.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Marcelo Antonio Marotta",
+        "coordinator": false
+      },
+      {
+        "name": "Lucas Rodrigues Costa",
+        "coordinator": false
+      },
+      {
+        "name": "Paulo Angelo Alves Resende",
+        "coordinator": false
+      },
+      {
+        "name": "Mylene Christine Queiroz de Farias",
+        "coordinator": true
+      },
+      {
+        "name": "André Ferreira Leite",
+        "coordinator": false
+      },
+      {
+        "name": "Carla Ruffeil Moreira Mesquita",
+        "coordinator": false
+      },
+      {
+        "name": "Nilce Santos de Melo",
+        "coordinator": false
+      },
+      {
+        "name": "Paulo Tadeu de Souza Figueiredo",
+        "coordinator": false
+      },
+      {
+        "name": "Bruno Macchiavello Espinoza",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 10,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2022-semfogo-df",
+    "title": "SEMFOGO-DF",
+    "start": 2022,
+    "end": null,
+    "status": "ongoing",
+    "nature": "Research",
+    "description": "O projeto SEMFOGO-DF tem como objetivo desenvolver uma solução dentro do contexto de Cidades Inteligentes, ao aplicar algoritmos de Inteligência Artificial (IA) e Visão Computacional (VC) para identificar incêndios, com o intuito de dar um apoio tecnológico ao Corpo de Bombeiros Militar do Distrito Federal (CBM-DF) no tratamento rápido de emergências, com base na análise confiável e inteligente de informações coletadas de forma distribuída e automatizada na área de Brasília-DF. O foco especial da solução proposta são os incidentes de incêndios na região metropolitana e cerrado de Brasília. O projeto propõe a implementação de um marco de referência (framework) que permitirá a captura de imagens de vídeo e o seu processamento em tempo real para identificar sinistros e disparar alarmes quando detectados. As imagens serão obtidas através de câmeras instaladas em pontos estratégicos da cidade. Neste projeto, a proposta é que o primeiro ponto de instalação das câmeras seja a torre de TV digital. A transmissão das imagens será feita através da infraestrutura de conectividade óptica de alta velocidade da Redecomep administrada pela Gigacandanga.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": true
+      },
+      {
+        "name": "Eduardo A. P. Alchieri",
+        "coordinator": false
+      },
+      {
+        "name": "Daniel da Costa Araújo",
+        "coordinator": false
+      },
+      {
+        "name": "Paulo Angelo Alves Resende",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 5,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2025-visita-tecnica-a-universidade-technische-universitat-carolo",
+    "title": "Visita Técnica a Universidade Technische Universität Carolo-Wilhelmina zu Braunschweig",
+    "start": 2025,
+    "end": 2025,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Projeto de visita técnica aprovado e financiado pela FAPDF para a realização de visita técnica científica junto ao Technische Universität Carolo-Wilhelmina zu Braunschweig, na cidade de Braunschweig, Alemanha, sob o convite do Profa. Dra. Admela Jukan, durante o período compreendido entre 01/03/25 e 14/03/25. Esta visita esteve no contexto do Memorando de Entendimento (MOU) #204, publicado no DOU 23/10/2020, Seção 3, Página 101, SEI 23106.012246/2020-01.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 1,
+    "funders": [],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2023-visita-tecnica-a-universidade-technische-universitat-carolo",
+    "title": "Visita Técnica a Universidade Technische Universität Carolo-Wilhelmina zu Braunschweig",
+    "start": 2023,
+    "end": 2023,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Projeto de visita técnica aprovado e financiado pela FAPDF para a realização de visita técnica científica junto ao Technische Universität Carolo-Wilhelmina zu Braunschweig, na cidade de Braunschweig, Alemanha, sob o convite do Profa. Dra. Admela Jukan, durante o período compreendido entre 04/12/23 e 18/12/23. Esta visita esteve no contexto do Memorando de Entendimento (MOU) #204, publicado no DOU 23/10/2020, Seção 3, Página 101, SEI 23106.012246/2020-01.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 1,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2022-visita-tecnica-a-universidade-technische-universitat-carolo",
+    "title": "Visita Técnica a Universidade Technische Universität Carolo-Wilhelmina zu Braunschweig",
+    "start": 2022,
+    "end": 2022,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Projeto de visita técnica aprovado e financiado pela FAPDF para a realização de visita técnica científica junto ao Technische Universität Carolo-Wilhelmina zu Braunschweig, na cidade de Braunschweig, Alemanha, sob o convite do Profa. Dra. Admela Jukan, durante o período compreendido entre 10/09/22 e 07/10/22, totalizando 28 dias. Esta visita esteve no contexto do Memorando de Entendimento (MOU) #204, publicado no DOU 23/10/2020, Seção 3, Página 101, SEI 23106.012246/2020-01.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 1,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2021-giga-soc-um-estudo-de-viabilidade-para-implementacao-de-um-s",
+    "title": "Giga-SOC: Um Estudo de Viabilidade para Implementação de um Security Operations Center (SOC) no Âmbito da GigaCandanga",
+    "start": 2021,
+    "end": 2023,
+    "status": "completed",
+    "nature": "Research",
+    "description": "A associação GigaCandanga [3] é uma Instituição Científica, Tecnológica e de Inovação (ICT), constituída na forma de associação civil sem fins de lucro, com a missão de promover o desenvolvimento tecnológico e disponibilizar soluções inovadoras voltadas para demandas sociais. A instituição mantém a rede acadêmica avançada que integra instituições de pesquisa e de ensino superior na região do Distrito Federal e que faz parte da infraestrutura de Ciência e Tecnologia do Sistema de Rede Nacional de Ensino e Pesquisa (RNP). Atualmente a rede possui mais de 550 km, alcançando todas as regiões administrativas do DF e conectando 46 instituições, dentre elas, a Universidade de Brasília. A rede é baseada numa infraestrutura de fibras ópticas própria. Isto permite que as instituições de pesquisa e ensino superior explorem o potencial de conectividade em um patamar que não é oferecido pelos serviços comerciais. A capacidade mínima de qualquer conexão é de 1Gbps, podendo ser expandida facilmente conforme a demanda. Sua capacidade e infraestrutura tecnológica, aliada à conexão direta nas fibras ópticas, permitem a implantação de serviços e projetos tecnológicos que demandam compartilhamento remoto de armazenamento, processamento distribuído de alto desempenho, além de comunicação e compartilhamento de aplicações e serviços inovadores, disponíveis aos participantes das redes acadêmicas avançadas, no país e no mundo.Dado o tamanho da sua infraestrutura de interconexão, complexidade e sua importância estratégica para a nossa região do Distrito Federal, problemas relacionados ao o seu bom funcionamento e a otimização no uso de seus recursos são objeto de constante atenção. Segundo o relatório anual de segurança [1], publicado pela Rede Nacional de Ensino e Pesquisa através do sistema CAIS1 , no ano de 2020 foram reportados aproximadamente 220 mil alertas de vulnerabilidades de segurança detectadas em seu sistema nacional. Desses, os cinco principais tipos de vulnerabilidades reportadas permitem a exploração de ataques que possam se traduzir em vazamento de dados através do acesso indevido à informação. O processo de monitoramento, identificação e correção de falhas de segurança é fundamental para a proteção da infraestrutura e da manutenção no correto funcionamento dos serviços de rede providos.Neste contexto, o projeto de estudo de viabilidade de implantação de SOC tem como objetivos: i) avaliação da infraestrutura e o mapeamento dos serviços existentes; ii) estudo da aderência da arquitetura SOC a infraestrutura da GigaCandanga; ii) propor modelos computacionais e de Inteligência artificial que permitam a identificação automática de anomalias de tráfego na rede; iii) propor a utilização de tecnologias e plataformas que permitam a identificação de vulnerabilidades na rede e a aplicação de modelos inteligentes desenvolvidos.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 1,
+    "funders": [
+      "Associação GigaCandanga"
+    ],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2017-5g-range-remote-area-access-network-for-5th-generation",
+    "title": "5G-RANGE Remote area Access Network for 5th Generation",
+    "start": 2017,
+    "end": 2021,
+    "status": "completed",
+    "nature": "Research",
+    "description": "O projeto 5G-RANGE, aprovado na 4a Chamada EU-BR em TICS, tem como objetivo projetar, desenvolver, implementar e validar os mecanismos para permitir que a rede 5G forneça uma solução economicamente eficaz para o acesso à Internet para áreas remotas. No projeto 5G-RANGE, acreditamos que é possível adaptar e criar uma nova tecnologia 5G que seja flexível o suficiente para operar tanto em áreas urbanas quanto rurais. Essa tecnologia abordará casos de uso importantes, incluindo aplicativos para agronegócios, serviços rodoviários e acesso remoto à Internet. Os elementos combinados de alto custo do espectro e baixa densidade populacional são as principais barreiras para a implantação generalizada do acesso à banda larga da Internet em áreas remotas. A fim de reduzir os custos de implantação, em 5G-RANGE nos propomos a alavancar no uso oportunista de TVWS (TV White Spaces) nas bandas VHF (Very High Frequency) e UHF (Ultra High Frequency). Uma abordagem livre de licença e oportunista para a exploração do TVWS reduz significativamente o custo de operação da rede. As bandas VHF e UHF também exibem propriedades de propagação de sinal muito boas, permitindo ampla cobertura de área.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": true
+      },
+      {
+        "name": "Eduardo Adilio Pelinson Alchieri",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 4,
+    "funders": [],
+    "role": "Member"
+  },
+  {
+    "id": "p2016-eubrasilcloudforum",
+    "title": "EUBrasilCloudForum",
+    "start": 2016,
+    "end": 2018,
+    "status": "completed",
+    "nature": "Research",
+    "description": "O projeto EUBRASILCLOUDFORUM, aprovado na 3a Chamada Pública Conjunta em TICS lançada pelo MCTI e pela Comissão Européia tem como parceiros do lado brasileiro a UnB (Coordenadora do Projeto), a UFSC e a USP. Do lado europeu os parceiros são a Universidade de Coimbra, o Waterford Institute of Technology e a IT-Trust Services. O projeto apresenta detalhamento do estado de arte em computação em nuvem. O projeto tem como objetivo principal estruturar um fórum de engajamento orientado à comunidade científica que permita o diálogo sobre políticas e pesquisas em Computação em Nuvem, produzir um roadmap de pesquisa e inovação entre Brasil e Europa para Computação em Nuvem e organizar e apoiar eventos científicos cujo foco seja a Computação em Nuvem. O projeto tem uma duração de 24 meses e será avaliado trimestralmente pelo CTIC/RNP (Centro de Tecnologias da Informação e Comunicação), órgão de fomento em pesquisa do MCTI.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": true
+      },
+      {
+        "name": "João Gondim",
+        "coordinator": false
+      },
+      {
+        "name": "Eduardo Adilio Pelinson Alchieri",
+        "coordinator": false
+      },
+      {
+        "name": "Moacyr Martucci Junior",
+        "coordinator": false
+      },
+      {
+        "name": "Antonio Augusto Frohlich",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 6,
+    "funders": [],
+    "role": "Member"
+  },
+  {
+    "id": "p2010-desenvolvimento-de-metodologias-e-tecnicas-para-a-integracao",
+    "title": "DESENVOLVIMENTO DE METODOLOGIAS E TÉCNICAS PARA A INTEGRAÇÃO EFICIÊNTE DE REDES SEM FIO NA INTERNET DO FUTURO",
+    "start": 2010,
+    "end": 2012,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Este projeto tem como objetivo definir e analisar a implementação de um modelo analítico e experimental junto a em um ambiente que integre várias tecnologias de rede para o estudo de tecnologias e tendências na arquitetura da Internet do Futuro. Assim também, a implementação e desenvolvimento de tecnologias avançadas para a engenharia de tráfego em redes sem fio com aplicações multimídia com foco especial em serviços móveis, QoS e aplicações dependentes do contexto, e provisionamento de QoS; estudo de técnicas de garantia de QoS em redes de acesso na presença de tráfego multimídia assim como a proposição de metodologias para enfoques adaptativos em termos de planejamento, desenvolvimento, gerenciamento e escalabilidade; desenvolvimento de modelos de tráfego e otimização para tráfego multimídia em ambientes sem fio e desenvolvimento de protocolos para roteamento adaptativo, agregação de tráfego ao se considerar diferentes planos de controle, arquiteturas cross-layer, roteamento multicast, roteamento em redes sem fio multi-hop e alocação dinâmica de banda.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": true
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": false
+      },
+      {
+        "name": "João Gondim",
+        "coordinator": false
+      },
+      {
+        "name": "Célia Ghedini Ralha",
+        "coordinator": false
+      },
+      {
+        "name": "Marcelo Menezes de Carvalho",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 6,
+    "funders": [
+      "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2009-um-estudo-laboratorial-dos-problemas-de-comunicacao-de-rede",
+    "title": "UM ESTUDO LABORATORIAL DOS PROBLEMAS DE COMUNICAÇÃO DE REDE ASSOCIADOS AOS SERVIÇOS DE MONITORAMENTO DE SAÚDE E TECNOLOGIAS AAL (AMBIENT ASSISTED LIVING)",
+    "start": 2009,
+    "end": 2011,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Este projeto propõe o estudo dos problemas de comunicação de rede associados aos serviços de monitoramento de pacientes e tecnologias AAL (Ambient Assisted Living), através da implementação de um laboratório físico e um ambiente de simulação, para essas tecnologias, o qual permitirá a criação de grupos de competência, no distrito federal, nos serviços de monitoramento de pacientes e tecnologias AAL. Considerando que o Brasil em 2025 será o país com a 6ª população idosa do mundo, o uso de tecnologias de monitoramento e AAL, que permitam o acompanhamento dessa população, resultará em economia de recursos com a redução nos chamados indevidos para resgate e um melhor acompanhamento do paciente, evitando assim, o agravamento de problemas pelo Sistema de Saúde Brasileiro e desta forma, contribuindo para uma melhora na qualidade de vida da população idosa.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": true
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": false
+      },
+      {
+        "name": "Célia Ghedini Ralha",
+        "coordinator": false
+      },
+      {
+        "name": "Marcelo Menezes de Carvalho",
+        "coordinator": false
+      },
+      {
+        "name": "Vander Ramos Alves",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 6,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2008-caracterizacao-e-otimizacao-de-trafego-multimidia-em-redes-s",
+    "title": "CARACTERIZAÇÃO E OTIMIZAÇÃO DE TRÁFEGO MULTIMÍDIA EM REDES SEM FIO",
+    "start": 2008,
+    "end": 2010,
+    "status": "completed",
+    "nature": "Research",
+    "description": "O objetivo deste projeto de pesquisa é sistematizar um conjunto de ações para o desenvolvimento de um ambiente laboratorial que permita a modelagem do tráfego multimídia em redes wireless",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": false
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 3,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2008-gectar-gerador-e-caracterizador-de-trafego-com-analisador-de",
+    "title": "GECTAR - Gerador e Caracterizador de Tráfego com Analisador de Rede",
+    "start": 2008,
+    "end": 2010,
+    "status": "completed",
+    "nature": "Research",
+    "description": "É proposto o desenvolvimento de um software de código aberto e multiplataforma para a geração e caracterização de tráfego multimídia em uma rede de alta velocidade. O software a ser desenvolvido neste projeto deve permitir a geração de diversos tipos de tráfego, a inferência estatística sobre séries reais de tráfego, o monitoramento de uma rede multimídia e a coleta de métricas de QoS.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": false
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": true
+      },
+      {
+        "name": "João Gondim",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 4,
+    "funders": [
+      "Fundação de Apoio à Pesquisa do Distrito Federal"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2008-metodologias-para-a-caracterizacao-de-parametros-e-a-otimiza",
+    "title": "METODOLOGIAS PARA A CARACTERIZAÇÃO DE PARÂMETROS E A OTIMIZAÇÃO DO PLANEJAMENTO EM REDES WIRELESS",
+    "start": 2008,
+    "end": 2010,
+    "status": "completed",
+    "nature": "Research",
+    "description": "O objetivo geral deste projeto de pesquisa é sistematizar um conjunto de ações para o desenvolvimento de um ambiente laboratorial para a modelagem do tráfego multimídia e parâmetros de transmissão em redes wireless, com o propósito de suportar eficientemente ações na área de planejamento de redes, particularmente nas tarefas de dimensionamento de elementos de rede, controle de admissão, cálculo de métricas de QoS e policiamento de tráfego.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": true
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": false
+      },
+      {
+        "name": "João Gondim",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 4,
+    "funders": [
+      "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2008-projeto-wifionspot-cnpq",
+    "title": "Projeto WifiOnSpot - CNPq",
+    "start": 2008,
+    "end": 2009,
+    "status": "completed",
+    "nature": "Research",
+    "description": "O objetivo geral deste projeto de pesquisa é sistematizar um conjunto de ações para o desenvolvimento de um ambiente laboratorial para a modelagem do tráfego multimídia e parâmetros de transmissão em redes wireless, com o propósito de suportar eficientemente ações na área de planejamento de redes, particularmente nas tarefas de dimensionamento de elementos de rede, controle de admissão, cálculo de métricas de QoS e policiamento de tráfego.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": true
+      },
+      {
+        "name": "Priscila América Solís Mendez Barreto",
+        "coordinator": false
+      }
+    ],
+    "teamSize": 3,
+    "funders": [],
+    "role": "Member"
+  },
+  {
+    "id": "p2007-projeto-rnp-ruca-rede-um-computador-por-aluno",
+    "title": "Projeto RNP-RUCA (Rede Um Computador por Aluno)",
+    "start": 2007,
+    "end": 2007,
+    "status": "completed",
+    "nature": "Extension",
+    "description": "O Projeto RUCA tem como objetivo avaliar os protótipos do OLPC (One Laptop Per Child) no que se refere a capacidade de comunicação e conexão.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 2,
+    "funders": [
+      "Rede Nacional de Ensino e Pesquisa"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2005-comad",
+    "title": "ComAD",
+    "start": 2005,
+    "end": 2006,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Desenvolvimento de pesquisa na interação entre ambientes de sensores sem fio e configurações de alto desempenho. É alvo dessa pesquisa estudar formas de obtenção de dados de configurações de tempo-real, da rede de sensores, fazer o processamento desses dados em ambientes do tipo cluster e on-line enviar a informação processada para dispositivos móveis.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 1,
+    "funders": [],
+    "role": "Coordinator"
+  },
+  {
+    "id": "p2005-grael-browser-html-para-aparelhos-celulares",
+    "title": "GRAEL - Browser HTML para aparelhos celulares",
+    "start": 2005,
+    "end": 2008,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Desenvolvimento de um sistema para auxílio a visualização de páginas HTML da internet em dispositivos móveis.",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jacir Luiz Bordim",
+        "coordinator": false
+      },
+      {
+        "name": "Alba Cristina M. A. de Melo",
+        "coordinator": false
+      },
+      {
+        "name": "Carla Denise Castanho",
+        "coordinator": false
+      },
+      {
+        "name": "Ricardo Pezzuol Jacobi",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 5,
+    "funders": [
+      "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+    ],
+    "role": "Member"
+  },
+  {
+    "id": "p2003-software-livre",
+    "title": "Software Livre",
+    "start": 2003,
+    "end": 2004,
+    "status": "completed",
+    "nature": "Other",
+    "description": "Catalizar os esforços de uso, divulgação e desenvolvimento de software livre no estado de Santa Catarina, estabelecendo redes de contatos, criando uma comunidade virtual, proporcionando oportunidades de capacitação, seminários de sensibilização e evangelização, etc..",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Jose Eduardo De Lucca",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 2,
+    "funders": [],
+    "role": "Member"
+  },
+  {
+    "id": "p2002-i2tv-interactive-tv-for-internet2-set-top-boxes",
+    "title": "I2TV: Interactive TV for Internet2 (set-top boxes)",
+    "start": 2002,
+    "end": 2003,
+    "status": "completed",
+    "nature": "Research",
+    "description": "Infra-estrutura Internet2 para Desenvolvimento e Teste de Programas e Ferramentas para TV Interativa O projeto I2TV tem por objetivo dar suporte à formação de um consórcio para desenvolvimento e teste de aplicações e ferramentas para TV Interativa em ambiente Internet2. Fazem parte do consórcio as universidades UFRN, PUC-Rio, USP-SP e UFSC e as emissoras de televisão TVU-RN, TVE-RJ, TV Cultura-SP e TV Cultura-SC. O projeto prevê o estudo dos três componentes essenciais em aplicações interativas de vídeo digital em banda larga: a geração de conteúdo, os exibidores (formatadores) temporais, presentes nos set-top boxes, e os sistemas (redes) de suporte a distribuição..",
+    "team": [
+      {
+        "name": "Marcos Fagundes Caetano",
+        "coordinator": false
+      },
+      {
+        "name": "Guido Lemos de Souza",
+        "coordinator": true
+      }
+    ],
+    "teamSize": 2,
+    "funders": [],
+    "role": "Member"
+  }
+]

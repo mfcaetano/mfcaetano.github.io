@@ -1,0 +1,19 @@
+---
+import { displayAuthor, isSelf } from "../lib/site";
+
+interface Props {
+  authors: string[];
+}
+
+const { authors } = Astro.props;
+const escapeHtml = (value: string) =>
+  value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const html = authors
+  .map((author, index) => {
+    const name = escapeHtml(displayAuthor(author));
+    return `${index > 0 ? ", " : ""}${isSelf(author) ? `<strong class="self">${name}</strong>` : name}`;
+  })
+  .join("");
+---
+
+<span class="pub-authors" set:html={html} />

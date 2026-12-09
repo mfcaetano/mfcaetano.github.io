@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import { profile, site } from "../lib/site";
+---
+
+<BaseLayout
+  title="Contact"
+  description={`Contact ${profile.name}, ${profile.title} at the ${profile.institution}.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Contact</p>
+      <h1>Contact</h1>
+      <p class="lead">
+        For research collaboration, MSc supervision, talks, or student meetings,
+        e-mail is the best way to reach me.
+      </p>
+    </header>
+
+    <div class="contact-panel">
+      <div class="stack-sm">
+        <div class="card">
+          <p class="eyebrow">E-mail</p>
+          <p style="font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem;">
+            <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          </p>
+          <p class="small muted">
+            I usually reply within a few working days. For prospective students,
+            please include a short description of your background and interests.
+          </p>
+          <a class="btn btn-primary" href={`mailto:${profile.email}`}>
+            <Icon name="mail" size={16} /> Send an e-mail
+          </a>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Postal address</p>
+          <p>
+            {profile.department}<br />
+            {profile.institution}<br />
+            {site.contact.address.map((line) => <>{line}<br /></>)}
+          </p>
+          <p class="small muted" style="margin-bottom: 0;">
+            {site.contact.office}
+          </p>
+        </div>
+      </div>
+
+      <div class="stack-sm">
+        <div class="card">
+          <p class="eyebrow">Profiles</p>
+          <ul class="footer-links">
+            <li><a href={profile.lattesUrl} rel="noopener">Lattes CV</a></li>
+            <li><a href={profile.orcidUrl} rel="noopener">ORCID</a></li>
+            <li><a href={profile.scholarUrl} rel="noopener">Google Scholar</a></li>
+            <li><a href={profile.githubUrl} rel="noopener">GitHub</a></li>
+            <li><a href={profile.sigaaUrl} rel="noopener">SIGAA</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Prospective students</p>
+          <p class="small" style="margin-bottom: 0;">{site.contact.note}</p>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Office hours</p>
+          <p class="small" style="margin-bottom: 0;">
+            By appointment. Please e-mail to schedule a meeting or a short video call.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,196 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import { counts, currentCourses, profile, site, supervisions, teaching } from "../lib/site";
+
+const groups = [
+  { id: "core", label: "Core courses", items: teaching.undergraduate.filter((course) => course.category === "core") },
+  { id: "topics", label: "Topics and studies", items: teaching.undergraduate.filter((course) => course.category === "topics") },
+  { id: "projects", label: "Capstone and thesis projects", items: teaching.undergraduate.filter((course) => course.category === "projects") },
+  { id: "other", label: "Other courses", items: teaching.undergraduate.filter((course) => course.category === "other") },
+].filter((group) => group.items.length > 0);
+
+const nextCourses = currentCourses.length > 0 ? currentCourses : teaching.undergraduate.slice(0, 2);
+---
+
+<BaseLayout
+  title="Teaching"
+  description={`Courses and supervision by ${profile.name} at the University of Brasília: data structures, computer networks, data transmission, and applied computing.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Teaching</p>
+      <h1>Courses and supervision</h1>
+      <p class="lead">
+        Core undergraduate courses in data structures, computer networks, and data
+        transmission, advanced topics in PPCA, and project supervision from first
+        year to MSc.
+      </p>
+      <p class="small muted">{site.teachingNote}</p>
+    </header>
+
+    <section class="section section--flush" aria-labelledby="next-term">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Next term</p>
+          <h2 id="next-term">{teaching.nextTerm}</h2>
+        </div>
+        <a class="section-link" href={teaching.source} rel="noopener">SIGAA schedule</a>
+      </div>
+      <div class="grid grid-2">
+        {nextCourses.map((course) => (
+          <div class="card course-card">
+            <span class="course-code">{course.code}</span>
+            <h3>{course.name}</h3>
+            <p>{course.hours ? `${course.hours} hours` : "Graduate course"} · {course.nameOriginal}</p>
+            {course.terms.length > 0 && <p>Recent terms: {course.terms.slice(0, 4).join(", ")}</p>}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="undergraduate">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Undergraduate</p>
+          <h2 id="undergraduate">Courses taught at UnB</h2>
+          <p>
+            {teaching.undergraduate.length} course records, grouped by role in the
+            curriculum. Course titles are translated; the original Portuguese names
+            are shown for reference.
+          </p>
+        </div>
+      </div>
+
+      {groups.map((group) => (
+        <div style="margin-bottom: 2.2rem;">
+          <h3>{group.label}</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Course</th>
+                  <th>Hours</th>
+                  <th>Recent terms</th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.items.map((course) => (
+                  <tr>
+                    <td class="num"><span class="mono">{course.code}</span></td>
+                    <td>
+                      <strong>{course.name}</strong>
+                      <div class="small muted">{course.nameOriginal}</div>
+                    </td>
+                    <td class="num">{course.hours ? `${course.hours}h` : "—"}</td>
+                    <td class="small muted">{course.terms.length > 0 ? course.terms.slice(0, 5).join(", ") : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </section>
+
+    <section class="section" aria-labelledby="graduate">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Graduate</p>
+          <h2 id="graduate">PPCA — Applied Computing</h2>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        {teaching.graduate.map((course) => (
+          <div class="card course-card">
+            <span class="course-code">{course.code}</span>
+            <h3>{course.name}</h3>
+            <p>{course.nameOriginal}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="supervision">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Supervision</p>
+          <h2 id="supervision">Students and projects</h2>
+          <p>
+            {counts.supervisions} completed projects and {counts.ongoingSupervisions}
+            ongoing MSc dissertations.
+          </p>
+        </div>
+      </div>
+
+      <h3>Ongoing MSc supervision</h3>
+      <div class="grid grid-2">
+        {supervisions.ongoing.map((item) => (
+          <div class="card">
+            <span class="chip">MSc</span>
+            <h3 style="margin-top: 0.5rem;">{item.title}</h3>
+            <p class="small muted" style="margin: 0;">{item.student}</p>
+            <p class="small muted" style="margin: 0;">{item.course}</p>
+          </div>
+        ))}
+      </div>
+
+      <h3 style="margin-top: 2.4rem;">Completed projects</h3>
+      <div class="table-wrap table-scroll">
+        <table class="table table-compact">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Student</th>
+              <th>Project</th>
+              <th>Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            {supervisions.concluded.map((item) => (
+              <tr>
+                <td class="num">{item.year ?? "—"}</td>
+                <td>{item.student}</td>
+                <td>{item.title}</td>
+                <td class="small muted">{item.level}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top: 0.7rem;">
+        Titles are shown as originally registered. Full records are available in the
+        <a href={profile.lattesUrl} rel="noopener">Lattes CV</a>.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="extension">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Extension</p>
+          <h2 id="extension">Outreach and extension projects</h2>
+          <p>Activities connecting the university to schools, networks, and society.</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        {teaching.extension.map((item) => (
+          <div class="card">
+            <div class="project-meta">
+              <span class="chip chip-muted">{item.year}</span>
+              <span>{item.role}</span>
+              <span class="mono">{item.code}</span>
+            </div>
+            <h3 style="margin-top: 0.4rem;">{item.title}</h3>
+            <p class="small muted" style="margin: 0;">{item.titleOriginal}</p>
+          </div>
+        ))}
+      </div>
+      <p style="margin-top: 1.2rem;">
+        <a class="btn btn-secondary" href={teaching.source} rel="noopener">
+          SIGAA teaching record <Icon name="external" size={15} />
+        </a>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

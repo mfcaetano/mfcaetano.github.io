@@ -1,0 +1,29 @@
+# Agenda and current activities. Dates are labels, not a calendar feed.
+
+- date: "2027.1"
+  type: "Teaching"
+  title: "Data Structures (CIC0090) and Computer Networks (CIC0124)"
+  detail: "Undergraduate courses, 60 hours each, Department of Computer Science."
+  status: "upcoming"
+  order: 1
+
+- date: "2026–2028"
+  type: "Service"
+  title: "Deputy Head, Department of Computer Science"
+  detail: "Mandate 2026–2028, Institute of Exact Sciences, University of Brasília."
+  status: "ongoing"
+  order: 2
+
+- date: "Ongoing"
+  type: "Supervision"
+  title: "MSc supervision in PPCA"
+  detail: "Three students working on intent-based networks, anomaly detection, and risk in public procurement."
+  status: "ongoing"
+  order: 3
+
+- date: "By appointment"
+  type: "Office hours"
+  title: "Meetings with students"
+  detail: "Please send an e-mail to schedule a meeting or a short video call."
+  status: "ongoing"
+  order: 4

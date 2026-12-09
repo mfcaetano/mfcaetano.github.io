@@ -1,0 +1,39 @@
+{
+  "name": "mfcaetano.github.io",
+  "version": "1.0.0",
+  "description": "Academic website of Marcos F. Caetano",
+  "main": "index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "import": "python3 scripts/import_lattes.py --xml ${XML:-/home/mfcaetano/dados/4932411097202754.xml}",
+    "sigaa": "python3 scripts/import_sigaa.py --fetch",
+    "photos": "node scripts/prepare_photo.mjs",
+    "serve": "node scripts/serve.mjs --root dist --port 4321"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mfcaetano/mfcaetano.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mfcaetano/mfcaetano.github.io/issues"
+  },
+  "homepage": "https://github.com/mfcaetano/mfcaetano.github.io#readme",
+  "type": "module",
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.3.8",
+    "js-yaml": "^5.5.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

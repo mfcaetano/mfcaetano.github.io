@@ -1,0 +1,96 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { agenda, profile, teaching } from "../lib/site";
+
+const upcoming = agenda.filter((item) => item.status === "upcoming");
+const ongoing = agenda.filter((item) => item.status !== "upcoming");
+---
+
+<BaseLayout
+  title="Agenda"
+  description={`Current teaching, service, supervision, and office hours of ${profile.name}.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Agenda</p>
+      <h1>Agenda</h1>
+      <p class="lead">
+        Current teaching, supervision, service, and office hours. This is a
+        lightweight academic agenda; for calendar invitations or meetings, please
+        send an e-mail.
+      </p>
+    </header>
+
+    {upcoming.length > 0 && (
+      <section class="section section--flush" aria-labelledby="upcoming">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Next</p>
+            <h2 id="upcoming">Upcoming</h2>
+          </div>
+        </div>
+        <div class="grid grid-2">
+          {upcoming.map((item) => (
+            <div class="card">
+              <div class="project-meta">
+                <span class="chip">{item.type}</span>
+                <span>{item.date}</span>
+              </div>
+              <h3 style="margin-top: 0.5rem;">{item.title}</h3>
+              <p class="muted" style="margin-bottom: 0;">{item.detail}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="section" aria-labelledby="ongoing">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Now</p>
+          <h2 id="ongoing">Ongoing</h2>
+        </div>
+      </div>
+      <ul class="agenda-list">
+        {ongoing.map((item) => (
+          <li class="agenda-item">
+            <span class="agenda-date">{item.date}</span>
+            <div class="agenda-body">
+              <span class="chip chip-muted">{item.type}</span>
+              <h3 style="margin-top: 0.35rem;">{item.title}</h3>
+              <p>{item.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="teaching">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Teaching</p>
+          <h2 id="teaching">{teaching.nextTerm}</h2>
+          <p>
+            Courses offered in the next term. The <a href="/teaching/">teaching page</a>
+            lists the full course history and supervision.
+          </p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        {teaching.undergraduate
+          .filter((course) => course.terms.includes(teaching.nextTerm))
+          .map((course) => (
+            <div class="card course-card">
+              <span class="course-code">{course.code}</span>
+              <h3>{course.name}</h3>
+              <p>{course.hours ? `${course.hours} hours` : "Graduate course"}</p>
+            </div>
+          ))}
+      </div>
+      <p class="small muted" style="margin-top: 1rem;">
+        Schedule and room information are available in
+        <a href={profile.sigaaUrl} rel="noopener">SIGAA</a>.
+      </p>
+    </section>
+  </div>
+</BaseLayout>

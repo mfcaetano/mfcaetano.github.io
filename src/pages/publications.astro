@@ -1,0 +1,169 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PublicationItem from "../components/PublicationItem.astro";
+import {
+  counts,
+  formatDate,
+  meta,
+  publicationYears,
+  publicationsByYear,
+  typeShortLabels,
+} from "../lib/site";
+---
+
+<BaseLayout
+  title="Publications"
+  description={`Peer-reviewed publications of Marcos F. Caetano: ${counts.journals} journal articles, ${counts.conferences} conference papers, ${counts.chapters} book chapters, and ${counts.books} books.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Publications</p>
+      <h1>Publications</h1>
+      <p class="lead">
+        {counts.journals} journal articles, {counts.conferences} conference papers, {counts.chapters} book chapters, and {counts.books} organized books. Titles
+        are shown as originally published.
+      </p>
+      <p class="small muted">
+        Sources: Lattes CV (updated {formatDate(meta.updated)}) ·
+        <a href="/publications.bib">Download all as BibTeX</a>
+      </p>
+    </header>
+
+    <div class="filter-bar" role="search" aria-label="Filter publications">
+      <div class="field">
+        <label for="pub-search">Search</label>
+        <input
+          class="input"
+          id="pub-search"
+          type="search"
+          placeholder="Title, author, venue…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="field">
+        <label for="pub-type">Type</label>
+        <select class="select" id="pub-type">
+          <option value="all">All types</option>
+          <option value="journal">{typeShortLabels.journal}</option>
+          <option value="conference">{typeShortLabels.conference}</option>
+          <option value="chapter">{typeShortLabels.chapter}</option>
+          <option value="book">{typeShortLabels.book}</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pub-year">Year</label>
+        <select class="select" id="pub-year">
+          <option value="all">All years</option>
+          {publicationYears.map((year) => <option value={year}>{year}</option>)}
+        </select>
+      </div>
+    </div>
+
+    <p class="filter-status" id="pub-count" aria-live="polite">
+      Showing {counts.publications} of {counts.publications} publications.
+    </p>
+
+    <div id="pub-list">
+      {publicationsByYear.map((group) => (
+        <section class="pub-year" data-year={group.year}>
+          <div class="pub-year-head">
+            <h2>{group.year}</h2>
+            <span class="year-count" data-total={group.items.length}>{group.items.length} {group.items.length === 1 ? "item" : "items"}</span>
+          </div>
+          <ul class="pub-list">
+            {group.items.map((pub) => <PublicationItem pub={pub} />)}
+          </ul>
+        </section>
+      ))}
+      <p class="empty-state" id="pub-empty">
+        No publications match the current filters.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById("pub-search") as HTMLInputElement | null;
+    const typeSelect = document.getElementById("pub-type") as HTMLSelectElement | null;
+    const yearSelect = document.getElementById("pub-year") as HTMLSelectElement | null;
+    const countOutput = document.getElementById("pub-count");
+    const emptyState = document.getElementById("pub-empty");
+    const items = Array.from(document.querySelectorAll<HTMLElement>(".pub"));
+    const yearSections = Array.from(document.querySelectorAll<HTMLElement>(".pub-year"));
+
+    const normalize = (value: string) =>
+      value
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/\p{Diacritic}/gu, "");
+
+    const applyFilters = () => {
+      const query = normalize(searchInput?.value.trim() ?? "");
+      const type = typeSelect?.value ?? "all";
+      const year = yearSelect?.value ?? "all";
+      let visible = 0;
+
+      for (const item of items) {
+        const matchesQuery = !query || normalize(item.dataset.search ?? "").includes(query);
+        const matchesType = type === "all" || item.dataset.type === type;
+        const matchesYear = year === "all" || item.dataset.year === year;
+        const matches = matchesQuery && matchesType && matchesYear;
+        item.hidden = !matches;
+        if (matches) visible += 1;
+      }
+
+      for (const section of yearSections) {
+        const sectionItems = Array.from(section.querySelectorAll<HTMLElement>(".pub"));
+        const visibleInSection = sectionItems.filter((item) => !item.hidden).length;
+        const label = section.querySelector<HTMLElement>(".year-count");
+        if (label) {
+          label.textContent =
+            visibleInSection === sectionItems.length
+              ? `${sectionItems.length} ${sectionItems.length === 1 ? "item" : "items"}`
+              : `${visibleInSection} of ${sectionItems.length} items`;
+        }
+        section.hidden = visibleInSection === 0;
+      }
+
+      if (countOutput) {
+        countOutput.textContent = `Showing ${visible} of ${items.length} publications.`;
+      }
+      emptyState?.classList.toggle("is-visible", visible === 0);
+    };
+
+    searchInput?.addEventListener("input", applyFilters);
+    typeSelect?.addEventListener("change", applyFilters);
+    yearSelect?.addEventListener("change", applyFilters);
+
+    const copyText = async (text: string) => {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        return;
+      }
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      document.execCommand("copy");
+      area.remove();
+    };
+
+    document.querySelectorAll<HTMLButtonElement>(".copy-bib").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const bibtex = button.dataset.bibtex ?? "";
+        const original = button.textContent ?? "Copy BibTeX";
+        try {
+          await copyText(bibtex);
+          button.textContent = "Copied";
+        } catch (error) {
+          button.textContent = "Press Ctrl+C";
+        }
+        window.setTimeout(() => {
+          button.textContent = original;
+        }, 1600);
+      });
+    });
+  </script>
+</BaseLayout>

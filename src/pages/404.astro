@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Page not found" description="The page you requested could not be found." noindex={true}>
+  <div class="narrow" style="padding: 5rem 0;">
+    <p class="eyebrow">404</p>
+    <h1>Page not found</h1>
+    <p class="lead">
+      The page you requested does not exist, or it may have moved.
+    </p>
+    <p style="margin-top: 1.5rem;">
+      <a class="btn btn-primary" href="/">Back to home</a>
+      <a class="btn btn-secondary" href="/publications/">Publications</a>
+    </p>
+  </div>
+</BaseLayout>

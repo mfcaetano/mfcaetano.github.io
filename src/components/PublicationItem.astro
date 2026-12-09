@@ -1,0 +1,54 @@
+---
+import AuthorList from "./AuthorList.astro";
+import Icon from "./Icon.astro";
+import { doiUrl, formatPages, typeShortLabels, type Publication } from "../lib/site";
+
+interface Props {
+  pub: Publication;
+  showBib?: boolean;
+}
+
+const { pub, showBib = true } = Astro.props;
+const doi = doiUrl(pub.doi);
+const details = [
+  pub.volume ? `vol. ${pub.volume}` : "",
+  pub.number ? `no. ${pub.number}` : "",
+  pub.pages ? `pp. ${formatPages(pub.pages)}` : "",
+].filter(Boolean);
+const search = `${pub.title} ${pub.venue} ${pub.authors.join(" ")} ${pub.year}`.toLowerCase();
+---
+
+<li
+  class="pub"
+  id={pub.id}
+  data-type={pub.type}
+  data-year={pub.year}
+  data-search={search}
+>
+  <div class="pub-top">
+    <span class="chip chip-muted">{typeShortLabels[pub.type]}</span>
+    <h3 class="pub-title">{pub.title}</h3>
+  </div>
+  <AuthorList authors={pub.authors} />
+  <p class="pub-venue">
+    <em>{pub.venue}</em>{details.length > 0 && <> · {details.join(", ")}</>}
+  </p>
+  <div class="pub-actions">
+    {doi && (
+      <a href={doi} target="_blank" rel="noopener">
+        DOI <Icon name="external" size={13} />
+      </a>
+    )}
+    {showBib && (
+      <button type="button" class="copy-bib" data-bibtex={pub.bibtex}>
+        Copy BibTeX
+      </button>
+    )}
+  </div>
+  {showBib && (
+    <details class="bib">
+      <summary>BibTeX</summary>
+      <pre>{pub.bibtex}</pre>
+    </details>
+  )}
+</li>

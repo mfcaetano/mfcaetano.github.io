@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+*.log
+.DS_Store
+
+# Lattes exports contain CPF, RG, birth date and personal e-mail.
+# Never commit the raw XML.
+*.xml
+/data/

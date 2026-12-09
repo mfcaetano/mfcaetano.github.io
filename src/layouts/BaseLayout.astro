@@ -1,0 +1,242 @@
+---
+import "../styles/global.css";
+import Icon from "../components/Icon.astro";
+import { formatDate, navigation, profile } from "../lib/site";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  type?: "website" | "article" | "profile";
+  noindex?: boolean;
+  preloadPhoto?: boolean;
+}
+
+const {
+  title,
+  description = `${profile.shortName} is ${profile.title} in the ${profile.department} at the ${profile.institution}. Research on wireless networks, 5G/6G, and applied machine learning.`,
+  image = "/images/caetano-1200.jpg",
+  type = "website",
+  noindex = false,
+  preloadPhoto = false,
+} = Astro.props;
+
+const pageTitle = title
+  ? `${title} · ${profile.shortName}`
+  : `${profile.shortName} · ${profile.title}, ${profile.institutionShort}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image, Astro.site);
+const currentPath = Astro.url.pathname;
+const year = new Date().getFullYear();
+
+const isActive = (href: string) =>
+  currentPath === href || (href !== "/" && currentPath.startsWith(href));
+
+const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  givenName: profile.givenName,
+  familyName: profile.familyName,
+  jobTitle: profile.title,
+  email: `mailto:${profile.email}`,
+  url: Astro.site?.href,
+  image: new URL("/images/caetano-1200.jpg", Astro.site).href,
+  affiliation: {
+    "@type": "Organization",
+    name: profile.institution,
+    department: profile.department,
+  },
+  sameAs: [profile.lattesUrl, profile.orcidUrl, profile.scholarUrl, profile.githubUrl],
+  knowsAbout: [
+    "Computer networks",
+    "Wireless networks",
+    "Medium access control",
+    "Cognitive radio",
+    "5G",
+    "6G",
+    "Applied machine learning",
+    "Computer vision",
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="generator" content={Astro.generator} />
+    <meta name="author" content={profile.name} />
+    <meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={`Portrait of ${profile.name}`} />
+    <meta property="og:site_name" content={profile.shortName} />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${profile.shortName} — News`} href="/rss.xml" />
+    {preloadPhoto && (
+      <link rel="preload" as="image" href="/images/caetano-800.webp" type="image/webp" />
+    )}
+
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.dataset.theme = theme;
+        } catch (event) {}
+      })();
+    </script>
+
+    <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label={`${profile.shortName} — home`}>
+          <span class="brand-mark" aria-hidden="true">MC</span>
+          <span class="brand-text">
+            <span class="brand-name">{profile.shortName}</span>
+            <span class="brand-role">{profile.title} · {profile.institutionShort}</span>
+          </span>
+        </a>
+
+        <nav class="nav" id="site-nav" aria-label="Main navigation">
+          {navigation.map((item) => (
+            <a href={item.href} aria-current={isActive(item.href) ? "page" : undefined}>
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div class="header-tools">
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch color theme">
+            <span class="theme-icon theme-icon--light"><Icon name="moon" size={17} /></span>
+            <span class="theme-icon theme-icon--dark"><Icon name="sun" size={17} /></span>
+          </button>
+          <button
+            class="icon-button nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="nav-icon nav-icon--open"><Icon name="menu" size={19} /></span>
+            <span class="nav-icon nav-icon--close"><Icon name="close" size={19} /></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="brand-mark" aria-hidden="true">MC</span>
+              <div>
+                <strong>{profile.name}</strong>
+                <div class="small muted">{profile.title} · {profile.institutionShort}</div>
+              </div>
+            </div>
+            <p class="small muted">
+              {profile.department}<br />
+              {profile.institution}<br />
+              {profile.location}
+            </p>
+            <p class="small muted">
+              <a href={`mailto:${profile.email}`}>{profile.email}</a>
+            </p>
+          </div>
+
+          <div>
+            <p class="footer-title">Explore</p>
+            <ul class="footer-links">
+              <li><a href="/about/">About</a></li>
+              <li><a href="/research/">Research</a></li>
+              <li><a href="/publications/">Publications</a></li>
+              <li><a href="/teaching/">Teaching</a></li>
+              <li><a href="/service/">Service</a></li>
+              <li><a href="/cv/">CV</a></li>
+              <li><a href="/news/">News</a></li>
+              <li><a href="/agenda/">Agenda</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-title">Connect</p>
+            <ul class="footer-links">
+              <li><a href={profile.lattesUrl} rel="noopener">Lattes CV</a></li>
+              <li><a href={profile.orcidUrl} rel="noopener">ORCID</a></li>
+              <li><a href={profile.scholarUrl} rel="noopener">Google Scholar</a></li>
+              <li><a href={profile.githubUrl} rel="noopener">GitHub</a></li>
+              <li><a href={profile.sigaaUrl} rel="noopener">SIGAA</a></li>
+              <li><a href="/rss.xml">RSS</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-note">
+          <span>© {year} {profile.name}. All rights reserved.</span>
+          <span>
+            Last Lattes update: {formatDate(profile.lattesUpdated)} · Built with Astro ·
+            <a href="https://github.com/mfcaetano/mfcaetano.github.io" rel="noopener">Source</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+      themeToggle?.addEventListener("click", () => {
+        const root = document.documentElement;
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem("theme", next);
+        } catch (event) {}
+      });
+
+      const navToggle = document.getElementById("nav-toggle");
+      const nav = document.getElementById("site-nav");
+      const closeNav = () => {
+        nav?.classList.remove("is-open");
+        navToggle?.setAttribute("aria-expanded", "false");
+        navToggle?.setAttribute("aria-label", "Open navigation menu");
+      };
+      navToggle?.addEventListener("click", () => {
+        const open = nav?.classList.toggle("is-open") ?? false;
+        navToggle.setAttribute("aria-expanded", String(open));
+        navToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+      });
+      nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeNav));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeNav();
+      });
+    </script>
+  </body>
+</html>

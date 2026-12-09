@@ -1,0 +1,40 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { profile } from "../../lib/site";
+
+const news = (await getCollection("news")).sort(
+  (a, b) => a.data.order - b.data.order || b.data.date.getTime() - a.data.date.getTime(),
+);
+---
+
+<BaseLayout
+  title="News"
+  description={`News from ${profile.name}: publications, awards, supervision, and academic roles.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">News</p>
+      <h1>News</h1>
+      <p class="lead">
+        Publications, awards, students, and academic roles. For talks and current
+        teaching, see the <a href="/agenda/">agenda</a>.
+      </p>
+    </header>
+
+    <div class="narrow" style="width: min(100% - 2.5rem, 820px);">
+      {news.map((entry) => (
+        <article class="news-entry">
+          <span class="news-date">{entry.data.dateLabel}</span>
+          <h2>
+            <a href={`/news/${entry.id.replace(/\.md$/, "")}/`} style="color: inherit; text-decoration: none;">
+              {entry.data.title}
+            </a>
+          </h2>
+          <p class="muted" style="margin-bottom: 0.4rem;">{entry.data.summary}</p>
+          <a class="small" href={`/news/${entry.id.replace(/\.md$/, "")}/`}>Read more →</a>
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

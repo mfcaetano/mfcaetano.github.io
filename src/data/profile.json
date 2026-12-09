@@ -1,0 +1,222 @@
+{
+  "name": "Marcos Fagundes Caetano",
+  "givenName": "Marcos",
+  "familyName": "Caetano",
+  "shortName": "Marcos F. Caetano",
+  "citationName": "M. F. Caetano",
+  "title": "Associate Professor",
+  "department": "Department of Computer Science",
+  "institution": "University of Brasília",
+  "institutionShort": "UnB",
+  "location": "Brasília, DF, Brazil",
+  "email": "mfcaetano@unb.br",
+  "lattesId": "4932411097202754",
+  "lattesUrl": "http://lattes.cnpq.br/4932411097202754",
+  "lattesUpdated": "2026-12-07",
+  "orcid": "0000-0003-0833-5609",
+  "orcidUrl": "https://orcid.org/0000-0003-0833-5609",
+  "scholarUrl": "https://scholar.google.com.br/citations?hl=en&user=lVD8PjYAAAAJ",
+  "github": "mfcaetano",
+  "githubUrl": "https://github.com/mfcaetano",
+  "sigaaUrl": "https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=2518570",
+  "photo": "/images/caetano-800.jpg",
+  "photoSmall": "/images/caetano-400.jpg",
+  "photoWebp": "/images/caetano-800.webp",
+  "areas": [
+    "Computer Networks",
+    "Programming Languages",
+    "Computer Systems Architecture"
+  ],
+  "languages": [
+    {
+      "name": "Portuguese",
+      "native": true,
+      "reading": "Fluent",
+      "writing": "Fluent",
+      "speaking": "Fluent"
+    },
+    {
+      "name": "English",
+      "native": false,
+      "reading": "Fluent",
+      "writing": "Fluent",
+      "speaking": "Fluent"
+    }
+  ],
+  "formation": [
+    {
+      "degree": "BSc",
+      "course": "Bacharelado em Ciências da Computação",
+      "courseEn": "Computer Science",
+      "institution": "Universidade Federal de Santa Catarina",
+      "year": "2005",
+      "thesis": "A Model for Implementing Cache Semantics in a Mobile Wireless Environment",
+      "thesisOriginal": "Um Modelo de Implementação de Semântica de Cache em Ambiente Móvel Sem-Fio.",
+      "advisor": "Prof. PhD. Mario A.R. Dantas"
+    },
+    {
+      "degree": "MSc",
+      "course": "Ciência da Computação",
+      "courseEn": "Computer Science",
+      "institution": "Universidade de Brasília",
+      "year": "2008",
+      "thesis": "A Collaborative Cache Approach in Ad Hoc Networks",
+      "thesisOriginal": "Uma Abordagem Colaborativa de Cache em Redes Ad Hoc",
+      "advisor": "Jacir Luiz Bordim"
+    },
+    {
+      "degree": "PhD",
+      "course": "Informática",
+      "courseEn": "Computer Science",
+      "institution": "Universidade de Brasília",
+      "year": "2017",
+      "thesis": "A Medium Access Control Approach for Dynamic Access Networks with Multiple Orthogonal Channels",
+      "thesisOriginal": "Uma Abordagem de Controle de Acesso ao Meio Para Redes de Acesso Dinâmico com Múltiplos Canais Ortogonais",
+      "advisor": "Jacir Luiz Bordim"
+    }
+  ],
+  "positions": [
+    {
+      "role": "Associate Professor",
+      "institution": "University of Brasília",
+      "start": "2026-03",
+      "end": "",
+      "current": true,
+      "period": "Mar 2026 – present"
+    },
+    {
+      "role": "Adjunct Professor",
+      "institution": "University of Brasília",
+      "start": "2017-10",
+      "end": "2026-03",
+      "current": false,
+      "period": "Oct 2017 – Mar 2026"
+    },
+    {
+      "role": "Visiting Researcher",
+      "institution": "University of Bologna",
+      "start": "2017-06",
+      "end": "2018-10",
+      "current": false,
+      "period": "Jun 2017 – Oct 2018"
+    },
+    {
+      "role": "Visiting Researcher",
+      "institution": "Hiroshima University",
+      "start": "2016-11",
+      "end": "2016-12",
+      "current": false,
+      "period": "Nov 2016 – Dec 2016"
+    },
+    {
+      "role": "Assistant Professor",
+      "institution": "University of Brasília",
+      "start": "2011-11",
+      "end": "2017-10",
+      "current": false,
+      "period": "Nov 2011 – Oct 2017"
+    },
+    {
+      "role": "Researcher",
+      "institution": "University of Brasília — CDT",
+      "start": "2009-05",
+      "end": "2011-09",
+      "current": false,
+      "period": "May 2009 – Sep 2011"
+    },
+    {
+      "role": "Senior Systems Analyst",
+      "institution": "Politec Informática",
+      "start": "2008-09",
+      "end": "2009-06",
+      "current": false,
+      "period": "Sep 2008 – Jun 2009"
+    },
+    {
+      "role": "Systems Analyst / Network Administrator",
+      "institution": "University of Brasília",
+      "start": "2006-08",
+      "end": "2010-08",
+      "current": false,
+      "period": "Aug 2006 – Aug 2010"
+    },
+    {
+      "role": "Substitute Professor",
+      "institution": "University of Brasília",
+      "start": "2006-01",
+      "end": "2006-07",
+      "current": false,
+      "period": "Jan 2006 – Jul 2006"
+    },
+    {
+      "role": "Technical Coordinator",
+      "institution": "University of Brasília",
+      "start": "2005-05",
+      "end": "2010-05",
+      "current": false,
+      "period": "May 2005 – May 2010"
+    },
+    {
+      "role": "Student Researcher",
+      "institution": "Federal University of Santa Catarina",
+      "start": "2002-04",
+      "end": "2005-07",
+      "current": false,
+      "period": "Apr 2002 – Jul 2005"
+    },
+    {
+      "role": "Software Developer",
+      "institution": "3Di Inovação Digital",
+      "start": "2001-03",
+      "end": "2002-03",
+      "current": false,
+      "period": "Mar 2001 – Mar 2002"
+    },
+    {
+      "role": "Intern / Developer",
+      "institution": "Banco do Estado de Santa Catarina (BESC)",
+      "start": "1996-01",
+      "end": "1996-12",
+      "current": false,
+      "period": "Jan 1996 – Dec 1996"
+    }
+  ],
+  "roles": [
+    {
+      "role": "Deputy Head, Department of Computer Science",
+      "roleOriginal": "Subchefe do Departamento de Ciência da Computação",
+      "unit": "Departamento de Ciências da Computação",
+      "start": "2026-07",
+      "end": "2028",
+      "period": "2026–2028"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Paper Award, 6th International Workshop on Parallel and Distributed Algorithms and Applications",
+      "titleOriginal": "Prêmio de melhor artigo no 6th International Workshop on Parallel and Distributed Algorithms and Applications",
+      "entity": "IEICE Technical Committee on Computer Systems",
+      "year": "2014"
+    },
+    {
+      "title": "Honorable Mention for Scientific Paper",
+      "titleOriginal": "Prêmio de Menção Honrosa de Artigo Científico",
+      "entity": "XXVi Workshop de Gerência e Operação de Redes e Serviços (WGRS) do SBRC 2021",
+      "year": "2021"
+    },
+    {
+      "title": "Honored Professor, 2022.1 graduating classes (Computer Engineering, Computing, Computer Science)",
+      "titleOriginal": "Professor Homenageado das Turmas de 2022.1 dos cursos de graduação do Instituto de Exatas: Engenharia de Computação, Computação e Ciência da Computação",
+      "entity": "Comissão de Formandos dos cursos de graduação do Instituto de Exatas",
+      "year": "2022"
+    },
+    {
+      "title": "Second Best Paper, 16th Workshop on Applied Computing for Environmental Management and Natural Resources (WCAMA 2025)",
+      "titleOriginal": "Melhor Artigo em 2o lugar no 16º Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2025)",
+      "entity": "Sociedade Brasileira de Computação",
+      "year": "2025"
+    }
+  ],
+  "badge": "Deputy Head, CIC · 2026–2028",
+  "tagline": "Networks, 5G/6G, and applied machine learning"
+}

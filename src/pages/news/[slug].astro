@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { profile } from "../../lib/site";
+
+export async function getStaticPaths() {
+  const news = await getCollection("news");
+  return news.map((entry) => ({
+    params: { slug: entry.id.replace(/\.md$/, "") },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout
+  title={entry.data.title}
+  description={entry.data.summary}
+  type="article"
+>
+  <div class="narrow">
+    <article>
+      <a class="back-link" href="/news/">← All news</a>
+      <p class="eyebrow">{entry.data.dateLabel} · News</p>
+      <h1 style="font-size: clamp(2rem, 4vw, 3rem);">{entry.data.title}</h1>
+      <p class="lead">{entry.data.summary}</p>
+      <div class="prose" style="margin-top: 2rem;">
+        <Content />
+      </div>
+      <p class="small muted" style="margin-top: 2.5rem;">
+        {profile.shortName} · {profile.department} · {profile.institution}
+      </p>
+    </article>
+  </div>
+</BaseLayout>

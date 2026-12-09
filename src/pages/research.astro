@@ -1,0 +1,144 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import {
+  completedProjects,
+  counts,
+  formatYearRange,
+  ongoingProjects,
+  profile,
+  projects,
+  site,
+  themeName,
+  themesWithCounts,
+} from "../lib/site";
+
+const themeProjects = (themeId: string) => projects.filter((project) => project.theme === themeId);
+---
+
+<BaseLayout
+  title="Research"
+  description={`Research by ${profile.name}: 5G/6G and remote connectivity, wireless MAC and cognitive radio, applied AI, and distributed systems.`}
+>
+  <div class="container">
+    <header class="page-head">
+      <p class="eyebrow">Research</p>
+      <h1>Networks that reach further, data that acts sooner</h1>
+      <p class="lead">{site.researchStatement}</p>
+    </header>
+
+    <section class="section section--flush" aria-labelledby="themes-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Themes</p>
+          <h2 id="themes-heading">Research threads</h2>
+          <p>
+            Four connected lines of work, from the physical and MAC layers to
+            distributed systems and applied machine learning.
+          </p>
+        </div>
+        <a class="section-link" href="#projects">Jump to projects</a>
+      </div>
+
+      <div class="grid grid-2">
+        {themesWithCounts.map((theme, index) => (
+          <article class="card theme-card theme-anchor" id={theme.id}>
+            <span class="theme-number">0{index + 1}</span>
+            <h3>{theme.title}</h3>
+            <p>{theme.summary}</p>
+            <ul class="tag-list">
+              {theme.tags.map((tag) => <li>{tag}</li>)}
+            </ul>
+            <p class="small muted" style="margin-top: 0.8rem;">
+              {themeProjects(theme.id).length} related project{themeProjects(theme.id).length === 1 ? "" : "s"} ·
+              <a href="#projects"> see below</a>
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-heading">Research and collaboration projects</h2>
+          <p>
+            {counts.projects} projects from 2002 to the present, including
+            EU–Brazil cooperation, national research networks, and applied AI
+            initiatives.
+          </p>
+        </div>
+        <a class="section-link" href={profile.lattesUrl} rel="noopener">Full Lattes record</a>
+      </div>
+
+      <h3 style="margin-bottom: 1rem;">Current projects</h3>
+      <div class="grid grid-2">
+        {ongoingProjects.map((project) => (
+          <article class="card project-card" id={project.id}>
+            <div class="project-meta">
+              <span class="chip"><span class="status-dot" />Ongoing</span>
+              <span>{formatYearRange(project)}</span>
+              <span>{themeName(project.theme)}</span>
+            </div>
+            <h3>{project.titleEn}</h3>
+            <p>{project.summaryEn}</p>
+            <div class="project-foot">
+              <span>{project.role}</span>
+              {project.teamSize > 0 && <span>{project.teamSize} team members</span>}
+              {project.funders.length > 0 && <span>{project.funders.join(" · ")}</span>}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <h3 style="margin: 2.6rem 0 1rem;">Completed projects</h3>
+      <div class="grid grid-2">
+        {completedProjects.map((project) => (
+          <article class="card project-card" id={project.id}>
+            <div class="project-meta">
+              <span class="chip chip-muted">Completed</span>
+              <span>{formatYearRange(project)}</span>
+              <span>{themeName(project.theme)}</span>
+            </div>
+            <h3>{project.titleEn}</h3>
+            <p>{project.summaryEn}</p>
+            <div class="project-foot">
+              <span>{project.role}</span>
+              {project.teamSize > 0 && <span>{project.teamSize} team members</span>}
+              {project.funders.length > 0 && <span>{project.funders.join(" · ")}</span>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="collab-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Collaboration</p>
+          <h2 id="collab-heading">International and national partnerships</h2>
+        </div>
+      </div>
+      <div class="card">
+        <p class="muted" style="margin-bottom: 1rem;">
+          Selected collaborations and visits. The full record is available in the
+          Lattes CV.
+        </p>
+        <ul class="inline-list">
+          <li class="chip chip-outline">University of Bologna, Italy</li>
+          <li class="chip chip-outline">Hiroshima University, Japan</li>
+          <li class="chip chip-outline">TU Braunschweig, Germany</li>
+          <li class="chip chip-outline">5G-RANGE (EU–Brazil)</li>
+          <li class="chip chip-outline">EUBrasilCloudForum</li>
+          <li class="chip chip-outline">GigaCandanga</li>
+        </ul>
+        <p style="margin-top: 1.2rem; margin-bottom: 0;">
+          <a class="btn btn-secondary" href={profile.lattesUrl} rel="noopener">
+            Lattes CV <Icon name="external" size={15} />
+          </a>
+        </p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

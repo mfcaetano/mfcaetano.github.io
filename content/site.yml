@@ -1,0 +1,86 @@
+# Curated content that does not come from the Lattes XML.
+# Edit this file to update the bio, research narrative, featured papers or contact data.
+
+bio:
+  - >-
+    I am an Associate Professor in the Department of Computer Science at the
+    University of Brasília (UnB), where I also serve as Deputy Head of Department
+    for the 2026–2028 term. I am a faculty member of UnB's Graduate Program in
+    Applied Computing (PPCA).
+  - >-
+    My research lies at the intersection of computer networks, wireless systems,
+    and applied machine learning. I work on medium access control, cognitive radio,
+    spectrum sensing, and 5G/6G architectures — especially solutions that connect
+    remote and underserved areas. More recently, I have been applying machine
+    learning and computer vision to environmental monitoring, fire detection,
+    public services, and health screening.
+  - >-
+    I hold a PhD in Computer Science (2017) and an MSc in Computer Science (2008)
+    from UnB, and a BSc in Computer Science from the Federal University of Santa
+    Catarina (2005). I have been a visiting researcher at the University of Bologna
+    (2017–2018) and Hiroshima University (2016), and have contributed to
+    international projects such as 5G-RANGE and EUBrasilCloudForum.
+  - >-
+    My work has appeared in venues such as IEEE Access, IEEE Transactions on Network
+    and Service Management, Computer Communications, Cluster Computing, and
+    Biomedical Signal Processing and Control. I have supervised 25 completed undergraduate, scientific-initiation, and
+    specialization projects, and currently supervise three MSc students in PPCA.
+
+researchStatement: >-
+  My group combines analytical modeling, network simulation, and experimental
+  testbeds with data-driven methods. We study how networks can be designed to be
+  fair, efficient, and deployable in adverse scenarios — from rural 5G access to
+  disaster response — and how artificial intelligence can turn networked sensing
+  into timely, actionable decisions.
+
+themes:
+  - id: 5g
+    title: "5G/6G and remote connectivity"
+    summary: >-
+      Architectures, simulation, and deployment strategies for bringing broadband
+      access to rural and underserved regions, including cognitive radio, LPWA,
+      and intent-based 6G networks.
+    tags: ["5G-RANGE", "5G-RCOLAB", "INSPIRE 6G", "Intent-based networking"]
+  - id: wireless
+    title: "Wireless MAC and cognitive radio"
+    summary: >-
+      Medium access control, multi-channel coordination, spectrum sensing and
+      prediction, and fair collision resolution for wireless, ad hoc, and
+      vehicular networks.
+    tags: ["MAC protocols", "Spectrum sensing", "HMM prediction", "VANETs"]
+  - id: ai
+    title: "Applied AI for environment, health, and public services"
+    summary: >-
+      Machine learning and computer vision applied to wildfire detection,
+      osteoporosis screening, data integrity in CadÚnico, and risk analysis in
+      public procurement.
+    tags: ["Computer vision", "Deep learning", "SEMFOGO", "Health screening"]
+  - id: systems
+    title: "Distributed systems, cloud, and network operations"
+    summary: >-
+      State-machine replication on Kubernetes, network function virtualization,
+      security operations, log anomaly detection, and self-tuning database systems.
+    tags: ["Kubernetes", "NFV", "Giga-SOC", "DBMS tuning"]
+
+selectedPublications:
+  - doi: "10.1109/TNSM.2026.3697144"
+  - doi: "10.1007/s10586-026-06147-0"
+  - doi: "10.1016/j.bspc.2024.107031"
+  - doi: "10.1007/s10586-024-04504-5"
+  - doi: "10.1016/j.comcom.2023.09.026"
+  - doi: "10.1109/tnsm.2022.3160376"
+
+contact:
+  office: "Department of Computer Science (CIC), Institute of Exact Sciences"
+  address:
+    - "Campus Darcy Ribeiro"
+    - "Brasília, DF 70910-900, Brazil"
+  email: "mfcaetano@unb.br"
+  note: >-
+    For prospective MSc students in PPCA, please write a short e-mail describing
+    your background, research interests, and why you would like to work with me.
+
+teachingNote: >-
+  I teach core undergraduate courses in data structures, computer networks, and
+  data transmission, as well as advanced topics in IT infrastructure in PPCA.
+  Course pages and current offerings are managed through SIGAA.
