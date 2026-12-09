@@ -390,7 +390,7 @@ def build_profile(cur: ET.Element) -> dict:
 
     return {
         "name": "Marcos F. Caetano",
-        "displayName": "Dr. Marcos F. Caetano",
+        "displayName": "Marcos F. Caetano, PhD",
         "givenName": "Marcos",
         "familyName": "Caetano",
         "shortName": "Caetano",
