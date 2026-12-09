@@ -29,6 +29,7 @@ const port = Number(option("port", "4321"));
 const httpsPort = Number(option("https-port", "0"));
 const certPath = option("cert", "");
 const keyPath = option("key", "");
+const noRedirect = args.includes("--no-redirect");
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -184,7 +185,7 @@ function serve(req, res, secure) {
 }
 
 const httpServer = http.createServer((req, res) => {
-  if (httpsPort > 0 && certPath && keyPath) {
+  if (httpsPort > 0 && certPath && keyPath && !noRedirect) {
     const hostHeader = String(req.headers.host ?? "ia-sandbox").split(":")[0];
     res.writeHead(308, {
       Location: `https://${hostHeader}${req.url ?? "/"}`,

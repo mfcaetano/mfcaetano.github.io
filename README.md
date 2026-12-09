@@ -4,7 +4,7 @@ Site acadêmico de **Marcos F. Caetano**, Professor Associado do Departamento de
 Ciência da Computação da Universidade de Brasília.
 
 - Produção: <https://mfcaetano.github.io>
-- Sandbox: <https://ia-sandbox/> (redireciona de `http://ia-sandbox/`)
+- Sandbox: <http://ia-sandbox/> (também disponível em HTTPS)
 - Repositório: <https://github.com/mfcaetano/mfcaetano.github.io>
 
 ## Stack
