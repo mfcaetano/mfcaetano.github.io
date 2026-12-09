@@ -8,7 +8,7 @@ export async function GET(context: { site: URL }) {
   );
 
   return rss({
-    title: `${profile.shortName} — News`,
+    title: `${profile.name} — News`,
     description: `News from ${profile.name}, ${profile.title} at the ${profile.institution}.`,
     site: context.site,
     items: news.map((entry) => ({

@@ -14,7 +14,7 @@ interface Props {
 
 const {
   title,
-  description = `${profile.shortName} is ${profile.title} in the ${profile.department} at the ${profile.institution}. Research on wireless networks, 5G/6G, and applied machine learning.`,
+  description = `${profile.name} is ${profile.title} in the ${profile.department} at the ${profile.institution}. Research on wireless networks, 5G/6G, and applied machine learning.`,
   image = "/images/caetano-1200.jpg",
   type = "website",
   noindex = false,
@@ -22,8 +22,8 @@ const {
 } = Astro.props;
 
 const pageTitle = title
-  ? `${title} · ${profile.shortName}`
-  : `${profile.shortName} · ${profile.title}, ${profile.institutionShort}`;
+  ? `${title} · ${profile.name}`
+  : `${profile.name} · ${profile.title}, ${profile.institutionShort}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
 const currentPath = Astro.url.pathname;
@@ -36,6 +36,7 @@ const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: profile.name,
+  alternateName: [profile.shortName, profile.citationName],
   givenName: profile.givenName,
   familyName: profile.familyName,
   jobTitle: profile.title,
@@ -80,8 +81,8 @@ const personLd = {
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:alt" content={`Portrait of ${profile.name}`} />
-    <meta property="og:site_name" content={profile.shortName} />
+    <meta property="og:image:alt" content={`Portrait of ${profile.displayName}`} />
+    <meta property="og:site_name" content={profile.name} />
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -90,7 +91,7 @@ const personLd = {
     <meta name="twitter:image" content={ogImage} />
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title={`${profile.shortName} — News`} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${profile.name} — News`} href="/rss.xml" />
     {preloadPhoto && (
       <link rel="preload" as="image" href="/images/caetano-800.webp" type="image/webp" />
     )}
@@ -159,7 +160,7 @@ const personLd = {
             <div class="footer-brand">
               <span class="brand-mark" aria-hidden="true">MC</span>
               <div>
-                <strong>{profile.name}</strong>
+                <strong>{profile.displayName}</strong>
                 <div class="small muted">{profile.title} · {profile.institutionShort}</div>
               </div>
             </div>

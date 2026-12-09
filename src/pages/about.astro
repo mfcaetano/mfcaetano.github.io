@@ -11,7 +11,7 @@ import { counts, profile, site } from "../lib/site";
   <div class="container">
     <header class="page-head">
       <p class="eyebrow">About</p>
-      <h1>{profile.name}</h1>
+      <h1>{profile.displayName}</h1>
       <p class="lead">
         {profile.title}, {profile.department}, {profile.institution}. Deputy Head of
         Department (2026–2028) and faculty member of the Graduate Program in Applied
@@ -67,7 +67,7 @@ import { counts, profile, site } from "../lib/site";
               sizes="320px"
               width="400"
               height="400"
-              alt={`Portrait of ${profile.name}`}
+              alt={`Portrait of ${profile.displayName}`}
             />
           </picture>
         </figure>

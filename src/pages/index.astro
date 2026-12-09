@@ -30,7 +30,7 @@ const nextCourses = currentCourses.length > 0 ? currentCourses : teaching.underg
     <section class="hero">
       <div>
         <p class="eyebrow">{profile.title} · {profile.institution}</p>
-        <h1>{profile.shortName}</h1>
+        <h1>{profile.displayName}</h1>
         <p class="lead">
           I study wireless networks, 5G/6G, and applied machine learning — from
           medium access control and spectrum sensing to AI systems for fire
@@ -87,7 +87,7 @@ const nextCourses = currentCourses.length > 0 ? currentCourses : teaching.underg
             sizes="(max-width: 900px) 320px, 380px"
             width="800"
             height="800"
-            alt={`Portrait of ${profile.name}`}
+            alt={`Portrait of ${profile.displayName}`}
             fetchpriority="high"
           />
         </picture>

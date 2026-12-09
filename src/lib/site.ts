@@ -95,6 +95,7 @@ function loadYaml<T>(name: string): T {
 
 export const profile = profileJson as unknown as {
   name: string;
+  displayName: string;
   givenName: string;
   familyName: string;
   shortName: string;

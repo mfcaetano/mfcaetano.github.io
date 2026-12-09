@@ -9,7 +9,7 @@
       "MONTEIRO, GIORDANO SÜFFERT",
       "PEREIRA, JULIANO BALÇANTE",
       "BONDAN, LUCAS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ISHIKAWA, EDISON",
       "ROCHA FILHO, GERALDO P."
     ],
@@ -19,7 +19,7 @@
     "typeRank": 0,
     "bibkey": "marotta2026optimal",
     "id": "journal-2026-optimal-deployment-of-connected-mobile-terrestrial-vehicles-for-disast",
-    "bibtex": "@article{marotta2026optimal,\n  author = {MAROTTA, MARCELO ANTONIO and MONTEIRO, GIORDANO SÜFFERT and PEREIRA, JULIANO BALÇANTE and BONDAN, LUCAS and Caetano, Marcos Fagundes and ISHIKAWA, EDISON and ROCHA FILHO, GERALDO P.},\n  title = {{Optimal Deployment of Connected Mobile Terrestrial Vehicles for Disaster Response}},\n  journal = {IEEE Transactions on Network and Service Management},\n  volume = {1},\n  pages = {1--1},\n  year = {2026},\n  doi = {10.1109/TNSM.2026.3697144},\n}"
+    "bibtex": "@article{marotta2026optimal,\n  author = {MAROTTA, MARCELO ANTONIO and MONTEIRO, GIORDANO SÜFFERT and PEREIRA, JULIANO BALÇANTE and BONDAN, LUCAS and Caetano, Marcos F. and ISHIKAWA, EDISON and ROCHA FILHO, GERALDO P.},\n  title = {{Optimal Deployment of Connected Mobile Terrestrial Vehicles for Disaster Response}},\n  journal = {IEEE Transactions on Network and Service Management},\n  volume = {1},\n  pages = {1--1},\n  year = {2026},\n  doi = {10.1109/TNSM.2026.3697144},\n}"
   },
   {
     "type": "journal",
@@ -32,7 +32,7 @@
       "BARBOSA, VANDIRLEYA",
       "Leonardo Brandão",
       "Priscila Solis",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "SILVA, FRANCISCO AIRTON"
     ],
     "volume": "29",
@@ -41,7 +41,7 @@
     "typeRank": 0,
     "bibkey": "sabino2026optimizing",
     "id": "journal-2026-optimizing-wildfire-response-an-spn-based-approach-to-performance-and",
-    "bibtex": "@article{sabino2026optimizing,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BARBOSA, VANDIRLEYA and Brandão, Leonardo and Solis, Priscila and Caetano, Marcos Fagundes and SILVA, FRANCISCO AIRTON},\n  title = {{Optimizing wildfire response: an SPN-based approach to performance and sensitivity analysis}},\n  journal = {Cluster Computing-The Journal of Networks Software Tools and Applications},\n  volume = {29},\n  pages = {1--16},\n  year = {2026},\n  doi = {10.1007/s10586-026-06147-0},\n}"
+    "bibtex": "@article{sabino2026optimizing,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BARBOSA, VANDIRLEYA and Brandão, Leonardo and Solis, Priscila and Caetano, Marcos F. and SILVA, FRANCISCO AIRTON},\n  title = {{Optimizing wildfire response: an SPN-based approach to performance and sensitivity analysis}},\n  journal = {Cluster Computing-The Journal of Networks Software Tools and Applications},\n  volume = {29},\n  pages = {1--16},\n  year = {2026},\n  doi = {10.1007/s10586-026-06147-0},\n}"
   },
   {
     "type": "journal",
@@ -52,7 +52,7 @@
       "PINGARILHO MENDIZABAL, EDUARDO",
       "P. ROCHA FILHO, GERALDO",
       "A. MAROTTA, MARCELO",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "C. GONDIM, JOAO JOSE",
       "BONDAN, LUCAS",
       "ARAUJO, ALETEIA"
@@ -63,7 +63,7 @@
     "typeRank": 0,
     "bibkey": "pingarilho-mendizabal2026practical",
     "id": "journal-2026-practical-machine-learning-for-self-tuning-buffer-pools-in-dbms-mainfr",
-    "bibtex": "@article{pingarilho-mendizabal2026practical,\n  author = {PINGARILHO MENDIZABAL, EDUARDO and P. ROCHA FILHO, GERALDO and A. MAROTTA, MARCELO and Caetano, Marcos Fagundes and C. GONDIM, JOAO JOSE and BONDAN, LUCAS and ARAUJO, ALETEIA},\n  title = {{Practical Machine Learning for Self-Tuning Buffer Pools in DBMS Mainframe Systems}},\n  journal = {CLEI ELECTRONIC JOURNAL},\n  volume = {29},\n  pages = {1--26},\n  year = {2026},\n  doi = {10.19153/cleiej.29.4.2},\n}"
+    "bibtex": "@article{pingarilho-mendizabal2026practical,\n  author = {PINGARILHO MENDIZABAL, EDUARDO and P. ROCHA FILHO, GERALDO and A. MAROTTA, MARCELO and Caetano, Marcos F. and C. GONDIM, JOAO JOSE and BONDAN, LUCAS and ARAUJO, ALETEIA},\n  title = {{Practical Machine Learning for Self-Tuning Buffer Pools in DBMS Mainframe Systems}},\n  journal = {CLEI ELECTRONIC JOURNAL},\n  volume = {29},\n  pages = {1--26},\n  year = {2026},\n  doi = {10.19153/cleiej.29.4.2},\n}"
   },
   {
     "type": "conference",
@@ -74,7 +74,7 @@
       "VIÉGAS, GUSTAVO FALCOMER PONTES",
       "RODRIGUES-FILHO, ROBERTO",
       "MAROTTA, MARCELO A.",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "43",
     "doi": "10.5753/courb.2026.24097",
@@ -83,7 +83,7 @@
     "typeRank": 1,
     "bibkey": "viegas2026avalia",
     "id": "conference-2026-avaliacao-experimental-do-esp-now-em-sistemas-de-telemetria-veicular-p",
-    "bibtex": "@inproceedings{viegas2026avalia,\n  author = {VIÉGAS, GUSTAVO FALCOMER PONTES and RODRIGUES-FILHO, ROBERTO and MAROTTA, MARCELO A. and Caetano, Marcos Fagundes},\n  title = {{Avaliação Experimental do ESP-NOW em Sistemas de Telemetria Veicular para Competição Baja SAE}},\n  booktitle = {Workshop de Computação Urbana},\n  pages = {43},\n  year = {2026},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/courb.2026.24097},\n}"
+    "bibtex": "@inproceedings{viegas2026avalia,\n  author = {VIÉGAS, GUSTAVO FALCOMER PONTES and RODRIGUES-FILHO, ROBERTO and MAROTTA, MARCELO A. and Caetano, Marcos F.},\n  title = {{Avaliação Experimental do ESP-NOW em Sistemas de Telemetria Veicular para Competição Baja SAE}},\n  booktitle = {Workshop de Computação Urbana},\n  pages = {43},\n  year = {2026},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/courb.2026.24097},\n}"
   },
   {
     "type": "conference",
@@ -92,7 +92,7 @@
     "venue": "XVIII Simpósio Brasileiro de Computação Ubíqua e Pervasiva",
     "authors": [
       "Rafael Costa",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Marcelo Antonio Marotta"
     ],
     "pages": "280-289",
@@ -102,7 +102,7 @@
     "typeRank": 1,
     "bibkey": "costa2026modelagem",
     "id": "conference-2026-modelagem-computacional-de-bioimpedancia-e-ultrassom-aplicada-a-detecc",
-    "bibtex": "@inproceedings{costa2026modelagem,\n  author = {Costa, Rafael and Caetano, Marcos Fagundes and Marotta, Marcelo Antonio},\n  title = {{Modelagem Computacional de Bioimpedância e Ultrassom Aplicada à Detecção Perineal de Alterações Neoplásicas}},\n  booktitle = {XVIII Simpósio Brasileiro de Computação Ubíqua e Pervasiva},\n  pages = {280--289},\n  year = {2026},\n  publisher = {SBC},\n  doi = {10.5753/sbcup.2026.23573},\n}"
+    "bibtex": "@inproceedings{costa2026modelagem,\n  author = {Costa, Rafael and Caetano, Marcos F. and Marotta, Marcelo Antonio},\n  title = {{Modelagem Computacional de Bioimpedância e Ultrassom Aplicada à Detecção Perineal de Alterações Neoplásicas}},\n  booktitle = {XVIII Simpósio Brasileiro de Computação Ubíqua e Pervasiva},\n  pages = {280--289},\n  year = {2026},\n  publisher = {SBC},\n  doi = {10.5753/sbcup.2026.23573},\n}"
   },
   {
     "type": "chapter",
@@ -112,7 +112,7 @@
     "authors": [
       "Lima, Liomar L. M.",
       "MAROTTA, MARCELO A.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ARAUJO, ALETEIA",
       "FILHO, GERALDO P. ROCHA",
       "BONDAN, LUCAS"
@@ -124,7 +124,7 @@
     "typeRank": 2,
     "bibkey": "lima2026enhancing",
     "id": "chapter-2026-enhancing-data-integrity-in-brasil-s-cadastro-unico-cadunico-through-c",
-    "bibtex": "@incollection{lima2026enhancing,\n  author = {Lima, Liomar L. M. and MAROTTA, MARCELO A. and Caetano, Marcos Fagundes and ARAUJO, ALETEIA and FILHO, GERALDO P. ROCHA and BONDAN, LUCAS},\n  title = {{Enhancing Data Integrity in Brasil¿s Cadastro Único (CadÚnico) through Computer Vision-Based Document Validation}},\n  booktitle = {Lecture Notes on Data Engineering and Communications Technologies},\n  pages = {143--155},\n  year = {2026},\n  publisher = {Springer Nature Switzerland},\n  isbn = {9783032233103},\n  doi = {10.1007/978-3-032-23311-0_12},\n}"
+    "bibtex": "@incollection{lima2026enhancing,\n  author = {Lima, Liomar L. M. and MAROTTA, MARCELO A. and Caetano, Marcos F. and ARAUJO, ALETEIA and FILHO, GERALDO P. ROCHA and BONDAN, LUCAS},\n  title = {{Enhancing Data Integrity in Brasil¿s Cadastro Único (CadÚnico) through Computer Vision-Based Document Validation}},\n  booktitle = {Lecture Notes on Data Engineering and Communications Technologies},\n  pages = {143--155},\n  year = {2026},\n  publisher = {Springer Nature Switzerland},\n  isbn = {9783032233103},\n  doi = {10.1007/978-3-032-23311-0_12},\n}"
   },
   {
     "type": "journal",
@@ -136,7 +136,7 @@
       "FONSECA, LÍVIA",
       "BARRETO, PRISCILA SOLIS",
       "ALCHIERI, EDUARDO",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "RESENDE, PAULO",
       "BRANDÃO, LEONARDO",
       "VIEIRA, LUCAS"
@@ -147,7 +147,7 @@
     "typeRank": 0,
     "bibkey": "borges2025fire",
     "id": "journal-2025-a-fire-management-intelligent-system-for-the-brazilian-cerrado-biome-b",
-    "bibtex": "@article{borges2025fire,\n  author = {BORGES, NATALIA and FONSECA, LÍVIA and BARRETO, PRISCILA SOLIS and ALCHIERI, EDUARDO and Caetano, Marcos Fagundes and RESENDE, PAULO and BRANDÃO, LEONARDO and VIEIRA, LUCAS},\n  title = {{A fire management intelligent system for the Brazilian cerrado biome based on a deep learning two phase detection method}},\n  journal = {Journal of Reliable Intelligent Environments},\n  volume = {11},\n  pages = {5--18},\n  year = {2025},\n  doi = {10.1007/s40860-025-00244-4},\n}"
+    "bibtex": "@article{borges2025fire,\n  author = {BORGES, NATALIA and FONSECA, LÍVIA and BARRETO, PRISCILA SOLIS and ALCHIERI, EDUARDO and Caetano, Marcos F. and RESENDE, PAULO and BRANDÃO, LEONARDO and VIEIRA, LUCAS},\n  title = {{A fire management intelligent system for the Brazilian cerrado biome based on a deep learning two phase detection method}},\n  journal = {Journal of Reliable Intelligent Environments},\n  volume = {11},\n  pages = {5--18},\n  year = {2025},\n  doi = {10.1007/s40860-025-00244-4},\n}"
   },
   {
     "type": "journal",
@@ -161,7 +161,7 @@
       "LEITE, ANDRÉ FERREIRA",
       "DE MELO, NILCE SANTOS",
       "COSTA, LUCAS RODRIGUES",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "FARIAS, MYLENE C.Q."
     ],
     "volume": "100",
@@ -170,7 +170,7 @@
     "typeRank": 0,
     "bibkey": "dias2025osteoporosis",
     "id": "journal-2025-osteoporosis-screening-leveraging-efficientnet-with-complete-and-cropp",
-    "bibtex": "@article{dias2025osteoporosis,\n  author = {DIAS, BRUNO SCHOLLES SOARES and QUERRER, RAIZA and FIGUEIREDO, PAULO TADEU and LEITE, ANDRÉ FERREIRA and DE MELO, NILCE SANTOS and COSTA, LUCAS RODRIGUES and Caetano, Marcos Fagundes and FARIAS, MYLENE C.Q.},\n  title = {{Osteoporosis screening: Leveraging EfficientNet with complete and cropped facial panoramic radiography imaging}},\n  journal = {Biomedical Signal Processing and Control},\n  volume = {100},\n  pages = {107031--1},\n  year = {2025},\n  doi = {10.1016/j.bspc.2024.107031},\n}"
+    "bibtex": "@article{dias2025osteoporosis,\n  author = {DIAS, BRUNO SCHOLLES SOARES and QUERRER, RAIZA and FIGUEIREDO, PAULO TADEU and LEITE, ANDRÉ FERREIRA and DE MELO, NILCE SANTOS and COSTA, LUCAS RODRIGUES and Caetano, Marcos F. and FARIAS, MYLENE C.Q.},\n  title = {{Osteoporosis screening: Leveraging EfficientNet with complete and cropped facial panoramic radiography imaging}},\n  journal = {Biomedical Signal Processing and Control},\n  volume = {100},\n  pages = {107031--1},\n  year = {2025},\n  doi = {10.1016/j.bspc.2024.107031},\n}"
   },
   {
     "type": "conference",
@@ -183,7 +183,7 @@
       "BARBOSA, VANDIRLEYA",
       "FEITOSA, LEONEL",
       "FREITAS, LEONARDO",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "BARRETO, PRISCILA SOLIS",
       "SILVA, FRANCISCO AIRTON"
     ],
@@ -194,7 +194,7 @@
     "typeRank": 1,
     "bibkey": "sabino2025arquitetura",
     "id": "conference-2025-arquitetura-distribuida-para-monitoramento-de-incendios-uma-abordagem",
-    "bibtex": "@inproceedings{sabino2025arquitetura,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BARBOSA, VANDIRLEYA and FEITOSA, LEONEL and FREITAS, LEONARDO and Caetano, Marcos Fagundes and BARRETO, PRISCILA SOLIS and SILVA, FRANCISCO AIRTON},\n  title = {{Arquitetura Distribuída para Monitoramento de Incêndios: Uma Abordagem com Redes de Petri Estocásticas}},\n  booktitle = {Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais},\n  pages = {137--146},\n  year = {2025},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/wcama.2025.8401},\n}"
+    "bibtex": "@inproceedings{sabino2025arquitetura,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BARBOSA, VANDIRLEYA and FEITOSA, LEONEL and FREITAS, LEONARDO and Caetano, Marcos F. and BARRETO, PRISCILA SOLIS and SILVA, FRANCISCO AIRTON},\n  title = {{Arquitetura Distribuída para Monitoramento de Incêndios: Uma Abordagem com Redes de Petri Estocásticas}},\n  booktitle = {Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais},\n  pages = {137--146},\n  year = {2025},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/wcama.2025.8401},\n}"
   },
   {
     "type": "conference",
@@ -206,7 +206,7 @@
       "Newton Kamimura",
       "Alexandre Kaihara",
       "Lucas Bondan",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Davi Casseb",
       "João Gondim",
       "Marcelo Antonio Marotta"
@@ -217,7 +217,7 @@
     "typeRank": 1,
     "bibkey": "de-sousa2025engenharia",
     "id": "conference-2025-engenharia-de-software-em-redes-programaveis-a-abordagem-prognet",
-    "bibtex": "@inproceedings{de-sousa2025engenharia,\n  author = {de Sousa, Moisés and Kamimura, Newton and Kaihara, Alexandre and Bondan, Lucas and Caetano, Marcos Fagundes and Casseb, Davi and Gondim, João and Marotta, Marcelo Antonio},\n  title = {{Engenharia de Software em Redes Programáveis: A Abordagem ProgNet}},\n  booktitle = {XVI Workshop de Pesquisa Experimental da Internet do Futuro},\n  pages = {17--24},\n  year = {2025},\n  doi = {10.5753/wpeif.2025.8738},\n}"
+    "bibtex": "@inproceedings{de-sousa2025engenharia,\n  author = {de Sousa, Moisés and Kamimura, Newton and Kaihara, Alexandre and Bondan, Lucas and Caetano, Marcos F. and Casseb, Davi and Gondim, João and Marotta, Marcelo Antonio},\n  title = {{Engenharia de Software em Redes Programáveis: A Abordagem ProgNet}},\n  booktitle = {XVI Workshop de Pesquisa Experimental da Internet do Futuro},\n  pages = {17--24},\n  year = {2025},\n  doi = {10.5753/wpeif.2025.8738},\n}"
   },
   {
     "type": "conference",
@@ -228,7 +228,7 @@
       "MENDIZABAL, EDUARDO",
       "FILHO, GERALDO P. ROCHA",
       "MAROTTA, MARCELO A.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "GONDIM, JOÃO JOSÉ C.",
       "BONDAN, LUCAS",
       "ARAUJO, ALETEIA"
@@ -239,7 +239,7 @@
     "typeRank": 1,
     "bibkey": "mendizabal2025self",
     "id": "conference-2025-self-tuning-dbms-a-data-driven-approach-to-buffer-pool-optimization-in",
-    "bibtex": "@inproceedings{mendizabal2025self,\n  author = {MENDIZABAL, EDUARDO and FILHO, GERALDO P. ROCHA and MAROTTA, MARCELO A. and Caetano, Marcos Fagundes and GONDIM, JOÃO JOSÉ C. and BONDAN, LUCAS and ARAUJO, ALETEIA},\n  title = {{Self-Tuning DBMS: A Data-Driven Approach to Buffer Pool Optimization in Enterprise Systems}},\n  booktitle = {2025 LI Latin American Computer Conference (CLEI)},\n  pages = {1--7},\n  year = {2025},\n  doi = {10.1109/clei67442.2025.11420647},\n}"
+    "bibtex": "@inproceedings{mendizabal2025self,\n  author = {MENDIZABAL, EDUARDO and FILHO, GERALDO P. ROCHA and MAROTTA, MARCELO A. and Caetano, Marcos F. and GONDIM, JOÃO JOSÉ C. and BONDAN, LUCAS and ARAUJO, ALETEIA},\n  title = {{Self-Tuning DBMS: A Data-Driven Approach to Buffer Pool Optimization in Enterprise Systems}},\n  booktitle = {2025 LI Latin American Computer Conference (CLEI)},\n  pages = {1--7},\n  year = {2025},\n  doi = {10.1109/clei67442.2025.11420647},\n}"
   },
   {
     "type": "book",
@@ -248,7 +248,7 @@
     "venue": "SBC",
     "authors": [
       "Alirio Sa",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Marcelo Antonio Marotta",
       "Lisandro Zambenedetti Granville"
     ],
@@ -258,7 +258,7 @@
     "typeRank": 3,
     "bibkey": "sa2025deserto",
     "id": "book-2025-deserto-digital-o-mundo-desconectado-e-nao-visto",
-    "bibtex": "@book{sa2025deserto,\n  editor = {Sa, Alirio and Caetano, Marcos Fagundes and Marotta, Marcelo Antonio and Granville, Lisandro Zambenedetti},\n  title = {{Deserto Digital: O Mundo Desconectado e Não Visto}},\n  year = {2025},\n  publisher = {SBC},\n  isbn = {029659728X},\n  doi = {10.5753/compbr.2025.53},\n}"
+    "bibtex": "@book{sa2025deserto,\n  editor = {Sa, Alirio and Caetano, Marcos F. and Marotta, Marcelo Antonio and Granville, Lisandro Zambenedetti},\n  title = {{Deserto Digital: O Mundo Desconectado e Não Visto}},\n  year = {2025},\n  publisher = {SBC},\n  isbn = {029659728X},\n  doi = {10.5753/compbr.2025.53},\n}"
   },
   {
     "type": "journal",
@@ -268,7 +268,7 @@
     "authors": [
       "FREITAS, LUAN MENDES GONÇALVES",
       "LADEIRA, MARCELO",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "volume": "22",
     "pages": "91-100",
@@ -276,7 +276,7 @@
     "typeRank": 0,
     "bibkey": "freitas2024desenvolvimento",
     "id": "journal-2024-desenvolvimento-de-ferramenta-de-analise-de-sentimentos-para-identific",
-    "bibtex": "@article{freitas2024desenvolvimento,\n  author = {FREITAS, LUAN MENDES GONÇALVES and LADEIRA, MARCELO and Caetano, Marcos Fagundes},\n  title = {{Desenvolvimento de Ferramenta de Análise de Sentimentos para Identificação de Possíveis Sinais de Comportamento Depressivo na Rede Social Twitter}},\n  journal = {REVISTA ELETRÔNICA DE INICIAÇÃO CIENTÍFICA},\n  volume = {22},\n  pages = {91--100},\n  year = {2024},\n  doi = {10.5753/reic.2024.3430},\n}"
+    "bibtex": "@article{freitas2024desenvolvimento,\n  author = {FREITAS, LUAN MENDES GONÇALVES and LADEIRA, MARCELO and Caetano, Marcos F.},\n  title = {{Desenvolvimento de Ferramenta de Análise de Sentimentos para Identificação de Possíveis Sinais de Comportamento Depressivo na Rede Social Twitter}},\n  journal = {REVISTA ELETRÔNICA DE INICIAÇÃO CIENTÍFICA},\n  volume = {22},\n  pages = {91--100},\n  year = {2024},\n  doi = {10.5753/reic.2024.3430},\n}"
   },
   {
     "type": "journal",
@@ -288,7 +288,7 @@
       "LIMA, LUIZ NELSON",
       "BRITO, CARLOS",
       "FEITOSA, LEONEL",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "BARRETO, PRISCILA SOLIS",
       "SILVA, FRANCISCO AIRTON"
     ],
@@ -298,7 +298,7 @@
     "typeRank": 0,
     "bibkey": "sabino2024forest",
     "id": "journal-2024-forest-fire-monitoring-system-supported-by-unmanned-aerial-vehicles-an",
-    "bibtex": "@article{sabino2024forest,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BRITO, CARLOS and FEITOSA, LEONEL and Caetano, Marcos Fagundes and BARRETO, PRISCILA SOLIS and SILVA, FRANCISCO AIRTON},\n  title = {{Forest fire monitoring system supported by unmanned aerial vehicles and edge computing: a performance evaluation using petri nets}},\n  journal = {Cluster Computing-The Journal of Networks Software Tools and Applications},\n  volume = {27},\n  pages = {1--21},\n  year = {2024},\n  doi = {10.1007/s10586-024-04504-5},\n}"
+    "bibtex": "@article{sabino2024forest,\n  author = {SABINO, ARTHUR and LIMA, LUIZ NELSON and BRITO, CARLOS and FEITOSA, LEONEL and Caetano, Marcos F. and BARRETO, PRISCILA SOLIS and SILVA, FRANCISCO AIRTON},\n  title = {{Forest fire monitoring system supported by unmanned aerial vehicles and edge computing: a performance evaluation using petri nets}},\n  journal = {Cluster Computing-The Journal of Networks Software Tools and Applications},\n  volume = {27},\n  pages = {1--21},\n  year = {2024},\n  doi = {10.1007/s10586-024-04504-5},\n}"
   },
   {
     "type": "conference",
@@ -308,7 +308,7 @@
     "authors": [
       "Alysson C. E. de Moura",
       "Geraldo P. R. Filho",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "João José Costa Gondim",
       "Marcelo Antonio Marotta",
       "Lucas Bondan"
@@ -321,7 +321,7 @@
     "typeRank": 1,
     "bibkey": "de-moura2024anomaly",
     "id": "conference-2024-anomaly-detection-in-logs-a-comparative-analysis-of-unsupervised-algor",
-    "bibtex": "@inproceedings{de-moura2024anomaly,\n  author = {de Moura, Alysson C. E. and R. Filho, Geraldo P. and Caetano, Marcos Fagundes and Gondim, João José Costa and Marotta, Marcelo Antonio and Bondan, Lucas},\n  title = {{Anomaly Detection in Logs: A Comparative Analysis of Unsupervised Algorithms}},\n  booktitle = {13th Symposium on Languages, Applications and Technologies (SLATE 2024)},\n  volume = {120},\n  pages = {--1},\n  year = {2024},\n  publisher = {Schloss Dagstuhl},\n  doi = {10.4230/OASIcs.SLATE.2024.12},\n}"
+    "bibtex": "@inproceedings{de-moura2024anomaly,\n  author = {de Moura, Alysson C. E. and R. Filho, Geraldo P. and Caetano, Marcos F. and Gondim, João José Costa and Marotta, Marcelo Antonio and Bondan, Lucas},\n  title = {{Anomaly Detection in Logs: A Comparative Analysis of Unsupervised Algorithms}},\n  booktitle = {13th Symposium on Languages, Applications and Technologies (SLATE 2024)},\n  volume = {120},\n  pages = {--1},\n  year = {2024},\n  publisher = {Schloss Dagstuhl},\n  doi = {10.4230/OASIcs.SLATE.2024.12},\n}"
   },
   {
     "type": "conference",
@@ -331,7 +331,7 @@
     "authors": [
       "FONSECA, JOÃO B. R.",
       "GARCIA, LUÍS F. P.",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "637-646",
     "doi": "10.5753/eniac.2024.245280",
@@ -340,7 +340,7 @@
     "typeRank": 1,
     "bibkey": "fonseca2024estimating",
     "id": "conference-2024-estimating-the-risk-of-failure-in-government-auctions-in-brazil",
-    "bibtex": "@inproceedings{fonseca2024estimating,\n  author = {FONSECA, JOÃO B. R. and GARCIA, LUÍS F. P. and Caetano, Marcos Fagundes},\n  title = {{Estimating the Risk of Failure in Government Auctions in Brazil}},\n  booktitle = {Encontro Nacional de Inteligência Artificial e Computacional},\n  pages = {637--646},\n  year = {2024},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/eniac.2024.245280},\n}"
+    "bibtex": "@inproceedings{fonseca2024estimating,\n  author = {FONSECA, JOÃO B. R. and GARCIA, LUÍS F. P. and Caetano, Marcos F.},\n  title = {{Estimating the Risk of Failure in Government Auctions in Brazil}},\n  booktitle = {Encontro Nacional de Inteligência Artificial e Computacional},\n  pages = {637--646},\n  year = {2024},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/eniac.2024.245280},\n}"
   },
   {
     "type": "conference",
@@ -351,7 +351,7 @@
       "DOS SANTOS, LUAN BORGES",
       "FILHO, GERALDO PEREIRA ROCHA",
       "BONDAN, LUCAS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ARAUJO, ALETEIA",
       "MAROTTA, MARCELO ANTONIO"
     ],
@@ -362,7 +362,7 @@
     "typeRank": 1,
     "bibkey": "dos-santos2024swptmac",
     "id": "conference-2024-swptmac-sleep-wake-up-power-transfer-mac-protocol",
-    "bibtex": "@inproceedings{dos-santos2024swptmac,\n  author = {DOS SANTOS, LUAN BORGES and FILHO, GERALDO PEREIRA ROCHA and BONDAN, LUCAS and Caetano, Marcos Fagundes and ARAUJO, ALETEIA and MAROTTA, MARCELO ANTONIO},\n  title = {{SWPTMAC: Sleep Wake-up Power Transfer MAC Protocol}},\n  booktitle = {NOMS 20242024 IEEE Network Operations and Management Symposium},\n  pages = {1--8},\n  year = {2024},\n  publisher = {IEEE},\n  doi = {10.1109/NOMS59830.2024.10575420},\n}"
+    "bibtex": "@inproceedings{dos-santos2024swptmac,\n  author = {DOS SANTOS, LUAN BORGES and FILHO, GERALDO PEREIRA ROCHA and BONDAN, LUCAS and Caetano, Marcos F. and ARAUJO, ALETEIA and MAROTTA, MARCELO ANTONIO},\n  title = {{SWPTMAC: Sleep Wake-up Power Transfer MAC Protocol}},\n  booktitle = {NOMS 20242024 IEEE Network Operations and Management Symposium},\n  pages = {1--8},\n  year = {2024},\n  publisher = {IEEE},\n  doi = {10.1109/NOMS59830.2024.10575420},\n}"
   },
   {
     "type": "journal",
@@ -372,7 +372,7 @@
     "authors": [
       "FERREIRA, GABRIEL C.",
       "BARRETO, PRISCILA SOLÍS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ALCHIERI, EDUARDO",
       "ARAUJO, DANIEL COSTA",
       "CAVALCANTI, RODRIGO P.",
@@ -384,7 +384,7 @@
     "typeRank": 0,
     "bibkey": "ferreira20235g",
     "id": "journal-2023-5g-rcolab-a-system-level-simulator-for-5g-and-beyond-in-rural-areas",
-    "bibtex": "@article{ferreira20235g,\n  author = {FERREIRA, GABRIEL C. and BARRETO, PRISCILA SOLÍS and Caetano, Marcos Fagundes and ALCHIERI, EDUARDO and ARAUJO, DANIEL COSTA and CAVALCANTI, RODRIGO P. and SOUSA, DIEGO AGUIAR},\n  title = {{5G-RCOLAB: A system level simulator for 5G and beyond in rural areas}},\n  journal = {COMPUTER COMMUNICATIONS},\n  volume = {212},\n  pages = {161--181},\n  year = {2023},\n  doi = {10.1016/j.comcom.2023.09.026},\n}"
+    "bibtex": "@article{ferreira20235g,\n  author = {FERREIRA, GABRIEL C. and BARRETO, PRISCILA SOLÍS and Caetano, Marcos F. and ALCHIERI, EDUARDO and ARAUJO, DANIEL COSTA and CAVALCANTI, RODRIGO P. and SOUSA, DIEGO AGUIAR},\n  title = {{5G-RCOLAB: A system level simulator for 5G and beyond in rural areas}},\n  journal = {COMPUTER COMMUNICATIONS},\n  volume = {212},\n  pages = {161--181},\n  year = {2023},\n  doi = {10.1016/j.comcom.2023.09.026},\n}"
   },
   {
     "type": "conference",
@@ -394,7 +394,7 @@
     "authors": [
       "Rafael Soares Amaral",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "volume": "661",
     "pages": "125-136",
@@ -403,7 +403,7 @@
     "typeRank": 1,
     "bibkey": "amaral20235g",
     "id": "conference-2023-5g-virtual-function-infrastructure-management-in-adverse-scenarios-usi",
-    "bibtex": "@inproceedings{amaral20235g,\n  author = {Amaral, Rafael Soares and Barreto, Priscila Solis and Caetano, Marcos Fagundes},\n  title = {{5G Virtual Function Infrastructure Management in Adverse Scenarios Using LPWA}},\n  booktitle = {In: Advanced Information Networking and Applications - AINA 2023},\n  volume = {661},\n  pages = {125--136},\n  year = {2023},\n  publisher = {Springer International Publishing},\n}"
+    "bibtex": "@inproceedings{amaral20235g,\n  author = {Amaral, Rafael Soares and Barreto, Priscila Solis and Caetano, Marcos F.},\n  title = {{5G Virtual Function Infrastructure Management in Adverse Scenarios Using LPWA}},\n  booktitle = {In: Advanced Information Networking and Applications - AINA 2023},\n  volume = {661},\n  pages = {125--136},\n  year = {2023},\n  publisher = {Springer International Publishing},\n}"
   },
   {
     "type": "conference",
@@ -414,7 +414,7 @@
       "SCHULZ, DANIEL",
       "MAROTTA, MARCELO",
       "BONDAN, LUCAS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ROCHA FILHO, GERALDO P.",
       "ARAUJO, ALETEIA"
     ],
@@ -425,7 +425,7 @@
     "typeRank": 1,
     "bibkey": "schulz2023detec",
     "id": "conference-2023-deteccao-de-falhas-em-um-aplicativo-movel-bancario",
-    "bibtex": "@inproceedings{schulz2023detec,\n  author = {SCHULZ, DANIEL and MAROTTA, MARCELO and BONDAN, LUCAS and Caetano, Marcos Fagundes and ROCHA FILHO, GERALDO P. and ARAUJO, ALETEIA},\n  title = {{Detecção de Falhas em um Aplicativo Móvel Bancário}},\n  booktitle = {Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  volume = {1},\n  pages = {365--378},\n  year = {2023},\n  doi = {10.5753/sbrc.2023.518},\n}"
+    "bibtex": "@inproceedings{schulz2023detec,\n  author = {SCHULZ, DANIEL and MAROTTA, MARCELO and BONDAN, LUCAS and Caetano, Marcos F. and ROCHA FILHO, GERALDO P. and ARAUJO, ALETEIA},\n  title = {{Detecção de Falhas em um Aplicativo Móvel Bancário}},\n  booktitle = {Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  volume = {1},\n  pages = {365--378},\n  year = {2023},\n  doi = {10.5753/sbrc.2023.518},\n}"
   },
   {
     "type": "conference",
@@ -437,7 +437,7 @@
       "MAROTTA, MARCELO",
       "BONDAN, LUCAS",
       "ROCHA FILHO, GERALDO P.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ARAUJO, ALETEIA"
     ],
     "pages": "15-19",
@@ -446,7 +446,7 @@
     "typeRank": 1,
     "bibkey": "schulz2023detecb",
     "id": "conference-2023-deteccao-de-indisponibilidades-em-aplicacoes-web",
-    "bibtex": "@inproceedings{schulz2023detecb,\n  author = {SCHULZ, DANIEL and MAROTTA, MARCELO and BONDAN, LUCAS and ROCHA FILHO, GERALDO P. and Caetano, Marcos Fagundes and ARAUJO, ALETEIA},\n  title = {{Detecção de Indisponibilidades em Aplicações Web}},\n  booktitle = {Escola Regional de Alto Desempenho do CentroOeste},\n  pages = {15--19},\n  year = {2023},\n  doi = {10.5753/eradco.2023.234679},\n}"
+    "bibtex": "@inproceedings{schulz2023detecb,\n  author = {SCHULZ, DANIEL and MAROTTA, MARCELO and BONDAN, LUCAS and ROCHA FILHO, GERALDO P. and Caetano, Marcos F. and ARAUJO, ALETEIA},\n  title = {{Detecção de Indisponibilidades em Aplicações Web}},\n  booktitle = {Escola Regional de Alto Desempenho do CentroOeste},\n  pages = {15--19},\n  year = {2023},\n  doi = {10.5753/eradco.2023.234679},\n}"
   },
   {
     "type": "conference",
@@ -458,7 +458,7 @@
       "FONSECA, LÍVIA G. C.",
       "BARRETO, PRISCILA SOLÍS",
       "ALCHIERI, EDUARDO A. P.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ARAÚJO, DANIEL C.",
       "RESENDE, PAULO ANGELO A.",
       "BRANDÃO, LEONARDO",
@@ -470,7 +470,7 @@
     "typeRank": 1,
     "bibkey": "borges2023semfogo",
     "id": "conference-2023-semfogo-an-intelligent-fire-detection-system-for-the-cerrado-biome",
-    "bibtex": "@inproceedings{borges2023semfogo,\n  author = {BORGES, NATALIA O. and FONSECA, LÍVIA G. C. and BARRETO, PRISCILA SOLÍS and ALCHIERI, EDUARDO A. P. and Caetano, Marcos Fagundes and ARAÚJO, DANIEL C. and RESENDE, PAULO ANGELO A. and BRANDÃO, LEONARDO and VIEIRA, LUCAS},\n  title = {{SEMFOGO: An Intelligent Fire Detection System for the Cerrado Biome}},\n  booktitle = {2023 XLIX Latin American Computer Conference (CLEI)},\n  pages = {1},\n  year = {2023},\n  doi = {10.1109/clei60451.2023.10346186},\n}"
+    "bibtex": "@inproceedings{borges2023semfogo,\n  author = {BORGES, NATALIA O. and FONSECA, LÍVIA G. C. and BARRETO, PRISCILA SOLÍS and ALCHIERI, EDUARDO A. P. and Caetano, Marcos F. and ARAÚJO, DANIEL C. and RESENDE, PAULO ANGELO A. and BRANDÃO, LEONARDO and VIEIRA, LUCAS},\n  title = {{SEMFOGO: An Intelligent Fire Detection System for the Cerrado Biome}},\n  booktitle = {2023 XLIX Latin American Computer Conference (CLEI)},\n  pages = {1},\n  year = {2023},\n  doi = {10.1109/clei60451.2023.10346186},\n}"
   },
   {
     "type": "chapter",
@@ -480,7 +480,7 @@
     "authors": [
       "Rafael Soares Amaral",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "125-136",
     "isbn": "9783031290558",
@@ -489,7 +489,7 @@
     "typeRank": 2,
     "bibkey": "amaral20235gb",
     "id": "chapter-2023-5g-virtual-function-infrastructure-management-in-adverse-scenarios-usi",
-    "bibtex": "@incollection{amaral20235gb,\n  author = {Amaral, Rafael Soares and Barreto, Priscila Solis and Caetano, Marcos Fagundes},\n  title = {{5G Virtual Function Infrastructure Management in Adverse Scenarios Using LPWA}},\n  booktitle = {Advanced Information Networking and Applications},\n  pages = {125--136},\n  year = {2023},\n  publisher = {Springer International Publishing},\n  isbn = {9783031290558},\n  doi = {10.1007/978-3-031-29056-5_13},\n}"
+    "bibtex": "@incollection{amaral20235gb,\n  author = {Amaral, Rafael Soares and Barreto, Priscila Solis and Caetano, Marcos F.},\n  title = {{5G Virtual Function Infrastructure Management in Adverse Scenarios Using LPWA}},\n  booktitle = {Advanced Information Networking and Applications},\n  pages = {125--136},\n  year = {2023},\n  publisher = {Springer International Publishing},\n  isbn = {9783031290558},\n  doi = {10.1007/978-3-031-29056-5_13},\n}"
   },
   {
     "type": "book",
@@ -499,7 +499,7 @@
     "authors": [
       "Geraldo Pereira Rocha Filho",
       "Marcelo Antonio Marotta",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Rafael Lopes Gomes"
     ],
     "isbn": "978-85-7669-5",
@@ -507,7 +507,7 @@
     "typeRank": 3,
     "bibkey": "rocha-filho2023minicursos",
     "id": "book-2023-minicursos-do-xli-simposio-brasileiro-de-redes-de-computadores-e-siste",
-    "bibtex": "@book{rocha-filho2023minicursos,\n  editor = {Rocha Filho, Geraldo Pereira and Marotta, Marcelo Antonio and Caetano, Marcos Fagundes and Gomes, Rafael Lopes},\n  title = {{Minicursos do XLI Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos}},\n  year = {2023},\n  isbn = {978-85-7669-5},\n  doi = {10.5753/sbc.12043.1},\n}"
+    "bibtex": "@book{rocha-filho2023minicursos,\n  editor = {Rocha Filho, Geraldo Pereira and Marotta, Marcelo Antonio and Caetano, Marcos F. and Gomes, Rafael Lopes},\n  title = {{Minicursos do XLI Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos}},\n  year = {2023},\n  isbn = {978-85-7669-5},\n  doi = {10.5753/sbc.12043.1},\n}"
   },
   {
     "type": "journal",
@@ -516,7 +516,7 @@
     "venue": "IEEE Transactions on Network and Service Management",
     "authors": [
       "ANTUNES, EMERSON DE O.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "MAROTTA, MARCELO A.",
       "ARAUJO, ALETEIA",
       "BONDAN, LUCAS",
@@ -529,7 +529,7 @@
     "typeRank": 0,
     "bibkey": "antunes2022optimized",
     "id": "journal-2022-optimized-solutions-for-deploying-a-militarized-4g-lte-network-with-ma",
-    "bibtex": "@article{antunes2022optimized,\n  author = {ANTUNES, EMERSON DE O. and Caetano, Marcos Fagundes and MAROTTA, MARCELO A. and ARAUJO, ALETEIA and BONDAN, LUCAS and MENEGUETTE, RODOLFO I. and FILHO, GERALDO P. ROCHA},\n  title = {{Optimized Solutions for Deploying a Militarized 4G/LTE Network With Maximum Coverage and Minimum Interference}},\n  journal = {IEEE Transactions on Network and Service Management},\n  volume = {19},\n  pages = {3645--3656},\n  year = {2022},\n  doi = {10.1109/tnsm.2022.3160376},\n}"
+    "bibtex": "@article{antunes2022optimized,\n  author = {ANTUNES, EMERSON DE O. and Caetano, Marcos F. and MAROTTA, MARCELO A. and ARAUJO, ALETEIA and BONDAN, LUCAS and MENEGUETTE, RODOLFO I. and FILHO, GERALDO P. ROCHA},\n  title = {{Optimized Solutions for Deploying a Militarized 4G/LTE Network With Maximum Coverage and Minimum Interference}},\n  journal = {IEEE Transactions on Network and Service Management},\n  volume = {19},\n  pages = {3645--3656},\n  year = {2022},\n  doi = {10.1109/tnsm.2022.3160376},\n}"
   },
   {
     "type": "conference",
@@ -538,7 +538,7 @@
     "venue": "2022 17th Iberian Conference on Information Systems and Technologies (CISTI)",
     "authors": [
       "DA SILVA, MARCOS FRANCISCO",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "MAROTTA, MARCELO A.",
       "BONDAN, LUCAS",
       "FILHO, GERALDO P. ROCHA",
@@ -550,7 +550,7 @@
     "typeRank": 1,
     "bibkey": "da-silva2022resilience",
     "id": "conference-2022-resilience-mechanism-for-applications-in-fog",
-    "bibtex": "@inproceedings{da-silva2022resilience,\n  author = {DA SILVA, MARCOS FRANCISCO and Caetano, Marcos Fagundes and MAROTTA, MARCELO A. and BONDAN, LUCAS and FILHO, GERALDO P. ROCHA and ARAUJO, ALETEIA},\n  title = {{Resilience Mechanism for Applications in Fog}},\n  booktitle = {2022 17th Iberian Conference on Information Systems and Technologies (CISTI)},\n  pages = {1--7},\n  year = {2022},\n  doi = {10.23919/cisti54924.2022.9820129},\n}"
+    "bibtex": "@inproceedings{da-silva2022resilience,\n  author = {DA SILVA, MARCOS FRANCISCO and Caetano, Marcos F. and MAROTTA, MARCELO A. and BONDAN, LUCAS and FILHO, GERALDO P. ROCHA and ARAUJO, ALETEIA},\n  title = {{Resilience Mechanism for Applications in Fog}},\n  booktitle = {2022 17th Iberian Conference on Information Systems and Technologies (CISTI)},\n  pages = {1--7},\n  year = {2022},\n  doi = {10.23919/cisti54924.2022.9820129},\n}"
   },
   {
     "type": "conference",
@@ -561,7 +561,7 @@
       "BEZERRA, RODRIGO F.",
       "Bordim, Jacir L.",
       "LAMAR, MARCUS V.",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "81",
     "doi": "10.1109/candar53791.2021.00018",
@@ -569,7 +569,7 @@
     "typeRank": 1,
     "bibkey": "bezerra2021performance",
     "id": "conference-2021-on-the-performance-of-hidden-markov-model-spectrum-opportunity-forecas",
-    "bibtex": "@inproceedings{bezerra2021performance,\n  author = {BEZERRA, RODRIGO F. and Bordim, Jacir L. and LAMAR, MARCUS V. and Caetano, Marcos Fagundes},\n  title = {{On the Performance of Hidden Markov Model Spectrum Opportunity Forecast on Limited Observed Channel Activity}},\n  booktitle = {2021 Ninth International Symposium on Computing and Networking (CANDAR)},\n  pages = {81},\n  year = {2021},\n  doi = {10.1109/candar53791.2021.00018},\n}"
+    "bibtex": "@inproceedings{bezerra2021performance,\n  author = {BEZERRA, RODRIGO F. and Bordim, Jacir L. and LAMAR, MARCUS V. and Caetano, Marcos F.},\n  title = {{On the Performance of Hidden Markov Model Spectrum Opportunity Forecast on Limited Observed Channel Activity}},\n  booktitle = {2021 Ninth International Symposium on Computing and Networking (CANDAR)},\n  pages = {81},\n  year = {2021},\n  doi = {10.1109/candar53791.2021.00018},\n}"
   },
   {
     "type": "conference",
@@ -578,7 +578,7 @@
     "venue": "IFIP/IEEE International Symposium on Integrated Network Management",
     "authors": [
       "Diogo Ferreira Thé Pontes",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Geraldo Pereira Rocha Filho",
       "Lisandro Zambenedetti Granville",
       "Marcelo Antonio Marotta"
@@ -588,7 +588,7 @@
     "typeRank": 1,
     "bibkey": "pontes2021transition",
     "id": "conference-2021-on-the-transition-of-legacy-networks-to-sdn-an-analysis-on-the-impact",
-    "bibtex": "@inproceedings{pontes2021transition,\n  author = {Pontes, Diogo Ferreira Thé and Caetano, Marcos Fagundes and Rocha Filho, Geraldo Pereira and Granville, Lisandro Zambenedetti and Marotta, Marcelo Antonio},\n  title = {{On the Transition of Legacy Networks to SDN - An Analysis on the Impact of Deployment Time, Number, and Location of Controllers}},\n  booktitle = {IFIP/IEEE International Symposium on Integrated Network Management},\n  pages = {367--375},\n  year = {2021},\n}"
+    "bibtex": "@inproceedings{pontes2021transition,\n  author = {Pontes, Diogo Ferreira Thé and Caetano, Marcos F. and Rocha Filho, Geraldo Pereira and Granville, Lisandro Zambenedetti and Marotta, Marcelo Antonio},\n  title = {{On the Transition of Legacy Networks to SDN - An Analysis on the Impact of Deployment Time, Number, and Location of Controllers}},\n  booktitle = {IFIP/IEEE International Symposium on Integrated Network Management},\n  pages = {367--375},\n  year = {2021},\n}"
   },
   {
     "type": "conference",
@@ -599,7 +599,7 @@
       "MAROTTA, MARCELO A.",
       "SOUZA, GUSTAVO C.",
       "HOLANDA, MARISTELA",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "1-8",
     "doi": "10.1109/FIE49875.2021.9637335",
@@ -608,7 +608,7 @@
     "typeRank": 1,
     "bibkey": "marotta2021pydash",
     "id": "conference-2021-pydash-a-framework-based-educational-tool-for-adaptive-streaming-video",
-    "bibtex": "@inproceedings{marotta2021pydash,\n  author = {MAROTTA, MARCELO A. and SOUZA, GUSTAVO C. and HOLANDA, MARISTELA and Caetano, Marcos Fagundes},\n  title = {{PyDash - A Framework Based Educational Tool for Adaptive Streaming Video Algorithms Study}},\n  booktitle = {2021 IEEE Frontiers in Education Conference (FIE)},\n  pages = {1--8},\n  year = {2021},\n  publisher = {IEEE},\n  doi = {10.1109/FIE49875.2021.9637335},\n}"
+    "bibtex": "@inproceedings{marotta2021pydash,\n  author = {MAROTTA, MARCELO A. and SOUZA, GUSTAVO C. and HOLANDA, MARISTELA and Caetano, Marcos F.},\n  title = {{PyDash - A Framework Based Educational Tool for Adaptive Streaming Video Algorithms Study}},\n  booktitle = {2021 IEEE Frontiers in Education Conference (FIE)},\n  pages = {1--8},\n  year = {2021},\n  publisher = {IEEE},\n  doi = {10.1109/FIE49875.2021.9637335},\n}"
   },
   {
     "type": "conference",
@@ -617,7 +617,7 @@
     "venue": "XXVI Workshop de Gerência e Operação de Redes e Serviços (WGRS)",
     "authors": [
       "Emerson de O. Antunes",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Marcelo Antonio Marotta",
       "Aletéia Araújo",
       "Lucas Bondan",
@@ -629,7 +629,7 @@
     "typeRank": 1,
     "bibkey": "antunes2021solu",
     "id": "conference-2021-solucoes-otimizadas-para-o-problema-de-localizacao-de-maxima-cobertura",
-    "bibtex": "@inproceedings{antunes2021solu,\n  author = {Antunes, Emerson de O. and Caetano, Marcos Fagundes and Marotta, Marcelo Antonio and Araújo, Aletéia and Bondan, Lucas and Meneguette, Rodolfo I. and Rocha Filho, Geraldo P.},\n  title = {{Soluções Otimizadas para o Problema de Localização de Máxima Cobertura em Redes Militarizadas 4G/LTE}},\n  booktitle = {XXVI Workshop de Gerência e Operação de Redes e Serviços (WGRS)},\n  pages = {1--14},\n  year = {2021},\n}"
+    "bibtex": "@inproceedings{antunes2021solu,\n  author = {Antunes, Emerson de O. and Caetano, Marcos F. and Marotta, Marcelo Antonio and Araújo, Aletéia and Bondan, Lucas and Meneguette, Rodolfo I. and Rocha Filho, Geraldo P.},\n  title = {{Soluções Otimizadas para o Problema de Localização de Máxima Cobertura em Redes Militarizadas 4G/LTE}},\n  booktitle = {XXVI Workshop de Gerência e Operação de Redes e Serviços (WGRS)},\n  pages = {1--14},\n  year = {2021},\n}"
   },
   {
     "type": "journal",
@@ -640,7 +640,7 @@
       "MENDES, LUCIANO",
       "VALERA, FRANCISCO",
       "SOLIS, PRISCILA",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "DIAS, WHEBERTH",
       "FETTWEIS, GERHARD",
       "MORENO, CALOS",
@@ -658,7 +658,7 @@
     "typeRank": 0,
     "bibkey": "mendes2020enhanced",
     "id": "journal-2020-enhanced-remote-areas-communications-the-missing-scenario-for-5g-and-b",
-    "bibtex": "@article{mendes2020enhanced,\n  author = {MENDES, LUCIANO and VALERA, FRANCISCO and SOLIS, PRISCILA and Caetano, Marcos Fagundes and DIAS, WHEBERTH and FETTWEIS, GERHARD and MORENO, CALOS and MARQUEZINI, MARIA and CAVALCANTE, ANDRE and NEUHAUS, PETER and SEKI, JORGE and ANICETO, NATHALIA and KARVONEN, HEIKKI and VIDAL, IVAN},\n  title = {{Enhanced Remote Areas Communications: the Missing Scenario for 5G and Beyond 5G Networks}},\n  journal = {IEEE Access},\n  volume = {8},\n  pages = {1--1},\n  year = {2020},\n  doi = {10.1109/access.2020.3042437},\n}"
+    "bibtex": "@article{mendes2020enhanced,\n  author = {MENDES, LUCIANO and VALERA, FRANCISCO and SOLIS, PRISCILA and Caetano, Marcos F. and DIAS, WHEBERTH and FETTWEIS, GERHARD and MORENO, CALOS and MARQUEZINI, MARIA and CAVALCANTE, ANDRE and NEUHAUS, PETER and SEKI, JORGE and ANICETO, NATHALIA and KARVONEN, HEIKKI and VIDAL, IVAN},\n  title = {{Enhanced Remote Areas Communications: the Missing Scenario for 5G and Beyond 5G Networks}},\n  journal = {IEEE Access},\n  volume = {8},\n  pages = {1--1},\n  year = {2020},\n  doi = {10.1109/access.2020.3042437},\n}"
   },
   {
     "type": "conference",
@@ -668,7 +668,7 @@
     "authors": [
       "LEITE, CRISTOFFER",
       "BARRETO, PRISCILA SOLIS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "AMARAL, RAFAEL"
     ],
     "pages": "314-321",
@@ -678,7 +678,7 @@
     "typeRank": 1,
     "bibkey": "leite2020framework",
     "id": "conference-2020-a-framework-for-performance-evaluation-of-network-function-virtualisat",
-    "bibtex": "@inproceedings{leite2020framework,\n  author = {LEITE, CRISTOFFER and BARRETO, PRISCILA SOLIS and Caetano, Marcos Fagundes and AMARAL, RAFAEL},\n  title = {{A Framework for Performance Evaluation of Network Function Virtualisation in 5G Networks}},\n  booktitle = {2020 XLVI Latin American Computing Conference (CLEI)},\n  pages = {314--321},\n  year = {2020},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI52000.2020.00043},\n}"
+    "bibtex": "@inproceedings{leite2020framework,\n  author = {LEITE, CRISTOFFER and BARRETO, PRISCILA SOLIS and Caetano, Marcos F. and AMARAL, RAFAEL},\n  title = {{A Framework for Performance Evaluation of Network Function Virtualisation in 5G Networks}},\n  booktitle = {2020 XLVI Latin American Computing Conference (CLEI)},\n  pages = {314--321},\n  year = {2020},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI52000.2020.00043},\n}"
   },
   {
     "type": "conference",
@@ -689,7 +689,7 @@
       "Gabriel C. Ferreira",
       "Luis Pacheco",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Eduardo A. P. Alchieri",
       "Rodrigo Cavalcanti",
       "Diego Aguiar Sousa"
@@ -700,7 +700,7 @@
     "typeRank": 1,
     "bibkey": "ferreira2020colab",
     "id": "conference-2020-colab-5-um-modulo-para-simulacao-de-redes-5g",
-    "bibtex": "@inproceedings{ferreira2020colab,\n  author = {Ferreira, Gabriel C. and Pacheco, Luis and Barreto, Priscila Solis and Caetano, Marcos Fagundes and Alchieri, Eduardo A. P. and Cavalcanti, Rodrigo and Sousa, Diego Aguiar},\n  title = {{COLAB-5: Um Modulo para Simulação de Redes 5G}},\n  booktitle = {XXXVIII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {65--72},\n  year = {2020},\n  doi = {10.5753/sbrc.2020/12403},\n}"
+    "bibtex": "@inproceedings{ferreira2020colab,\n  author = {Ferreira, Gabriel C. and Pacheco, Luis and Barreto, Priscila Solis and Caetano, Marcos F. and Alchieri, Eduardo A. P. and Cavalcanti, Rodrigo and Sousa, Diego Aguiar},\n  title = {{COLAB-5: Um Modulo para Simulação de Redes 5G}},\n  booktitle = {XXXVIII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {65--72},\n  year = {2020},\n  doi = {10.5753/sbrc.2020/12403},\n}"
   },
   {
     "type": "conference",
@@ -711,7 +711,7 @@
       "Rafael Amaral",
       "Gabriel C. Ferreira",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "41-48",
     "doi": "10.5753/sbrc.2020",
@@ -719,7 +719,7 @@
     "typeRank": 1,
     "bibkey": "amaral2020eros",
     "id": "conference-2020-eros-5-gerador-de-trafego-sintetico-para-redes-5g",
-    "bibtex": "@inproceedings{amaral2020eros,\n  author = {Amaral, Rafael and Ferreira, Gabriel C. and Barreto, Priscila Solis and Caetano, Marcos Fagundes},\n  title = {{EROS-5: Gerador de Tráfego Sintético para Redes 5G}},\n  booktitle = {Salão de Ferramentas - Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {41--48},\n  year = {2020},\n  doi = {10.5753/sbrc.2020},\n}"
+    "bibtex": "@inproceedings{amaral2020eros,\n  author = {Amaral, Rafael and Ferreira, Gabriel C. and Barreto, Priscila Solis and Caetano, Marcos F.},\n  title = {{EROS-5: Gerador de Tráfego Sintético para Redes 5G}},\n  booktitle = {Salão de Ferramentas - Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {41--48},\n  year = {2020},\n  doi = {10.5753/sbrc.2020},\n}"
   },
   {
     "type": "conference",
@@ -730,7 +730,7 @@
       "BEZERRA, RODRIGO F.",
       "Bordim, Jacir L.",
       "LAMAR, MARCUS V.",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "1",
     "doi": "10.1109/WiMob50308.2020.9253397",
@@ -739,7 +739,7 @@
     "typeRank": 1,
     "bibkey": "bezerra2020hidden",
     "id": "conference-2020-hidden-markov-model-spectrum-predictor-for-poisson-distributed-traffic",
-    "bibtex": "@inproceedings{bezerra2020hidden,\n  author = {BEZERRA, RODRIGO F. and Bordim, Jacir L. and LAMAR, MARCUS V. and Caetano, Marcos Fagundes},\n  title = {{Hidden Markov Model Spectrum Predictor for Poisson Distributed Traffic}},\n  booktitle = {2020 16th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)},\n  pages = {1},\n  year = {2020},\n  publisher = {IEEE},\n  doi = {10.1109/WiMob50308.2020.9253397},\n}"
+    "bibtex": "@inproceedings{bezerra2020hidden,\n  author = {BEZERRA, RODRIGO F. and Bordim, Jacir L. and LAMAR, MARCUS V. and Caetano, Marcos F.},\n  title = {{Hidden Markov Model Spectrum Predictor for Poisson Distributed Traffic}},\n  booktitle = {2020 16th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)},\n  pages = {1},\n  year = {2020},\n  publisher = {IEEE},\n  doi = {10.1109/WiMob50308.2020.9253397},\n}"
   },
   {
     "type": "conference",
@@ -750,7 +750,7 @@
       "Gabriel Ferreira",
       "Priscila Solis Barreto",
       "Geraldo P. R. Filho",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Heikki Karvonen",
       "Johanna Vartiainen"
     ],
@@ -759,7 +759,7 @@
     "typeRank": 1,
     "bibkey": "ferreira2020mhm",
     "id": "conference-2020-mhm-a-novel-collaborative-spectrum-sensing-method-based-on-markov-chai",
-    "bibtex": "@inproceedings{ferreira2020mhm,\n  author = {Ferreira, Gabriel and Barreto, Priscila Solis and R. Filho, Geraldo P. and Caetano, Marcos Fagundes and Karvonen, Heikki and Vartiainen, Johanna},\n  title = {{MHM: A Novel Collaborative Spectrum Sensing Method based on Markov-chains and Harmonic Mean for 5G Networks}},\n  booktitle = {The International Federation for Information Processing (IFIP) Networking 2020},\n  pages = {589--593},\n  year = {2020},\n}"
+    "bibtex": "@inproceedings{ferreira2020mhm,\n  author = {Ferreira, Gabriel and Barreto, Priscila Solis and R. Filho, Geraldo P. and Caetano, Marcos F. and Karvonen, Heikki and Vartiainen, Johanna},\n  title = {{MHM: A Novel Collaborative Spectrum Sensing Method based on Markov-chains and Harmonic Mean for 5G Networks}},\n  booktitle = {The International Federation for Information Processing (IFIP) Networking 2020},\n  pages = {589--593},\n  year = {2020},\n}"
   },
   {
     "type": "conference",
@@ -769,7 +769,7 @@
     "authors": [
       "Cristoffer Leite",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Eduardo Alchieri",
       "Rafael Amaral"
     ],
@@ -779,7 +779,7 @@
     "typeRank": 1,
     "bibkey": "leite2020proposta",
     "id": "conference-2020-uma-proposta-para-avaliacao-da-virtualizacao-de-funcoes-de-rede-em-5g",
-    "bibtex": "@inproceedings{leite2020proposta,\n  author = {Leite, Cristoffer and Barreto, Priscila Solis and Caetano, Marcos Fagundes and Alchieri, Eduardo and Amaral, Rafael},\n  title = {{Uma Proposta para Avaliação da Virtualização de Funções de Rede em 5G}},\n  booktitle = {WORKSHOP DE GERÊNCIA E OPERAÇÃO DE REDES E SERVIÇOS (WGRS)},\n  pages = {263--276},\n  year = {2020},\n  doi = {10.5753/wgrs.2020.12466},\n}"
+    "bibtex": "@inproceedings{leite2020proposta,\n  author = {Leite, Cristoffer and Barreto, Priscila Solis and Caetano, Marcos F. and Alchieri, Eduardo and Amaral, Rafael},\n  title = {{Uma Proposta para Avaliação da Virtualização de Funções de Rede em 5G}},\n  booktitle = {WORKSHOP DE GERÊNCIA E OPERAÇÃO DE REDES E SERVIÇOS (WGRS)},\n  pages = {263--276},\n  year = {2020},\n  doi = {10.5753/wgrs.2020.12466},\n}"
   },
   {
     "type": "conference",
@@ -789,7 +789,7 @@
     "authors": [
       "Gabriel C. Ferreira",
       "Priscila Solis Barreto",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Johanna Vartiainen",
       "Heikki Karvonen"
     ],
@@ -799,7 +799,7 @@
     "typeRank": 1,
     "bibkey": "ferreira2020uso",
     "id": "conference-2020-uso-de-cadeias-de-markov-para-otimizar-o-sensoriamento-colaborativo-do",
-    "bibtex": "@inproceedings{ferreira2020uso,\n  author = {Ferreira, Gabriel C. and Barreto, Priscila Solis and Caetano, Marcos Fagundes and Vartiainen, Johanna and Karvonen, Heikki},\n  title = {{Uso de Cadeias de Markov para Otimizar o Sensoriamento Colaborativo do Espectro em Redes 5G}},\n  booktitle = {XXXVIII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {924--937},\n  year = {2020},\n  doi = {10.5753/sbrc.2020.12335},\n}"
+    "bibtex": "@inproceedings{ferreira2020uso,\n  author = {Ferreira, Gabriel C. and Barreto, Priscila Solis and Caetano, Marcos F. and Vartiainen, Johanna and Karvonen, Heikki},\n  title = {{Uso de Cadeias de Markov para Otimizar o Sensoriamento Colaborativo do Espectro em Redes 5G}},\n  booktitle = {XXXVIII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC)},\n  pages = {924--937},\n  year = {2020},\n  doi = {10.5753/sbrc.2020.12335},\n}"
   },
   {
     "type": "conference",
@@ -809,7 +809,7 @@
     "authors": [
       "Paulo V. G. Farias",
       "Jacir Luiz Bordim",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "130-136",
     "doi": "10.1109/CANDAR.2019.00023",
@@ -817,7 +817,7 @@
     "typeRank": 1,
     "bibkey": "farias2019density",
     "id": "conference-2019-a-density-based-congestion-avoidance-protocol-for-strict-beaconing-req",
-    "bibtex": "@inproceedings{farias2019density,\n  author = {Farias, Paulo V. G. and Bordim, Jacir Luiz and Caetano, Marcos Fagundes},\n  title = {{A Density-Based Congestion Avoidance Protocol for Strict Beaconing Requirements in VANETs}},\n  booktitle = {Seventh International Symposium on Computing and Networking (CANDAR)},\n  pages = {130--136},\n  year = {2019},\n  doi = {10.1109/CANDAR.2019.00023},\n}"
+    "bibtex": "@inproceedings{farias2019density,\n  author = {Farias, Paulo V. G. and Bordim, Jacir Luiz and Caetano, Marcos F.},\n  title = {{A Density-Based Congestion Avoidance Protocol for Strict Beaconing Requirements in VANETs}},\n  booktitle = {Seventh International Symposium on Computing and Networking (CANDAR)},\n  pages = {130--136},\n  year = {2019},\n  doi = {10.1109/CANDAR.2019.00023},\n}"
   },
   {
     "type": "conference",
@@ -825,7 +825,7 @@
     "year": 2019,
     "venue": "2019 16th International Symposium on Wireless Communication Systems (ISWCS)",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "MAKIUCHI, MARIANA R.",
       "FERNANDES, SILAS S.",
       "LAMAR, MARCUS V.",
@@ -839,7 +839,7 @@
     "typeRank": 1,
     "bibkey": "caetano2019recurrent",
     "id": "conference-2019-a-recurrent-neural-network-mac-protocol-towards-to-opportunistic-commu",
-    "bibtex": "@inproceedings{caetano2019recurrent,\n  author = {Caetano, Marcos Fagundes and MAKIUCHI, MARIANA R. and FERNANDES, SILAS S. and LAMAR, MARCUS V. and Bordim, Jacir L. and SOLIS BARRETO, PRISCILA},\n  title = {{A Recurrent Neural Network MAC Protocol Towards to Opportunistic Communication in Wireless Networks}},\n  booktitle = {2019 16th International Symposium on Wireless Communication Systems (ISWCS)},\n  pages = {63--68},\n  year = {2019},\n  publisher = {IEEE},\n  doi = {10.1109/ISWCS.2019.8877272},\n}"
+    "bibtex": "@inproceedings{caetano2019recurrent,\n  author = {Caetano, Marcos F. and MAKIUCHI, MARIANA R. and FERNANDES, SILAS S. and LAMAR, MARCUS V. and Bordim, Jacir L. and SOLIS BARRETO, PRISCILA},\n  title = {{A Recurrent Neural Network MAC Protocol Towards to Opportunistic Communication in Wireless Networks}},\n  booktitle = {2019 16th International Symposium on Wireless Communication Systems (ISWCS)},\n  pages = {63--68},\n  year = {2019},\n  publisher = {IEEE},\n  doi = {10.1109/ISWCS.2019.8877272},\n}"
   },
   {
     "type": "conference",
@@ -849,7 +849,7 @@
     "authors": [
       "FERREIRA, G.",
       "BARRETO, P. SOLIS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Eduardo Alchieri",
       "VARTIAINEN, J.",
       "KARVONEN, H.",
@@ -863,7 +863,7 @@
     "typeRank": 1,
     "bibkey": "ferreira2019tool",
     "id": "conference-2019-a-tool-for-developing-collaborative-sensing-and-cognitive-mac-layer-so",
-    "bibtex": "@inproceedings{ferreira2019tool,\n  author = {FERREIRA, G. and BARRETO, P. SOLIS and Caetano, Marcos Fagundes and Alchieri, Eduardo and VARTIAINEN, J. and KARVONEN, H. and MATINMIKKO-BLUE, M. and SEKI, J.},\n  title = {{A Tool for Developing Collaborative Sensing and Cognitive MAC Layer Solutions for 5G in Rural Areas}},\n  booktitle = {2019 16th International Symposium on Wireless Communication Systems (ISWCS)},\n  pages = {58--62},\n  year = {2019},\n  publisher = {IEEE},\n  doi = {10.1109/ISWCS.2019.8877232},\n}"
+    "bibtex": "@inproceedings{ferreira2019tool,\n  author = {FERREIRA, G. and BARRETO, P. SOLIS and Caetano, Marcos F. and Alchieri, Eduardo and VARTIAINEN, J. and KARVONEN, H. and MATINMIKKO-BLUE, M. and SEKI, J.},\n  title = {{A Tool for Developing Collaborative Sensing and Cognitive MAC Layer Solutions for 5G in Rural Areas}},\n  booktitle = {2019 16th International Symposium on Wireless Communication Systems (ISWCS)},\n  pages = {58--62},\n  year = {2019},\n  publisher = {IEEE},\n  doi = {10.1109/ISWCS.2019.8877232},\n}"
   },
   {
     "type": "conference",
@@ -873,7 +873,7 @@
     "authors": [
       "FERREIRA, GABRIEL",
       "SOLIS, PRISCILA",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "LAMAR, MARCUS VINICIUS",
       "ALCHIERI, EDUARDO",
       "VARTIAINEN, JOHANNA",
@@ -885,7 +885,7 @@
     "typeRank": 1,
     "bibkey": "ferreira2019colab",
     "id": "conference-2019-colab-modulo-lte-de-sensoriamento-colaborativo-e-radio-cognitivo-para",
-    "bibtex": "@inproceedings{ferreira2019colab,\n  author = {FERREIRA, GABRIEL and SOLIS, PRISCILA and Caetano, Marcos Fagundes and LAMAR, MARCUS VINICIUS and ALCHIERI, EDUARDO and VARTIAINEN, JOHANNA and KARVONEN, HEIKKI},\n  title = {{COLAB: Módulo LTE de Sensoriamento Colaborativo e Radio Cognitivo para o Simulador de Redes ns-3}},\n  booktitle = {XXXVII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {25--1153},\n  year = {2019},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/sbrc_estendido.2019.7766},\n}"
+    "bibtex": "@inproceedings{ferreira2019colab,\n  author = {FERREIRA, GABRIEL and SOLIS, PRISCILA and Caetano, Marcos F. and LAMAR, MARCUS VINICIUS and ALCHIERI, EDUARDO and VARTIAINEN, JOHANNA and KARVONEN, HEIKKI},\n  title = {{COLAB: Módulo LTE de Sensoriamento Colaborativo e Radio Cognitivo para o Simulador de Redes ns-3}},\n  booktitle = {XXXVII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {25--1153},\n  year = {2019},\n  publisher = {Sociedade Brasileira de Computação - SBC},\n  doi = {10.5753/sbrc_estendido.2019.7766},\n}"
   },
   {
     "type": "conference",
@@ -896,7 +896,7 @@
       "CRISTOFFER, CRISTOFFER",
       "GONDIM, JOAO J.",
       "BARRETO, PRISCILA SOLIS",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "ALCHIERI, EDUARDO A."
     ],
     "pages": "1",
@@ -905,7 +905,7 @@
     "typeRank": 1,
     "bibkey": "cristoffer2019pentest",
     "id": "conference-2019-pentest-on-internet-of-things-devices",
-    "bibtex": "@inproceedings{cristoffer2019pentest,\n  author = {CRISTOFFER, CRISTOFFER and GONDIM, JOAO J. and BARRETO, PRISCILA SOLIS and Caetano, Marcos Fagundes and ALCHIERI, EDUARDO A.},\n  title = {{Pentest on Internet of Things Devices}},\n  booktitle = {2019 XLV Latin American Computing Conference (CLEI)},\n  pages = {1},\n  year = {2019},\n  doi = {10.1109/clei47609.2019.235111},\n}"
+    "bibtex": "@inproceedings{cristoffer2019pentest,\n  author = {CRISTOFFER, CRISTOFFER and GONDIM, JOAO J. and BARRETO, PRISCILA SOLIS and Caetano, Marcos F. and ALCHIERI, EDUARDO A.},\n  title = {{Pentest on Internet of Things Devices}},\n  booktitle = {2019 XLV Latin American Computing Conference (CLEI)},\n  pages = {1},\n  year = {2019},\n  doi = {10.1109/clei47609.2019.235111},\n}"
   },
   {
     "type": "chapter",
@@ -916,7 +916,7 @@
       "Felipe Borges",
       "Luis Pacheco",
       "Eduardo Alchieri",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Priscila Solís"
     ],
     "pages": "859-871",
@@ -925,7 +925,7 @@
     "typeRank": 2,
     "bibkey": "borges2019transparent",
     "id": "chapter-2019-transparent-state-machine-replication-for-kubernetes",
-    "bibtex": "@incollection{borges2019transparent,\n  author = {Borges, Felipe and Pacheco, Luis and Alchieri, Eduardo and Caetano, Marcos Fagundes and Solís, Priscila},\n  title = {{Transparent State Machine Replication for Kubernetes}},\n  booktitle = {Advanced Information Networking and Applications},\n  pages = {859--871},\n  year = {2019},\n  publisher = {Springer International Publishing},\n  isbn = {9783030150327},\n}"
+    "bibtex": "@incollection{borges2019transparent,\n  author = {Borges, Felipe and Pacheco, Luis and Alchieri, Eduardo and Caetano, Marcos F. and Solís, Priscila},\n  title = {{Transparent State Machine Replication for Kubernetes}},\n  booktitle = {Advanced Information Networking and Applications},\n  pages = {859--871},\n  year = {2019},\n  publisher = {Springer International Publishing},\n  isbn = {9783030150327},\n}"
   },
   {
     "type": "conference",
@@ -935,7 +935,7 @@
     "authors": [
       "LIMA, TULIO A.",
       "FARIAS, PAULO V. G.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "BORDIM, JACIR LUIZ"
     ],
     "pages": "113-119",
@@ -945,7 +945,7 @@
     "typeRank": 1,
     "bibkey": "lima2018fast",
     "id": "conference-2018-a-fast-message-delivery-mechanism-to-support-broadcast-in-vehicular-ad",
-    "bibtex": "@inproceedings{lima2018fast,\n  author = {LIMA, TULIO A. and FARIAS, PAULO V. G. and Caetano, Marcos Fagundes and BORDIM, JACIR LUIZ},\n  title = {{A Fast Message-Delivery Mechanism to Support Broadcast in Vehicular Ad hoc Networks}},\n  booktitle = {2018 Sixth International Symposium on Computing and Networking (CANDAR)},\n  pages = {113--119},\n  year = {2018},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2018.00022},\n}"
+    "bibtex": "@inproceedings{lima2018fast,\n  author = {LIMA, TULIO A. and FARIAS, PAULO V. G. and Caetano, Marcos F. and BORDIM, JACIR LUIZ},\n  title = {{A Fast Message-Delivery Mechanism to Support Broadcast in Vehicular Ad hoc Networks}},\n  booktitle = {2018 Sixth International Symposium on Computing and Networking (CANDAR)},\n  pages = {113--119},\n  year = {2018},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2018.00022},\n}"
   },
   {
     "type": "conference",
@@ -955,7 +955,7 @@
     "authors": [
       "Felipe Albuquerque",
       "Eduardo Adilio Pelinson Alchieri",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Priscila América Solís Mendez Barreto"
     ],
     "volume": "19",
@@ -964,7 +964,7 @@
     "typeRank": 1,
     "bibkey": "albuquerque2018integra",
     "id": "conference-2018-integracao-de-replicacao-maquina-de-estados-no-kubernetes",
-    "bibtex": "@inproceedings{albuquerque2018integra,\n  author = {Albuquerque, Felipe and Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos Fagundes and Barreto, Priscila América Solís Mendez},\n  title = {{Integração de Replicação Máquina de Estados no Kubernetes}},\n  booktitle = {Workshop de Testes e Tolerância a Falhas (Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos)},\n  volume = {19},\n  pages = {1--14},\n  year = {2018},\n}"
+    "bibtex": "@inproceedings{albuquerque2018integra,\n  author = {Albuquerque, Felipe and Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos F. and Barreto, Priscila América Solís Mendez},\n  title = {{Integração de Replicação Máquina de Estados no Kubernetes}},\n  booktitle = {Workshop de Testes e Tolerância a Falhas (Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos)},\n  volume = {19},\n  pages = {1--14},\n  year = {2018},\n}"
   },
   {
     "type": "journal",
@@ -972,7 +972,7 @@
     "year": 2016,
     "venue": "JOURNAL OF COMPUTER SCIENCES",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "GUIMARAES, LUCAS M.",
       "Jacir Luiz Bordim"
     ],
@@ -982,7 +982,7 @@
     "typeRank": 0,
     "bibkey": "caetano2016fast",
     "id": "journal-2016-a-fast-and-fair-collision-resolution-protocol-tailored-for-ad-hoc-wire",
-    "bibtex": "@article{caetano2016fast,\n  author = {Caetano, Marcos Fagundes and GUIMARAES, LUCAS M. and Bordim, Jacir Luiz},\n  title = {{A Fast-and-Fair Collision Resolution Protocol Tailored for Ad Hoc Wireless Networks}},\n  journal = {JOURNAL OF COMPUTER SCIENCES},\n  volume = {12},\n  pages = {412--423},\n  year = {2016},\n  doi = {10.3844/jcssp.2016.412.423},\n}"
+    "bibtex": "@article{caetano2016fast,\n  author = {Caetano, Marcos F. and GUIMARAES, LUCAS M. and Bordim, Jacir Luiz},\n  title = {{A Fast-and-Fair Collision Resolution Protocol Tailored for Ad Hoc Wireless Networks}},\n  journal = {JOURNAL OF COMPUTER SCIENCES},\n  volume = {12},\n  pages = {412--423},\n  year = {2016},\n  doi = {10.3844/jcssp.2016.412.423},\n}"
   },
   {
     "type": "conference",
@@ -993,14 +993,14 @@
       "Ederson Torresini",
       "Luiz A Pacheco",
       "Eduardo Adilio Pelinson Alchieri",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "pages": "1947-1958",
     "city": "Porto Alegre",
     "typeRank": 1,
     "bibkey": "torresini2016aspectos",
     "id": "conference-2016-aspectos-praticos-da-virtualizacao-de-repliacao-maquina-de-estados",
-    "bibtex": "@inproceedings{torresini2016aspectos,\n  author = {Torresini, Ederson and Pacheco, Luiz A and Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos Fagundes},\n  title = {{Aspectos Práticos da virtualização de Repliação Máquina de Estados}},\n  booktitle = {I Workshop on Cloud Networks},\n  pages = {1947--1958},\n  year = {2016},\n}"
+    "bibtex": "@inproceedings{torresini2016aspectos,\n  author = {Torresini, Ederson and Pacheco, Luiz A and Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos F.},\n  title = {{Aspectos Práticos da virtualização de Repliação Máquina de Estados}},\n  booktitle = {I Workshop on Cloud Networks},\n  pages = {1947--1958},\n  year = {2016},\n}"
   },
   {
     "type": "conference",
@@ -1008,7 +1008,7 @@
     "year": 2016,
     "venue": "2016 Fourth International Symposium on Computing and Networking (CANDAR)",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "BORDIM, JACIR LUIZ"
     ],
     "pages": "671-675",
@@ -1018,7 +1018,7 @@
     "typeRank": 1,
     "bibkey": "caetano2016performance",
     "id": "conference-2016-on-the-performance-evaluation-of-multi-channel-mac-protocols",
-    "bibtex": "@inproceedings{caetano2016performance,\n  author = {Caetano, Marcos Fagundes and BORDIM, JACIR LUIZ},\n  title = {{On the Performance Evaluation of Multi-channel MAC Protocols}},\n  booktitle = {2016 Fourth International Symposium on Computing and Networking (CANDAR)},\n  pages = {671--675},\n  year = {2016},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2016.0120},\n}"
+    "bibtex": "@inproceedings{caetano2016performance,\n  author = {Caetano, Marcos F. and BORDIM, JACIR LUIZ},\n  title = {{On the Performance Evaluation of Multi-channel MAC Protocols}},\n  booktitle = {2016 Fourth International Symposium on Computing and Networking (CANDAR)},\n  pages = {671--675},\n  year = {2016},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2016.0120},\n}"
   },
   {
     "type": "conference",
@@ -1026,7 +1026,7 @@
     "year": 2015,
     "venue": "17th Workshop on Advances in Parallel and Distributed Computational Models",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bordim, Jacir L."
     ],
     "pages": "525-533",
@@ -1034,7 +1034,7 @@
     "typeRank": 1,
     "bibkey": "caetano2015fair",
     "id": "conference-2015-a-fair-randomized-contention-resolution-protocol-for-wireless-nodes-wi",
-    "bibtex": "@inproceedings{caetano2015fair,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir L.},\n  title = {{A Fair Randomized Contention Resolution Protocol for Wireless Nodes Without Collision Detection Capabilities}},\n  booktitle = {17th Workshop on Advances in Parallel and Distributed Computational Models},\n  pages = {525--533},\n  year = {2015},\n}"
+    "bibtex": "@inproceedings{caetano2015fair,\n  author = {Caetano, Marcos F. and Bordim, Jacir L.},\n  title = {{A Fair Randomized Contention Resolution Protocol for Wireless Nodes Without Collision Detection Capabilities}},\n  booktitle = {17th Workshop on Advances in Parallel and Distributed Computational Models},\n  pages = {525--533},\n  year = {2015},\n}"
   },
   {
     "type": "journal",
@@ -1042,7 +1042,7 @@
     "year": 2014,
     "venue": "Revista IEEE América Latina",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Felipe M. Modesto",
       "Jacir Luiz Bordim"
     ],
@@ -1052,7 +1052,7 @@
     "typeRank": 0,
     "bibkey": "caetano2014contention",
     "id": "journal-2014-a-contention-mechanism-based-on-pulse-tone-signal-for-a-multi-channel",
-    "bibtex": "@article{caetano2014contention,\n  author = {Caetano, Marcos Fagundes and Modesto, Felipe M. and Bordim, Jacir Luiz},\n  title = {{A Contention Mechanism Based on Pulse/Tone Signal For a Multi-Channel Environment}},\n  journal = {Revista IEEE América Latina},\n  volume = {12},\n  pages = {634--642},\n  year = {2014},\n  doi = {10.1109/TLA.2014.6868865},\n}"
+    "bibtex": "@article{caetano2014contention,\n  author = {Caetano, Marcos F. and Modesto, Felipe M. and Bordim, Jacir Luiz},\n  title = {{A Contention Mechanism Based on Pulse/Tone Signal For a Multi-Channel Environment}},\n  journal = {Revista IEEE América Latina},\n  volume = {12},\n  pages = {634--642},\n  year = {2014},\n  doi = {10.1109/TLA.2014.6868865},\n}"
   },
   {
     "type": "conference",
@@ -1060,7 +1060,7 @@
     "year": 2014,
     "venue": "2014 Second International Symposium on Computing and Networking (CANDAR)",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bordim, Jacir L.",
       "BEDOGNI, LUCA",
       "BONONI, LUCIANO"
@@ -1072,7 +1072,7 @@
     "typeRank": 1,
     "bibkey": "caetano2014collision",
     "id": "conference-2014-a-collision-free-contention-protocol-based-on-pulse-tone-signals",
-    "bibtex": "@inproceedings{caetano2014collision,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir L. and BEDOGNI, LUCA and BONONI, LUCIANO},\n  title = {{A Collision-Free Contention Protocol Based on Pulse/Tone Signals}},\n  booktitle = {2014 Second International Symposium on Computing and Networking (CANDAR)},\n  pages = {304--309},\n  year = {2014},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2014.54},\n}"
+    "bibtex": "@inproceedings{caetano2014collision,\n  author = {Caetano, Marcos F. and Bordim, Jacir L. and BEDOGNI, LUCA and BONONI, LUCIANO},\n  title = {{A Collision-Free Contention Protocol Based on Pulse/Tone Signals}},\n  booktitle = {2014 Second International Symposium on Computing and Networking (CANDAR)},\n  pages = {304--309},\n  year = {2014},\n  publisher = {IEEE},\n  doi = {10.1109/CANDAR.2014.54},\n}"
   },
   {
     "type": "conference",
@@ -1080,7 +1080,7 @@
     "year": 2013,
     "venue": "2013 22nd International Conference on Computer Communication and Networks (ICCCN 2013)",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "LOURENCO, BRUNO F.",
       "Bordim, Jacir L."
     ],
@@ -1091,7 +1091,7 @@
     "typeRank": 1,
     "bibkey": "caetano2013performance",
     "id": "conference-2013-on-the-performance-of-the-ieee-802-11-in-a-multi-channel-environment",
-    "bibtex": "@inproceedings{caetano2013performance,\n  author = {Caetano, Marcos Fagundes and LOURENCO, BRUNO F. and Bordim, Jacir L.},\n  title = {{On the Performance of the IEEE 802.11 in a Multi-Channel Environment}},\n  booktitle = {2013 22nd International Conference on Computer Communication and Networks (ICCCN 2013)},\n  pages = {1--7},\n  year = {2013},\n  publisher = {IEEE},\n  doi = {10.1109/ICCCN.2013.6614163},\n}"
+    "bibtex": "@inproceedings{caetano2013performance,\n  author = {Caetano, Marcos F. and LOURENCO, BRUNO F. and Bordim, Jacir L.},\n  title = {{On the Performance of the IEEE 802.11 in a Multi-Channel Environment}},\n  booktitle = {2013 22nd International Conference on Computer Communication and Networks (ICCCN 2013)},\n  pages = {1--7},\n  year = {2013},\n  publisher = {IEEE},\n  doi = {10.1109/ICCCN.2013.6614163},\n}"
   },
   {
     "type": "conference",
@@ -1099,7 +1099,7 @@
     "year": 2013,
     "venue": "31 Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bruno Figueira Lourenço",
       "Bordim, Jacir L."
     ],
@@ -1108,7 +1108,7 @@
     "typeRank": 1,
     "bibkey": "caetano2013avalia",
     "id": "conference-2013-uma-avaliacao-do-uso-do-canal-de-controle-pelo-ieee-802-11-em-ambiente",
-    "bibtex": "@inproceedings{caetano2013avalia,\n  author = {Caetano, Marcos Fagundes and Lourenço, Bruno Figueira and Bordim, Jacir L.},\n  title = {{Uma Avaliação do Uso do Canal de Controle Pelo IEEE 802.11 Em Ambientes de Múltiplos Canais}},\n  booktitle = {31 Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {223--236},\n  year = {2013},\n}"
+    "bibtex": "@inproceedings{caetano2013avalia,\n  author = {Caetano, Marcos F. and Lourenço, Bruno Figueira and Bordim, Jacir L.},\n  title = {{Uma Avaliação do Uso do Canal de Controle Pelo IEEE 802.11 Em Ambientes de Múltiplos Canais}},\n  booktitle = {31 Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {223--236},\n  year = {2013},\n}"
   },
   {
     "type": "book",
@@ -1117,13 +1117,13 @@
     "venue": "LIVRO_ORGANIZADO_OU_EDICAO",
     "authors": [
       "Eduardo Adilio Pelinson Alchieri",
-      "Marcos Fagundes Caetano"
+      "Marcos F. Caetano"
     ],
     "isbn": "9788576692768",
     "typeRank": 3,
     "bibkey": "alchieri2013anais",
     "id": "book-2013-anais-31o-simposio-brasileiro-de-redes-de-computadores-e-sistemas-dist",
-    "bibtex": "@book{alchieri2013anais,\n  editor = {Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos Fagundes},\n  title = {{Anais / 31º Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos}},\n  year = {2013},\n  isbn = {9788576692768},\n}"
+    "bibtex": "@book{alchieri2013anais,\n  editor = {Alchieri, Eduardo Adilio Pelinson and Caetano, Marcos F.},\n  title = {{Anais / 31º Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos}},\n  year = {2013},\n  isbn = {9788576692768},\n}"
   },
   {
     "type": "journal",
@@ -1132,7 +1132,7 @@
     "venue": "International Journal of Networking and Computing - www.ijnc.org",
     "authors": [
       "Paulo Henrique Azevedo Filho",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "volume": "2",
@@ -1140,7 +1140,7 @@
     "typeRank": 0,
     "bibkey": "azevedo-filho2012packet",
     "id": "journal-2012-a-packet-aggregation-mechanism-for-real-time-applications-over-wireles",
-    "bibtex": "@article{azevedo-filho2012packet,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{A Packet Aggregation Mechanism for Real Time Applications Over Wireless Networks}},\n  journal = {International Journal of Networking and Computing - www.ijnc.org},\n  volume = {2},\n  pages = {18--40},\n  year = {2012},\n}"
+    "bibtex": "@article{azevedo-filho2012packet,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{A Packet Aggregation Mechanism for Real Time Applications Over Wireless Networks}},\n  journal = {International Journal of Networking and Computing - www.ijnc.org},\n  volume = {2},\n  pages = {18--40},\n  year = {2012},\n}"
   },
   {
     "type": "journal",
@@ -1148,7 +1148,7 @@
     "year": 2012,
     "venue": "International Journal of Computer Science and Network Security",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Paulo Vieira",
       "Jacir Luiz Bordim",
       "Priscila América Solís Mendez Barreto"
@@ -1158,7 +1158,7 @@
     "typeRank": 0,
     "bibkey": "caetano2012throughput",
     "id": "journal-2012-throughput-bounds-for-http-services-over-wifi-networks",
-    "bibtex": "@article{caetano2012throughput,\n  author = {Caetano, Marcos Fagundes and Vieira, Paulo and Bordim, Jacir Luiz and Barreto, Priscila América Solís Mendez},\n  title = {{Throughput Bounds for HTTP Services Over WiFi Networks}},\n  journal = {International Journal of Computer Science and Network Security},\n  volume = {12},\n  pages = {21--28},\n  year = {2012},\n}"
+    "bibtex": "@article{caetano2012throughput,\n  author = {Caetano, Marcos F. and Vieira, Paulo and Bordim, Jacir Luiz and Barreto, Priscila América Solís Mendez},\n  title = {{Throughput Bounds for HTTP Services Over WiFi Networks}},\n  journal = {International Journal of Computer Science and Network Security},\n  volume = {12},\n  pages = {21--28},\n  year = {2012},\n}"
   },
   {
     "type": "conference",
@@ -1167,7 +1167,7 @@
     "venue": "2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)",
     "authors": [
       "Modesto, Felipe M.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bordim, Jacir L."
     ],
     "pages": "1-8",
@@ -1177,7 +1177,7 @@
     "typeRank": 1,
     "bibkey": "modesto2012dynamic",
     "id": "conference-2012-a-dynamic-spectrum-access-mac-protocol-based-on-spectrum-analysis-and",
-    "bibtex": "@inproceedings{modesto2012dynamic,\n  author = {Modesto, Felipe M. and Caetano, Marcos Fagundes and Bordim, Jacir L.},\n  title = {{A dynamic spectrum access MAC protocol based on spectrum analysis and spectrum sharing}},\n  booktitle = {2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)},\n  pages = {1--8},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI.2012.6427238},\n}"
+    "bibtex": "@inproceedings{modesto2012dynamic,\n  author = {Modesto, Felipe M. and Caetano, Marcos F. and Bordim, Jacir L.},\n  title = {{A dynamic spectrum access MAC protocol based on spectrum analysis and spectrum sharing}},\n  booktitle = {2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)},\n  pages = {1--8},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI.2012.6427238},\n}"
   },
   {
     "type": "conference",
@@ -1186,7 +1186,7 @@
     "venue": "2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)",
     "authors": [
       "NEVES, T. F.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "1-8",
@@ -1196,7 +1196,7 @@
     "typeRank": 1,
     "bibkey": "neves2012energy",
     "id": "conference-2012-an-energy-optimal-technique-for-multi-channel-allocation-and-data-sche",
-    "bibtex": "@inproceedings{neves2012energy,\n  author = {NEVES, T. F. and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{An energy optimal technique for multi-channel allocation and data scheduling in wireless networks}},\n  booktitle = {2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)},\n  pages = {1--8},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI.2012.6426918},\n}"
+    "bibtex": "@inproceedings{neves2012energy,\n  author = {NEVES, T. F. and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{An energy optimal technique for multi-channel allocation and data scheduling in wireless networks}},\n  booktitle = {2012 XXXVIII Conferencia Latinoamericana En Informatica (CLEI)},\n  pages = {1--8},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/CLEI.2012.6426918},\n}"
   },
   {
     "type": "conference",
@@ -1205,7 +1205,7 @@
     "venue": "2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)",
     "authors": [
       "Neves, Thiago F.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bordim, Jacir L."
     ],
     "pages": "848-854",
@@ -1215,7 +1215,7 @@
     "typeRank": 1,
     "bibkey": "neves2012energyb",
     "id": "conference-2012-an-energy-optimum-and-communication-time-efficient-protocol-for-alloca",
-    "bibtex": "@inproceedings{neves2012energyb,\n  author = {Neves, Thiago F. and Caetano, Marcos Fagundes and Bordim, Jacir L.},\n  title = {{An Energy-Optimum and Communication-Time Efficient Protocol for Allocation, Scheduling and Routing in Wireless Networks}},\n  booktitle = {2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},\n  pages = {848--854},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/IPDPSW.2012.104},\n}"
+    "bibtex": "@inproceedings{neves2012energyb,\n  author = {Neves, Thiago F. and Caetano, Marcos F. and Bordim, Jacir L.},\n  title = {{An Energy-Optimum and Communication-Time Efficient Protocol for Allocation, Scheduling and Routing in Wireless Networks}},\n  booktitle = {2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},\n  pages = {848--854},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/IPDPSW.2012.104},\n}"
   },
   {
     "type": "conference",
@@ -1224,7 +1224,7 @@
     "venue": "2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)",
     "authors": [
       "Modesto, Felipe M.",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Bordim, Jacir L."
     ],
     "pages": "855-862",
@@ -1234,7 +1234,7 @@
     "typeRank": 1,
     "bibkey": "modesto2012opportunistic",
     "id": "conference-2012-an-opportunistic-mac-protocol-based-on-statistical-spectrum-analysis",
-    "bibtex": "@inproceedings{modesto2012opportunistic,\n  author = {Modesto, Felipe M. and Caetano, Marcos Fagundes and Bordim, Jacir L.},\n  title = {{An Opportunistic MAC Protocol Based on Statistical Spectrum Analysis}},\n  booktitle = {2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},\n  pages = {855--862},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/IPDPSW.2012.105},\n}"
+    "bibtex": "@inproceedings{modesto2012opportunistic,\n  author = {Modesto, Felipe M. and Caetano, Marcos F. and Bordim, Jacir L.},\n  title = {{An Opportunistic MAC Protocol Based on Statistical Spectrum Analysis}},\n  booktitle = {2012 26th IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)},\n  pages = {855--862},\n  year = {2012},\n  publisher = {IEEE},\n  doi = {10.1109/IPDPSW.2012.105},\n}"
   },
   {
     "type": "conference",
@@ -1244,7 +1244,7 @@
     "authors": [
       "Pedro R. V. Dias",
       "Lucas de Melo Guimarães",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "540-544",
@@ -1253,7 +1253,7 @@
     "typeRank": 1,
     "bibkey": "dias2012proposta",
     "id": "conference-2012-proposta-de-tratamento-do-problema-de-surdez-de-antenas-em-comunicacoe",
-    "bibtex": "@inproceedings{dias2012proposta,\n  author = {Dias, Pedro R. V. and Guimarães, Lucas de Melo and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{Proposta de Tratamento do Problema de Surdez de Antenas em Comunicações Direcionais}},\n  booktitle = {XXX Simpósio Brasileiro de Telecomunicações},\n  pages = {540--544},\n  year = {2012},\n  publisher = {Sociedade Brasileira de Telecomunicações},\n}"
+    "bibtex": "@inproceedings{dias2012proposta,\n  author = {Dias, Pedro R. V. and Guimarães, Lucas de Melo and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{Proposta de Tratamento do Problema de Surdez de Antenas em Comunicações Direcionais}},\n  booktitle = {XXX Simpósio Brasileiro de Telecomunicações},\n  pages = {540--544},\n  year = {2012},\n  publisher = {Sociedade Brasileira de Telecomunicações},\n}"
   },
   {
     "type": "chapter",
@@ -1262,7 +1262,7 @@
     "venue": "Island Injection Genetic Algorithm with Relaxed Coordination for the Multiple Sequence Alignment Problem",
     "authors": [
       "Lídia A Miranda",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jan M Correa",
       "Alba Cristina M. A. de Melo",
       "Jacir Luiz Bordim"
@@ -1273,7 +1273,7 @@
     "typeRank": 2,
     "bibkey": "miranda2012island",
     "id": "chapter-2012-island-injection-genetic-algorithm-with-relaxed-coordination-for-the-m",
-    "bibtex": "@incollection{miranda2012island,\n  author = {Miranda, Lídia A and Caetano, Marcos Fagundes and Correa, Jan M and de Melo, Alba Cristina M. A. and Bordim, Jacir Luiz},\n  title = {{Island Injection Genetic Algorithm with Relaxed Coordination for the Multiple Sequence Alignment Problem}},\n  booktitle = {Island Injection Genetic Algorithm with Relaxed Coordination for the Multiple Sequence Alignment Problem},\n  pages = {67--88},\n  year = {2012},\n  publisher = {Springer},\n  isbn = {9783642301537},\n}"
+    "bibtex": "@incollection{miranda2012island,\n  author = {Miranda, Lídia A and Caetano, Marcos F. and Correa, Jan M and de Melo, Alba Cristina M. A. and Bordim, Jacir Luiz},\n  title = {{Island Injection Genetic Algorithm with Relaxed Coordination for the Multiple Sequence Alignment Problem}},\n  booktitle = {Island Injection Genetic Algorithm with Relaxed Coordination for the Multiple Sequence Alignment Problem},\n  pages = {67--88},\n  year = {2012},\n  publisher = {Springer},\n  isbn = {9783642301537},\n}"
   },
   {
     "type": "journal",
@@ -1282,7 +1282,7 @@
     "venue": "International journal of computer science and network security",
     "authors": [
       "Alex V Barbosa",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "volume": "11",
@@ -1290,7 +1290,7 @@
     "typeRank": 0,
     "bibkey": "barbosa2011theoretical",
     "id": "journal-2011-the-theoretical-maximum-throughput-calculation-for-the-ieee802-11g-sta",
-    "bibtex": "@article{barbosa2011theoretical,\n  author = {Barbosa, Alex V and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{The Theoretical Maximum Throughput Calculation for the IEEE802.11g Standard}},\n  journal = {International journal of computer science and network security},\n  volume = {11},\n  pages = {136--143},\n  year = {2011},\n}"
+    "bibtex": "@article{barbosa2011theoretical,\n  author = {Barbosa, Alex V and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{The Theoretical Maximum Throughput Calculation for the IEEE802.11g Standard}},\n  journal = {International journal of computer science and network security},\n  volume = {11},\n  pages = {136--143},\n  year = {2011},\n}"
   },
   {
     "type": "conference",
@@ -1299,7 +1299,7 @@
     "venue": "In: 13th Workshop on Advances in Parallel and Distributed Computational Models (APDCM)",
     "authors": [
       "Paulo Henrique Azevedo Filho",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "648-655",
@@ -1308,7 +1308,7 @@
     "typeRank": 1,
     "bibkey": "azevedo-filho2011packet",
     "id": "conference-2011-a-packet-aggregation-mechanism-for-real-time-applications-over-wireles",
-    "bibtex": "@inproceedings{azevedo-filho2011packet,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{A Packet Aggregation Mechanism for Real Time Applications over Wireless Networks}},\n  booktitle = {In: 13th Workshop on Advances in Parallel and Distributed Computational Models (APDCM)},\n  pages = {648--655},\n  year = {2011},\n  doi = {10.1109/IPDPS.2011.192},\n}"
+    "bibtex": "@inproceedings{azevedo-filho2011packet,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{A Packet Aggregation Mechanism for Real Time Applications over Wireless Networks}},\n  booktitle = {In: 13th Workshop on Advances in Parallel and Distributed Computational Models (APDCM)},\n  pages = {648--655},\n  year = {2011},\n  doi = {10.1109/IPDPS.2011.192},\n}"
   },
   {
     "type": "conference",
@@ -1318,7 +1318,7 @@
     "authors": [
       "Lucas de Melo Guimarães",
       "Alex Rodrigo de Oliveira",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "120-126",
@@ -1327,7 +1327,7 @@
     "typeRank": 1,
     "bibkey": "guimaraes2011rwa",
     "id": "conference-2011-a-rwa-algorithm-based-on-a-new-performance-evaluation-metric-for-wdm-n",
-    "bibtex": "@inproceedings{guimaraes2011rwa,\n  author = {Guimarães, Lucas de Melo and de Oliveira, Alex Rodrigo and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{A RWA Algorithm Based on a New Performance Evaluation Metric for WDM Networks}},\n  booktitle = {Second International Conference on Networking and Computing},\n  pages = {120--126},\n  year = {2011},\n  doi = {10.1109/ICNC.2011.25},\n}"
+    "bibtex": "@inproceedings{guimaraes2011rwa,\n  author = {Guimarães, Lucas de Melo and de Oliveira, Alex Rodrigo and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{A RWA Algorithm Based on a New Performance Evaluation Metric for WDM Networks}},\n  booktitle = {Second International Conference on Networking and Computing},\n  pages = {120--126},\n  year = {2011},\n  doi = {10.1109/ICNC.2011.25},\n}"
   },
   {
     "type": "conference",
@@ -1336,7 +1336,7 @@
     "venue": "In: VII Workshop de Redes Dinämicas e Sistemas P2P (WP2P)",
     "authors": [
       "Paulo Henrique Azevedo Filho",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "161-173",
@@ -1345,7 +1345,7 @@
     "typeRank": 1,
     "bibkey": "azevedo-filho2011agrega",
     "id": "conference-2011-agregacao-de-pacotes-em-ambientes-com-enlaces-de-baixa-capacidade-de-t",
-    "bibtex": "@inproceedings{azevedo-filho2011agrega,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{Agregação de Pacotes em Ambientes com Enlaces de Baixa Capacidade de Transmissão}},\n  booktitle = {In: VII Workshop de Redes Dinämicas e Sistemas P2P (WP2P)},\n  pages = {161--173},\n  year = {2011},\n  publisher = {Sociedade Brasileira de Computação (SBC)},\n}"
+    "bibtex": "@inproceedings{azevedo-filho2011agrega,\n  author = {Azevedo Filho, Paulo Henrique and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{Agregação de Pacotes em Ambientes com Enlaces de Baixa Capacidade de Transmissão}},\n  booktitle = {In: VII Workshop de Redes Dinämicas e Sistemas P2P (WP2P)},\n  pages = {161--173},\n  year = {2011},\n  publisher = {Sociedade Brasileira de Computação (SBC)},\n}"
   },
   {
     "type": "conference",
@@ -1355,7 +1355,7 @@
     "authors": [
       "Lucas de Melo Guimarães",
       "Alex Rodrigo de Oliveira",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "636-651",
@@ -1363,7 +1363,7 @@
     "typeRank": 1,
     "bibkey": "guimaraes2011proposta",
     "id": "conference-2011-proposta-de-algoritmo-de-roteamento-e-alocacao-de-comprimento-de-onda",
-    "bibtex": "@inproceedings{guimaraes2011proposta,\n  author = {Guimarães, Lucas de Melo and de Oliveira, Alex Rodrigo and Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{Proposta de Algoritmo de Roteamento e Alocação de Comprimento de Onda Adaptativo para Redes WDM}},\n  booktitle = {Conferencia Latinoamericana de Informática},\n  pages = {636--651},\n  year = {2011},\n}"
+    "bibtex": "@inproceedings{guimaraes2011proposta,\n  author = {Guimarães, Lucas de Melo and de Oliveira, Alex Rodrigo and Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{Proposta de Algoritmo de Roteamento e Alocação de Comprimento de Onda Adaptativo para Redes WDM}},\n  booktitle = {Conferencia Latinoamericana de Informática},\n  pages = {636--651},\n  year = {2011},\n}"
   },
   {
     "type": "conference",
@@ -1371,7 +1371,7 @@
     "year": 2010,
     "venue": "The First International Conference on Networking and Computing",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim"
     ],
     "pages": "104-111",
@@ -1380,7 +1380,7 @@
     "typeRank": 1,
     "bibkey": "caetano2010cluster",
     "id": "conference-2010-a-cluster-based-collaborative-cache-approach-for-manets",
-    "bibtex": "@inproceedings{caetano2010cluster,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir Luiz},\n  title = {{A Cluster Based Collaborative Cache Approach for MANETs}},\n  booktitle = {The First International Conference on Networking and Computing},\n  pages = {104--111},\n  year = {2010},\n  doi = {10.1109/IC-NC.2010.41},\n}"
+    "bibtex": "@inproceedings{caetano2010cluster,\n  author = {Caetano, Marcos F. and Bordim, Jacir Luiz},\n  title = {{A Cluster Based Collaborative Cache Approach for MANETs}},\n  booktitle = {The First International Conference on Networking and Computing},\n  pages = {104--111},\n  year = {2010},\n  doi = {10.1109/IC-NC.2010.41},\n}"
   },
   {
     "type": "conference",
@@ -1388,7 +1388,7 @@
     "year": 2010,
     "venue": "10th International Conference on Innovative Internet Community Services",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Mario Antônio Ribeiro Dantas"
     ],
     "pages": "116-128",
@@ -1397,7 +1397,7 @@
     "typeRank": 1,
     "bibkey": "caetano2010approach",
     "id": "conference-2010-an-approach-of-semantic-cache-for-mobile-devices-to-enhance-the-perfor",
-    "bibtex": "@inproceedings{caetano2010approach,\n  author = {Caetano, Marcos Fagundes and Dantas, Mario Antônio Ribeiro},\n  title = {{An Approach of Semantic Cache for Mobile Devices to Enhance the Performance of Applications}},\n  booktitle = {10th International Conference on Innovative Internet Community Services},\n  pages = {116--128},\n  year = {2010},\n  publisher = {LNI},\n}"
+    "bibtex": "@inproceedings{caetano2010approach,\n  author = {Caetano, Marcos F. and Dantas, Mario Antônio Ribeiro},\n  title = {{An Approach of Semantic Cache for Mobile Devices to Enhance the Performance of Applications}},\n  booktitle = {10th International Conference on Innovative Internet Community Services},\n  pages = {116--128},\n  year = {2010},\n  publisher = {LNI},\n}"
   },
   {
     "type": "conference",
@@ -1406,7 +1406,7 @@
     "venue": "The First International Conference on Networking and Computing",
     "authors": [
       "Alex V Barbosa",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Priscila América Solís Mendez Barreto",
       "Jacir Luiz Bordim"
     ],
@@ -1416,7 +1416,7 @@
     "typeRank": 1,
     "bibkey": "barbosa2010ieee802",
     "id": "conference-2010-ieee802-11b-g-standard-theoretical-maximum-throughput",
-    "bibtex": "@inproceedings{barbosa2010ieee802,\n  author = {Barbosa, Alex V and Caetano, Marcos Fagundes and Barreto, Priscila América Solís Mendez and Bordim, Jacir Luiz},\n  title = {{IEEE802.11b/g Standard: theoretical Maximum Throughput}},\n  booktitle = {The First International Conference on Networking and Computing},\n  pages = {197--201},\n  year = {2010},\n  doi = {10.1109/IC-NC.2010.40},\n}"
+    "bibtex": "@inproceedings{barbosa2010ieee802,\n  author = {Barbosa, Alex V and Caetano, Marcos F. and Barreto, Priscila América Solís Mendez and Bordim, Jacir Luiz},\n  title = {{IEEE802.11b/g Standard: theoretical Maximum Throughput}},\n  booktitle = {The First International Conference on Networking and Computing},\n  pages = {197--201},\n  year = {2010},\n  doi = {10.1109/IC-NC.2010.40},\n}"
   },
   {
     "type": "conference",
@@ -1425,7 +1425,7 @@
     "venue": "12th IEEE International Conference on High Performance Computing and Communications",
     "authors": [
       "Lídia A Miranda",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Alba Cristina M. A. de Melo",
       "Jan M Correa",
       "Jacir Luiz Bordim"
@@ -1436,7 +1436,7 @@
     "typeRank": 1,
     "bibkey": "miranda2010multiple",
     "id": "conference-2010-multiple-biological-sequence-alignment-with-a-parallel-island-injectio",
-    "bibtex": "@inproceedings{miranda2010multiple,\n  author = {Miranda, Lídia A and Caetano, Marcos Fagundes and de Melo, Alba Cristina M. A. and Correa, Jan M and Bordim, Jacir Luiz},\n  title = {{Multiple Biological Sequence Alignment with a Parallel Island Injection Genetic Algorithm}},\n  booktitle = {12th IEEE International Conference on High Performance Computing and Communications},\n  pages = {314--321},\n  year = {2010},\n  doi = {10.1109/HPCC.2010.31},\n}"
+    "bibtex": "@inproceedings{miranda2010multiple,\n  author = {Miranda, Lídia A and Caetano, Marcos F. and de Melo, Alba Cristina M. A. and Correa, Jan M and Bordim, Jacir Luiz},\n  title = {{Multiple Biological Sequence Alignment with a Parallel Island Injection Genetic Algorithm}},\n  booktitle = {12th IEEE International Conference on High Performance Computing and Communications},\n  pages = {314--321},\n  year = {2010},\n  doi = {10.1109/HPCC.2010.31},\n}"
   },
   {
     "type": "conference",
@@ -1444,7 +1444,7 @@
     "year": 2009,
     "venue": "14th IEEE Symposium on Computers and Communications (ISCC'09)",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim",
       "Mario Antônio Ribeiro Dantas"
     ],
@@ -1456,7 +1456,7 @@
     "typeRank": 1,
     "bibkey": "caetano2009collaborative",
     "id": "conference-2009-a-collaborative-cache-approach-for-mobile-ad-hoc-networks",
-    "bibtex": "@inproceedings{caetano2009collaborative,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir Luiz and Dantas, Mario Antônio Ribeiro},\n  title = {{A Collaborative Cache Approach for Mobile Ad Hoc Networks}},\n  booktitle = {14th IEEE Symposium on Computers and Communications (ISCC'09)},\n  volume = {1},\n  pages = {404--410},\n  year = {2009},\n  publisher = {IEEE digital library},\n  doi = {10.1109/ISCC.2009.5202377},\n}"
+    "bibtex": "@inproceedings{caetano2009collaborative,\n  author = {Caetano, Marcos F. and Bordim, Jacir Luiz and Dantas, Mario Antônio Ribeiro},\n  title = {{A Collaborative Cache Approach for Mobile Ad Hoc Networks}},\n  booktitle = {14th IEEE Symposium on Computers and Communications (ISCC'09)},\n  volume = {1},\n  pages = {404--410},\n  year = {2009},\n  publisher = {IEEE digital library},\n  doi = {10.1109/ISCC.2009.5202377},\n}"
   },
   {
     "type": "conference",
@@ -1465,7 +1465,7 @@
     "venue": "Tenth International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)",
     "authors": [
       "Paulo Vieira",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Priscila América Solís Mendez Barreto",
       "Jacir Luiz Bordim"
     ],
@@ -1476,7 +1476,7 @@
     "typeRank": 1,
     "bibkey": "vieira2009traffic",
     "id": "conference-2009-traffic-provisioning-for-http-applications-in-wifi-networks",
-    "bibtex": "@inproceedings{vieira2009traffic,\n  author = {Vieira, Paulo and Caetano, Marcos Fagundes and Barreto, Priscila América Solís Mendez and Bordim, Jacir Luiz},\n  title = {{Traffic Provisioning for HTTP Applications in WiFi Networks}},\n  booktitle = {Tenth International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)},\n  pages = {463--470},\n  year = {2009},\n  publisher = {IEEE Computer Soc. Press},\n  doi = {10.1109/PDCAT.2009.89},\n}"
+    "bibtex": "@inproceedings{vieira2009traffic,\n  author = {Vieira, Paulo and Caetano, Marcos F. and Barreto, Priscila América Solís Mendez and Bordim, Jacir Luiz},\n  title = {{Traffic Provisioning for HTTP Applications in WiFi Networks}},\n  booktitle = {Tenth International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)},\n  pages = {463--470},\n  year = {2009},\n  publisher = {IEEE Computer Soc. Press},\n  doi = {10.1109/PDCAT.2009.89},\n}"
   },
   {
     "type": "conference",
@@ -1484,7 +1484,7 @@
     "year": 2009,
     "venue": "XXVII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim",
       "Mario Antônio Ribeiro Dantas"
     ],
@@ -1493,7 +1493,7 @@
     "typeRank": 1,
     "bibkey": "caetano2009abordagem",
     "id": "conference-2009-uma-abordagem-colaborativa-de-cache-em-ambientes-de-redes-moveis",
-    "bibtex": "@inproceedings{caetano2009abordagem,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir Luiz and Dantas, Mario Antônio Ribeiro},\n  title = {{Uma Abordagem Colaborativa de Cache em Ambientes de Redes Móveis}},\n  booktitle = {XXVII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {813--825},\n  year = {2009},\n}"
+    "bibtex": "@inproceedings{caetano2009abordagem,\n  author = {Caetano, Marcos F. and Bordim, Jacir Luiz and Dantas, Mario Antônio Ribeiro},\n  title = {{Uma Abordagem Colaborativa de Cache em Ambientes de Redes Móveis}},\n  booktitle = {XXVII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos},\n  pages = {813--825},\n  year = {2009},\n}"
   },
   {
     "type": "conference",
@@ -1502,7 +1502,7 @@
     "venue": "Workshop on Pervasive and Ubiquitous Computing",
     "authors": [
       "Alex R Pinto",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Mario Antônio Ribeiro Dantas",
       "Jacir Luiz Bordim"
     ],
@@ -1511,7 +1511,7 @@
     "typeRank": 1,
     "bibkey": "pinto2007abordagem",
     "id": "conference-2007-abordagem-integracao-de-dispositivos-moveis-com-agregados-de-computado",
-    "bibtex": "@inproceedings{pinto2007abordagem,\n  author = {Pinto, Alex R and Caetano, Marcos Fagundes and Dantas, Mario Antônio Ribeiro and Bordim, Jacir Luiz},\n  title = {{Abordagem Integração de dispositivos móveis com Agregados de Computadores}},\n  booktitle = {Workshop on Pervasive and Ubiquitous Computing},\n  year = {2007},\n  publisher = {SBC},\n}"
+    "bibtex": "@inproceedings{pinto2007abordagem,\n  author = {Pinto, Alex R and Caetano, Marcos F. and Dantas, Mario Antônio Ribeiro and Bordim, Jacir Luiz},\n  title = {{Abordagem Integração de dispositivos móveis com Agregados de Computadores}},\n  booktitle = {Workshop on Pervasive and Ubiquitous Computing},\n  year = {2007},\n  publisher = {SBC},\n}"
   },
   {
     "type": "conference",
@@ -1519,7 +1519,7 @@
     "year": 2007,
     "venue": "IFIP International Conference on Network and Parallel Computing",
     "authors": [
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Jacir Luiz Bordim",
       "Ricardo P Jacobi",
       "Alfredo Luiz Foltran Fialho"
@@ -1531,7 +1531,7 @@
     "typeRank": 1,
     "bibkey": "caetano2007proteus",
     "id": "conference-2007-proteus-an-architecture-for-adapting-web-page-on-small-screen-devices",
-    "bibtex": "@inproceedings{caetano2007proteus,\n  author = {Caetano, Marcos Fagundes and Bordim, Jacir Luiz and Jacobi, Ricardo P and Fialho, Alfredo Luiz Foltran},\n  title = {{Proteus: An Architecture for Adapting Web Page on Small-Screen Devices}},\n  booktitle = {IFIP International Conference on Network and Parallel Computing},\n  volume = {4672},\n  pages = {161--170},\n  year = {2007},\n  publisher = {Springer Berlin},\n}"
+    "bibtex": "@inproceedings{caetano2007proteus,\n  author = {Caetano, Marcos F. and Bordim, Jacir Luiz and Jacobi, Ricardo P and Fialho, Alfredo Luiz Foltran},\n  title = {{Proteus: An Architecture for Adapting Web Page on Small-Screen Devices}},\n  booktitle = {IFIP International Conference on Network and Parallel Computing},\n  volume = {4672},\n  pages = {161--170},\n  year = {2007},\n  publisher = {Springer Berlin},\n}"
   },
   {
     "type": "journal",
@@ -1540,7 +1540,7 @@
     "venue": "NewsGeneration (Online)",
     "authors": [
       "Leonardo A Ribeiro",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Alexandre Schulter",
       "Valdecir Becker",
       "Carlos Montez",
@@ -1552,7 +1552,7 @@
     "typeRank": 0,
     "bibkey": "ribeiro2003infra",
     "id": "journal-2003-infra-estrutura-para-recepcao-de-tv-interativa-baseada-em-settopbox-pa",
-    "bibtex": "@article{ribeiro2003infra,\n  author = {Ribeiro, Leonardo A and Caetano, Marcos Fagundes and Schulter, Alexandre and Becker, Valdecir and Montez, Carlos and Melo, Edison and Frohlich, Antônio A. M.},\n  title = {{Infra-Estrutura para Recepção de TV Interativa Baseada em SetTopBox para o Projeto I2TV}},\n  journal = {NewsGeneration (Online)},\n  volume = {7},\n  pages = {1--5},\n  year = {2003},\n}"
+    "bibtex": "@article{ribeiro2003infra,\n  author = {Ribeiro, Leonardo A and Caetano, Marcos F. and Schulter, Alexandre and Becker, Valdecir and Montez, Carlos and Melo, Edison and Frohlich, Antônio A. M.},\n  title = {{Infra-Estrutura para Recepção de TV Interativa Baseada em SetTopBox para o Projeto I2TV}},\n  journal = {NewsGeneration (Online)},\n  volume = {7},\n  pages = {1--5},\n  year = {2003},\n}"
   },
   {
     "type": "conference",
@@ -1564,7 +1564,7 @@
       "Alexandre Schulter",
       "Leonardo A Ribeiro",
       "Valdecir Becker",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Edison Melo",
       "Carlos Montez"
     ],
@@ -1572,7 +1572,7 @@
     "typeRank": 1,
     "bibkey": "frohlich2003infra",
     "id": "conference-2003-infra-estrutura-para-recepcao-de-tv-interativa-baseada-em-settopbox-pa",
-    "bibtex": "@inproceedings{frohlich2003infra,\n  author = {Frohlich, Antônio A. M. and Schulter, Alexandre and Ribeiro, Leonardo A and Becker, Valdecir and Caetano, Marcos Fagundes and Melo, Edison and Montez, Carlos},\n  title = {{Infra-Estrutura para Recepção de TV Interativa Baseada em SetTopBox para o Projeto I2TV}},\n  booktitle = {4 Workshop RNP2},\n  year = {2003},\n}"
+    "bibtex": "@inproceedings{frohlich2003infra,\n  author = {Frohlich, Antônio A. M. and Schulter, Alexandre and Ribeiro, Leonardo A and Becker, Valdecir and Caetano, Marcos F. and Melo, Edison and Montez, Carlos},\n  title = {{Infra-Estrutura para Recepção de TV Interativa Baseada em SetTopBox para o Projeto I2TV}},\n  booktitle = {4 Workshop RNP2},\n  year = {2003},\n}"
   },
   {
     "type": "conference",
@@ -1584,7 +1584,7 @@
       "Alexandre Schulter",
       "Leonardo A Ribeiro",
       "Carlos Montez",
-      "Marcos Fagundes Caetano",
+      "Marcos F. Caetano",
       "Edison Melo",
       "Valdecir Becker"
     ],
@@ -1592,6 +1592,6 @@
     "typeRank": 1,
     "bibkey": "frohlich2003ambiente",
     "id": "conference-2003-um-ambiente-de-distribuicao-de-video-mpeg2-com-suporte-multicast-em-co",
-    "bibtex": "@inproceedings{frohlich2003ambiente,\n  author = {Frohlich, Antônio A. M. and Schulter, Alexandre and Ribeiro, Leonardo A and Montez, Carlos and Caetano, Marcos Fagundes and Melo, Edison and Becker, Valdecir},\n  title = {{Um Ambiente de Distribuição de Vídeo MPEG2 com Suporte Multicast em Código Aberto para o Projeto I2TV}},\n  booktitle = {4 Workshop RNP2},\n  year = {2003},\n}"
+    "bibtex": "@inproceedings{frohlich2003ambiente,\n  author = {Frohlich, Antônio A. M. and Schulter, Alexandre and Ribeiro, Leonardo A and Montez, Carlos and Caetano, Marcos F. and Melo, Edison and Becker, Valdecir},\n  title = {{Um Ambiente de Distribuição de Vídeo MPEG2 com Suporte Multicast em Código Aberto para o Projeto I2TV}},\n  booktitle = {4 Workshop RNP2},\n  year = {2003},\n}"
   }
 ]

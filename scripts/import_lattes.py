@@ -202,7 +202,6 @@ def build_profile(cur: ET.Element) -> dict:
     general = cur.find("DADOS-GERAIS")
     data = general.find("DADOS-GERAIS") if general is None else general
 
-    full_name = attr(data, "NOME-COMPLETO")
     updated_raw = attr(cur, "DATA-ATUALIZACAO")
     updated = (
         f"{updated_raw[4:8]}-{updated_raw[2:4]}-{updated_raw[0:2]}"
@@ -390,10 +389,11 @@ def build_profile(cur: ET.Element) -> dict:
             })
 
     return {
-        "name": full_name,
+        "name": "Marcos F. Caetano",
+        "displayName": "Dr. Marcos F. Caetano",
         "givenName": "Marcos",
         "familyName": "Caetano",
-        "shortName": "Marcos F. Caetano",
+        "shortName": "Caetano",
         "citationName": "M. F. Caetano",
         "title": "Associate Professor",
         "department": "Department of Computer Science",
@@ -431,8 +431,15 @@ def build_profile(cur: ET.Element) -> dict:
 TYPE_RANK = {"journal": 0, "conference": 1, "chapter": 2, "book": 3}
 
 
+def normalize_author(name: str) -> str:
+    lowered = name.lower()
+    if "caetano" in lowered and "marcos" in lowered:
+        return "Marcos F. Caetano"
+    return name
+
+
 def authors_of(el: ET.Element, key: str = "NOME-COMPLETO-DO-AUTOR") -> list[str]:
-    authors = [attr(a, key) for a in el.findall("AUTORES")]
+    authors = [normalize_author(attr(a, key)) for a in el.findall("AUTORES")]
     return [a for a in authors if a]
 
 
@@ -585,7 +592,7 @@ def build_projects(root: ET.Element) -> list[dict]:
         team = []
         for member in item.findall("EQUIPE-DO-PROJETO/INTEGRANTES-DO-PROJETO"):
             team.append({
-                "name": attr(member, "NOME-COMPLETO"),
+                "name": normalize_author(attr(member, "NOME-COMPLETO")),
                 "coordinator": attr(member, "FLAG-RESPONSAVEL") == "SIM",
             })
         funders = []
