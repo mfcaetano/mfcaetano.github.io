@@ -8,7 +8,7 @@ Type=simple
 User=mfcaetano
 WorkingDirectory=/home/mfcaetano/mfcaetano.github.io
 Environment=NODE_ENV=production
-ExecStart=/home/mfcaetano/.local/bin/node /home/mfcaetano/mfcaetano.github.io/scripts/serve.mjs --root /home/mfcaetano/mfcaetano.github.io/dist --host :: --port 80 --https-port 443 --cert /home/mfcaetano/aprender-notas/certs/fullchain.pem --key /home/mfcaetano/aprender-notas/certs/key.pem
+ExecStart=/home/mfcaetano/.local/bin/node /home/mfcaetano/mfcaetano.github.io/scripts/serve.mjs --root /home/mfcaetano/mfcaetano.github.io/dist --host :: --port 80 --https-port 443 --cert /home/mfcaetano/.config/mfcaetano-site/certs/fullchain.pem --key /home/mfcaetano/.config/mfcaetano-site/certs/key.pem
 Restart=on-failure
 RestartSec=3
 AmbientCapabilities=CAP_NET_BIND_SERVICE

@@ -80,7 +80,7 @@ O workflow `.github/workflows/deploy.yml` roda em cada push para `main`:
 ### Sandbox `ia-sandbox`
 
 O site é servido pela unidade `mfcaetano-site.service` nas portas 80/443, usando
-o certificado existente em `/home/mfcaetano/aprender-notas/certs/`. O serviço
+o certificado existente em `/home/mfcaetano/.config/mfcaetano-site/certs/`. O serviço
 anterior (`aprender-notas`) foi apenas parado e desabilitado; os arquivos
 continuam intactos.
 
