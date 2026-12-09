@@ -75,7 +75,7 @@ const personLd = {
     <meta name="generator" content={Astro.generator} />
     <meta name="author" content={profile.name} />
     <meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0f141a" media="(prefers-color-scheme: dark)" />
 
     <meta property="og:type" content={type} />
     <meta property="og:title" content={pageTitle} />
@@ -114,10 +114,10 @@ const personLd = {
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="/" aria-label={`${profile.shortName} — home`}>
+        <a class="brand" href="/" aria-label={`${profile.name} — home`}>
           <span class="brand-mark" aria-hidden="true">MC</span>
           <span class="brand-text">
-            <span class="brand-name">{profile.shortName}</span>
+            <span class="brand-name">{profile.name}</span>
             <span class="brand-role">{profile.title} · {profile.institutionShort}</span>
           </span>
         </a>
